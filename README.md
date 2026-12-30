@@ -65,11 +65,12 @@ out, or run `board\awake.pyw` from this repository on the PC (Windows, Python 3)
 
 For later releases of Endless Sky there is a Windows program with a window: it downloads the newest release, converts it for the Chameleon,
 plays 12 test scripts in an emulator and copies the changed files to the card, after asking you. It never touches your pilots.
-Download `endless_sky_lite_updater_1.0.zip` from [Releases](../../releases); it needs Python 3 and Docker Desktop. **You don't need it to play.**
+Download it from [Releases](../../releases); it needs Python 3 and Docker Desktop. **You don't need it to play.** Each updater contains the game program
+of the same number: take `endless_sky_lite_updater_1.0.zip` for version 1.0 and `endless_sky_lite_updater_1.1.zip` for the test version 1.1.
 
 It cannot bring everything: when Endless Sky's own program changes too much, it says so and copies nothing. Then a new game program is needed from here.
-So far it has copied into folders on a PC, not yet onto a real card. Updater 1.0 contains the game program of version 1.0: after it has run,
-a card with 1.1 plays as 1.0 again and the saves get no date. The pilots stay.
+So far it has copied into folders on a PC, not yet onto a real card. After updater 1.0 has run, a card with 1.1 plays as 1.0 again
+and the saves get no date; the pilots stay.
 
 ## Playing
 
