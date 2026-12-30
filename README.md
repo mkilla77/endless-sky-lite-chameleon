@@ -34,12 +34,19 @@ Tested on **one** Chameleon V2 in a docking station. It has never been tried in 
 
 ## Set-up
 
-Download `endless_sky_lite_1.0.zip` (107 MB) from [Releases](../../releases).
+Two versions, both under [Releases](../../releases) (107 MB each):
+
+| | |
+|---|---|
+| **1.0** | runs on real hardware: `endless_sky_lite_1.0.zip`, core `eslite_a4`. Take this one if you just want to play |
+| **1.1, test version** | `endless_sky_lite_1.1.zip`, core `eslite_a5`. `SAVES.DAT` gets the date and time of each save from the Chameleon's clock; the memory runs with CAS 2 (about 1 % faster). **Tested in simulation and emulator only, not yet on a real Chameleon** |
+
+The steps are the same for both. Changing from 1.0 to 1.1: see the `README.txt` in the download; never copy the empty `SAVES.DAT` again.
 
 **1. The core, once.** This writes to the Chameleon's flash chip, at your own risk.
 - Take the SD card **out** of the Chameleon and connect it to the PC by USB.
 - Choose an **empty core slot**, for example 9. **Never slot 0: it holds the C64 core.**
-- Write `1_core\eslite_a4.rbf` into it with iComp's Chaco tools: `chacocmd --flashrbf 9 eslite_a4.rbf`
+- Write the core from the folder `1_core` into it with iComp's Chaco tools: `chacocmd --flashrbf 9 eslite_a4.rbf` (1.1: `eslite_a5.rbf`)
 
   `chacocmd` does not check the slot number: a letter, an empty text or `09` counts as **slot 0**. Type the plain number and look twice.
 
@@ -61,7 +68,8 @@ plays 12 test scripts in an emulator and copies the changed files to the card, a
 Download `endless_sky_lite_updater_1.0.zip` from [Releases](../../releases); it needs Python 3 and Docker Desktop. **You don't need it to play.**
 
 It cannot bring everything: when Endless Sky's own program changes too much, it says so and copies nothing. Then a new game program is needed from here.
-So far it has copied into folders on a PC, not yet onto a real card.
+So far it has copied into folders on a PC, not yet onto a real card. Updater 1.0 contains the game program of version 1.0: after it has run,
+a card with 1.1 plays as 1.0 again and the saves get no date. The pilots stay.
 
 ## Playing
 
@@ -75,11 +83,14 @@ The game saves by itself when you land, take off or press Esc on a planet. A fli
 - **An SD card can crash while the game saves.** It happened once in the tests; whether the card or its power supply was the cause is not
   known. The game then says "THE CARD HAS CRASHED": leave the Chameleon on, take the card out, wait five seconds and put it in again.
   In the emulator the game saves by itself after that; it has not been needed on real hardware yet. Keep a backup of `SAVES.DAT`.
+- **1.1: a power cut in the very moment of the date.** The date stands in the card's folder `ESLITE`, so the game writes there for about a
+  millisecond after each save. If the power fails right then, the folder can be damaged and the game files have to be copied again.
+  The pilots are still on the card: `eslite/tools/cardsaves.py find` gets them out of an image of it.
 - Mega Drive pads have only two usable buttons (B and C) on the docking station.
 
 ## Building it yourself
 
-[docs/BUILD.md](docs/BUILD.md): the game program, the card, the core. `eslite/release/build.sh` rebuilds exactly the program of the release.
+[docs/BUILD.md](docs/BUILD.md): the game program, the card, the core. `eslite/release/build.sh` rebuilds exactly the program of release 1.1 (1.0: use the tag `v1.0`).
 
 | Folder | |
 |---|---|

@@ -1,7 +1,7 @@
 #!/bin/bash
 # In a container of the image gamecore-stage1, this repository at /work: builds exactly the program of the release -> eslite/build/final/game.elf
 # (stored training data and the stored order of the functions; the same as tools/gamerepair.sh). J=<jobs>
-set -e; N=-m1; W=/work/eslite; V=rv32fc; X=/b/order$N; D=/b/eslite/build/$V$N; WANT=41ce5ad780e99909a927e9ed4ecdc755b71706e194c48e836ce4d3cfd7c8b2c8; export J=${J:-$(nproc)}
+set -e; N=-n1; W=/work/eslite; V=rv32fc; X=/b/order$N; D=/b/eslite/build/$V$N; WANT=992d2489ad7f460e1ef69620b9b86e7478265778fde379e823d1022885799c2a; export J=${J:-$(nproc)}
 [ -f $W/tools/order$N.txt ] || { echo "put the repository at /work: docker run --rm -v \"\${PWD}:/work\" gamecore-stage1 bash /work/eslite/release/build.sh"; exit 1; }
 mkdir -p $W/build/pgo-data $W/build/final $X; tar -C $W/build/pgo-data -xzf $W/release/profiles$N.tar.gz
 cd $W; bash tools/gamebuild.sh use $N; bash /work/sim/cache/syms.sh $D/game.elf > $X/syms

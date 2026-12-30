@@ -60,7 +60,7 @@ static u list(u c, u (*each)(void *, const char *, const struct file *, const ch
 			for(m = 3; m && d[7 + m] == ' '; --m) ; if(m) s83[n++] = '.'; for(u i = 0; i < m; ++i) s83[n++] = d[12] & 16 ? low(d[8 + i]) : d[8 + i]; s83[n] = 0;
 			const char *use = want == 100 && sum == check ? name : s83; want = 0;
 			if(d[11] & 8 || d[0] == '.') continue;
-			struct file f = {(le(d + 20, 2) << 16 | le(d + 26, 2)) & 0x0FFFFFFF, le(d + 28, 4), d[11] >> 4 & 1, 0, 0}; f.cluster = f.first;
+			struct file f = {(le(d + 20, 2) << 16 | le(d + 26, 2)) & 0x0FFFFFFF, le(d + 28, 4), d[11] >> 4 & 1, 0, 0, sector(c) + s, e}; f.cluster = f.first;
 			if((f.dir || f.size) && (f.first < 2 || f.first >= fat.clusters + 2)) return FAT_BROKEN;
 			if((r = each(with, use, &f, s83))) return 0;
 		}
@@ -71,7 +71,7 @@ static u list(u c, u (*each)(void *, const char *, const struct file *, const ch
 static u either(void *w, const char *name, const struct file *f, const char *s83) { return match(w, name, f) || match(w, s83, f); }
 u fatFind(const char *p, struct file *f) {
 	if(!fat.ok) return FAT_NONE;
-	*f = (struct file){fat.root, 0, 1, 0, fat.root};
+	*f = (struct file){fat.root, 0, 1, 0, fat.root, 0, 0};
 	for(;;) {
 		while(*p == '/') ++p; if(!*p) return 0; if(!f->dir) return FAT_NOTFOUND;
 		struct look l = {p, 0, f}; while(p[l.n] && p[l.n] != '/') ++l.n; u r = list(f->first, either, &l); if(r) return r == FAT_END ? FAT_NOTFOUND : r; p += l.n;

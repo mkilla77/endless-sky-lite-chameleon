@@ -1,6 +1,7 @@
 # Building
 
 Everything except the FPGA core is built in Docker. Commands for PowerShell in the repository's folder.
+The main branch holds version 1.1; the sources of 1.0 are under the tag `v1.0`.
 
 ## 1. Endless Sky 0.11.4 and the tools
 
@@ -21,7 +22,7 @@ docker run --rm -v "${PWD}:/work" gamecore-stage1 bash /work/eslite/release/buil
 ```
 
 One to three minutes. It writes `eslite/build/final/game.elf` and compares it with the checksum of the release. The build uses stored training data
-(`eslite/release/profiles-m1.tar.gz`) and a stored order of the functions, so the result is the same byte for byte.
+(`eslite/release/profiles-n1.tar.gz`) and a stored order of the functions, so the result is the same byte for byte.
 
 After your own changes the checksum differs, of course. After larger changes train again: `eslite/tools/gamebuild.sh` and `gameorder.sh`,
 explained in [eslite/README.md](../eslite/README.md).
@@ -52,10 +53,10 @@ Needs Quartus Lite 18.1 with Cyclone 10 LP. Put its `bin64` folder into the vari
 the boot program (`chip/rom/rom.hex`) are in the repository.
 
 ```powershell
-python syn/chip.py --seeds 9 --tag sp --phase -2187 --tight 0.6 --keep
+python syn/chip.py --seeds 6 --tag n1 --phase -2187 --tight 0.6 --keep
 ```
 
-About 5 minutes. This is the compile of the released core (`chipsp_s9`); other seeds often miss a clock. `python syn/flashfile.py chipsp_s9 eslite_a4` checks it and
+About 5 minutes. This is the compile of the core in release 1.1 (`chipn1_s6`); other seeds often miss a clock. `python syn/flashfile.py chipn1_s6 eslite_a5` checks it and
 makes the flash file. To generate the processor again: image `gamecore-stage2`
 (`docker/Dockerfile.stage2`), then `cpu/gen.sh vex "name=VxP early=1 fpufast=1 fpushort=1"`.
 

@@ -94,7 +94,7 @@ int main(int argc, char **argv) { soft::core = 0x26122901; /* the design under t
 	map<string, uint32_t> sym; { ifstream f(opt["syms"]); string a, t, n; while(f >> a >> t >> n) sym[n] = stoul(a, nullptr, 16); }
 	for(const char *n : {"hwRun", "hwTextures", "hwTextureCount", "hwPalettes", "hwPaletteCount"}) if(!sym.count(n) && !resumed) { printf("symbol %s is missing\n", n); return 1; }
 	if(!resumed) M<uint32_t>(sym["hwRun"]) = 1;
-	SdModel card; Ps2Model kbd(false), mouse(true); for(auto &o : opt) card.option(o.first, o.second); if(opt.count("card")) { if(!card.open(opt["card"])) return 1; card.up = true; card.idle = false; card.warm = 100; card.crcOn = state.crcOn; }
+	SdModel card; RtcModel rtc; Ps2Model kbd(false), mouse(true); for(auto &o : opt) card.option(o.first, o.second) || rtc.option(o.first, o.second); if(opt.count("card")) { if(!card.open(opt["card"])) return 1; card.up = true; card.idle = false; card.warm = 100; card.crcOn = state.crcOn; }
 	struct Sent { double at; bool m; int a, b, c; }; deque<Sent> sent; if(opt.count("events")) { ifstream f(opt["events"]); for(string l; getline(f, l); ) { istringstream i(l); double at; string w; if(!(i >> at >> w)) continue; Sent e{at * 1e6, w == "mouse", 0, 0, 0}; if(e.m) i >> e.a >> e.b >> e.c; else i >> hex >> e.a; sent.push_back(e); } mouse.on = mouse.wheel = true; mouse.id = 3; }
 	Reference ref; if(!resumed) ref.open(opt["ref"]); const int first = int(num("first", 0)), maxFrames = int(num("frames", 0)); const long maxSteps = long(num("steps", 0)); const bool check = num("check", 1) != 0;
 	auto *t = new Vchip; auto *root = t->rootp; t->clk = t->mclk = t->pclk = 0; t->arst = 1; t->sdi = 0; t->joy = ~0u; t->keys = ~0ull; t->btn = 0xFF; t->ps2i = 15; t->spi_miso = 1; t->locked = 1; t->pdone = 1; t->usb_ck = 0; t->usb_rx = 1; t->usb_cts_n = 0; t->sim_rv = 0; t->eval();
@@ -194,7 +194,7 @@ int main(int argc, char **argv) { soft::core = 0x26122901; /* the design under t
 		// the edges
 		t->clk = c; t->mclk = m; t->pclk = p; t->arst = now < 300; t->eval();
 		if(m) t->sdi = q;
-		if(c && resumed) { while(!sent.empty() && now >= sent.front().at) { const Sent &e = sent.front(); if(e.m) mouse.move(e.a, e.b, e.c); else kbd.key(e.a); sent.pop_front(); } t->spi_miso = card.img ? card.edge(now, t->spi_cs, t->spi_clk, t->spi_mosi) : 1; t->ps2i = kbd.edge(now, t->ps2o & 3) | mouse.edge(now, t->ps2o >> 2 & 3) << 2; }
+		if(c && resumed) { while(!sent.empty() && now >= sent.front().at) { const Sent &e = sent.front(); if(e.m) mouse.move(e.a, e.b, e.c); else kbd.key(e.a); sent.pop_front(); } t->spi_miso = (card.img ? card.edge(now, t->spi_cs, t->spi_clk, t->spi_mosi) : 1) & rtc.edge(now, t->spi_rtc, t->spi_clk, t->spi_mosi); t->ps2i = kbd.edge(now, t->ps2o & 3) | mouse.edge(now, t->ps2o >> 2 & 3) << 2; }
 		if(c) { t->sim_rv = rdWait >= 0 && callIn < 0; if(t->sim_rv) { t->sim_q = ioRegs[rdA >> 2]; rdWait = -1; } } // inputs change after the edge
 	}
 	if(opt.count("last")) { ofstream f(opt["last"]); f << hex; for(int i = 0; i < 65536; ++i) f << last[(lastN + i) & 65535] << "\n"; }

@@ -23,6 +23,8 @@ void run(void) {
 	fence(); { u s = 0; for(i = 0; i < 4096; ++i) s += ((vu *)0x80000)[i * 4]; res[18] = s; }
 	/* all select bits set: only the SD card may be selected. Then the SDRAM clock: 3 steps later, 5 earlier */
 	IO(0x48) = 4 | 7 << 8; IO(0x44) = 0x9F; while(IO(0x48) & 1) ; IO(0x48) = 4;
+	/* the clock chip: a command that would write to it (12) must leave the chip as one that reads (92); then its registers, twice in a row */
+	for(i = 0; i < 2; ++i) { IO(0x48) = 9 | 1 << 10; IO(0x44) = i ? 0x90 : 0x12; while(IO(0x48) & 1) ; IO(0x40) = i ? ~0u : 0; while(IO(0x48) & 1) ; res[24 + i] = IO(0x40); IO(0x48) = 9; }
 	for(i = 0; i < 3; ++i) { IO(0x50) = 3; while(IO(0x50) >> 8 & 1) ; } res[21] = IO(0x50); for(i = 0; i < 5; ++i) { IO(0x50) = 1; while(IO(0x50) >> 8 & 1) ; } res[22] = IO(0x50); res[23] = IO(0x58);
 	res[19] = IO(0x10); IO(0x20) = 1 | 2 << 1; res[20] = IO(0x20);
 	res[0] = 0x600D600D; for(i = 0; i < 4096; ++i) ((vu *)0x90000)[i * 4] = i; for(;;) ;

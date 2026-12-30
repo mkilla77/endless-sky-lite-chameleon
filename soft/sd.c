@@ -59,8 +59,9 @@ static u revive(void) {
 	sd.high = high; sd.sectors = all; selected(0); byte(255); return lost = r;
 }
 #ifdef SD_WRITE
-static struct { u first, count; } area[64]; static u areas;
+static struct { u first, count; } area[65]; static u areas;
 void sdForbid(void) { areas = 0; }
+void sdTake(void) { if(areas) --areas; }
 #else
 static void sdForbid(void) {}
 #endif
@@ -98,7 +99,7 @@ u sdRead(u sector, void *to, u count) {
 
 #ifdef SD_WRITE
 static u said, taken; /* the card's last answer to a block or command; it has taken a write command: it was there and awake a moment ago */
-u sdAllow(u first, u count) { if(!sd.ready || areas == 64 || !first || !count || first + count < first || first + count > sd.sectors) return SD_ADDRESS; area[areas].first = first; area[areas++].count = count; return SD_OK; }
+u sdAllow(u first, u count) { if(!sd.ready || areas == 65 || !first || !count || first + count < first || first + count > sd.sectors) return SD_ADDRESS; area[areas].first = first; area[areas++].count = count; return SD_OK; }
 static u put(u token, const u8 *p) { /* one block with its checksum; the card says whether it took it, then it is busy */
 	static u16 t[256]; u c = 0, r, k = 0;
 	if(!t[1]) for(u i = 0; i < 256; ++i) { u v = i << 8; for(u j = 0; j < 8; ++j) v = v << 1 ^ (v >> 15 & 1 ? 0x11021 : 0); t[i] = v; }

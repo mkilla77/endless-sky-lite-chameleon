@@ -5,6 +5,7 @@
 //         [card=IMAGE] [kind=2|1|0] [delay=20] [access=200] [crc=N] [token=N] [dead=N]     an SD card (devices.h): kind, delay of its bits in ns, access time in us,
 //                                  every Nth block hurt, every Nth block refused, no answer any more after N blocks
 //         [keep=1] [cutwrite=N] [refuse=N] [forget=N] [garble=N] [stuck=N] [busy=US]     writing to the card (devices.h)
+//         [clock=none|stopped|12h|SECONDS]     the clock chip (devices.h)
 //         [sound=FILE]             what the two sound outputs give after a low-pass: 16 bits, stereo, CLK / 1024 Hz (97656)
 //
 // Extra frames for the simulation only (never sent to a real board): E0 = write a block straight into the memory chip (address, length, then the
@@ -31,8 +32,8 @@ int main(int argc, char **argv) {
 	int ls = socket(AF_INET, SOCK_STREAM, 0), one = 1; setsockopt(ls, SOL_SOCKET, SO_REUSEADDR, &one, sizeof(one)); sockaddr_in sa{}; sa.sin_family = AF_INET; sa.sin_port = htons(port); if(bind(ls, (sockaddr *)&sa, sizeof(sa)) || listen(ls, 1)) { perror("port"); return 1; }
 	SdramModel sd(7.5); for(auto &w : sd.m) w = uint16_t(rand()); PllModel pll; uint8_t *mem = reinterpret_cast<uint8_t *>(sd.m.data());
 	Vchip t; t.clk = t.mclk = t.pclk = 0; t.arst = 1; t.sdi = 0; t.joy = 0xFFFFFFF; t.keys = ~0ull; t.btn = 0xFF; t.ps2i = 15; t.spi_miso = 1; t.usb_ck = 0; t.usb_rx = 1; t.usb_cts_n = 0; t.sim_rv = 0; t.locked = 0; t.pdone = 1; t.eval();
-	SdModel card; Ps2Model kbd(false), mouse(true); auto num = [&](const char *k, double d) { return opt.count(k) ? stod(opt[k]) : d; }; mouse.wheel = num("wheel", 0) != 0; if(opt.count("buttons")) t.btn = 255 - int(num("buttons", 0));
-	for(auto &o : opt) card.option(o.first, o.second);
+	SdModel card; RtcModel rtc; Ps2Model kbd(false), mouse(true); auto num = [&](const char *k, double d) { return opt.count(k) ? stod(opt[k]) : d; }; mouse.wheel = num("wheel", 0) != 0; if(opt.count("buttons")) t.btn = 255 - int(num("buttons", 0));
+	for(auto &o : opt) card.option(o.first, o.second) || rtc.option(o.first, o.second);
 	if(opt.count("card") && !card.open(opt["card"])) { perror("card"); return 1; } card.kind = num("kind", 2); card.delay = num("delay", 20); card.access = num("access", 200) * 1000; card.crcEvery = num("crc", 0); card.tokenEvery = num("token", 0); card.dead = num("dead", 0);
 	FILE *snd = opt.count("sound") ? fopen(opt["sound"].c_str(), "wb") : nullptr; int64_t si[2][3] = {}, sc[2][3] = {}; int sn = 0;
 	double now = 0, nc = 3, nm = 1.3, np = 2, nu = 5000; int uphase = 0; deque<int> tx; deque<int> rx; int rn = 0, rw = 0; long loops = 0, nk = 0; int cs = -1; string in; long pics = 0; bool ovs = false;
@@ -80,7 +81,7 @@ int main(int argc, char **argv) {
 			else { int b = t.usb_tx; if(rn == 0) { if(!b) { rn = 1; rw = 0; } } else if(rn < 10) { rw |= b << (rn - 1); ++rn; } else { rn = 0; if(rw == 0x12A) { if(!named) send(0x119); named = true; } else if(rw >> 4 == 0x1F) { printf("the core asks for slot %d\n", rw & 15); return 2; } else rx.push_back(rw); } } }
 		t.clk = c; t.mclk = m; t.pclk = p; t.arst = now < 300; t.eval(); if(m) t.sdi = q;
 		if(c) { // the small devices: seen by the chip at its next clock
-			t.spi_miso = card.edge(now, t.spi_cs, t.spi_clk, t.spi_mosi); t.ps2i = kbd.edge(now, t.ps2o & 3) | mouse.edge(now, t.ps2o >> 2 & 3) << 2;
+			if(t.spi_cs && t.spi_rtc) rtc.fault("selected together with the card"); t.spi_miso = card.edge(now, t.spi_cs, t.spi_clk, t.spi_mosi) & rtc.edge(now, t.spi_rtc, t.spi_clk, t.spi_mosi); t.ps2i = kbd.edge(now, t.ps2o & 3) | mouse.edge(now, t.ps2o >> 2 & 3) << 2;
 			if(snd) { for(int k = 0; k < 2; ++k) { si[k][0] += k ? t.sr : t.sl; si[k][1] += si[k][0]; si[k][2] += si[k][1]; } if(++sn == 1024) { sn = 0; int16_t o[2]; for(int k = 0; k < 2; ++k) { int64_t x = si[k][2]; for(int i = 0; i < 3; ++i) { int64_t y = x - sc[k][i]; sc[k][i] = x; x = y; } o[k] = int16_t(max<int64_t>(-32768, min<int64_t>(32767, (x >> 14) - 32768))); } fwrite(o, 2, 2, snd); } }
 		}
 		if(p) { t.pdone = pll.edge(t.pstep, t.pup); t.locked = now > 200; if(t.vs && !ovs) ++pics; ovs = t.vs; }

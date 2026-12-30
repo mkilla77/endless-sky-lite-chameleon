@@ -1,11 +1,13 @@
-// Models of what hangs on the chip's small lines: an SD card in SPI mode (from an image file) and PS/2 devices. CC0.
+// Models of what hangs on the chip's small lines: an SD card in SPI mode (from an image file), the clock chip and PS/2 devices. CC0.
 // The card takes writes only inside the image's file ESLITE/SAVES.DAT without its first 8 sectors (soft/save.h); any other write command ends the run with code 3.
+// One exception: the sector of the folder ESLITE with the file's own entry may be written if nothing but the entry's three dates (6 bytes) changes.
 // What is written stays in this run's memory, or goes into the image file (keep = true, set before open).
 #pragma once
 #include <cstdint>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <ctime>
 #include <deque>
 #include <string>
 #include <vector>
@@ -28,20 +30,23 @@ struct SdModel {
 	long crash = 0; double reseat = 0, back = 1e30; bool crashed = false;
 	int lost = 0; bool swapped = false; double outUntil = 0;
 	// (refuse, forget, garble:) taken but not stored, answered with "wrong checksum"; stuck: from this block on the card stays busy
-	bool keep = false; double busy = 250000, busyUntil = 0; long written = 0, cutAt = 0, refuse = 0, forget = 0, garble = 0, stuck = 0, writeRuns = 0; int wst = 0; bool wmulti = false; uint64_t wnext = 0; std::vector<uint8_t> wbuf; std::vector<std::pair<uint32_t, uint32_t>> may;
+	bool keep = false; double busy = 250000, busyUntil = 0; long written = 0, cutAt = 0, refuse = 0, forget = 0, garble = 0, stuck = 0, writeRuns = 0; int wst = 0; bool wmulti = false; uint64_t wnext = 0; std::vector<uint8_t> wbuf; std::vector<std::pair<uint32_t, uint32_t>> may; uint64_t entry = 0; long dated = 0; // entry: where the file's entry in the folder lies in the image
 	uint32_t le(uint64_t at, int n) const { uint32_t v = 0; if(at + n <= size) while(n--) v = v << 8 | img[at + n]; return v; }
 	void findSaves() { // the sectors of ESLITE/SAVES.DAT, found without the program's own code
 		uint64_t b = le(510, 2) == 0xAA55 && le(0x1BE + 4, 1) == 12 ? le(0x1BE + 8, 4) : 0, p = b * 512; uint32_t per = le(p + 13, 1), ft = b + le(p + 14, 2), dat = ft + le(p + 16, 1) * le(p + 36, 4), c = le(p + 44, 4), len = 0; if(!per || le(p + 510, 2) != 0xAA55) return;
-		for(const char *want : {"ESLITE     ", "SAVES   DAT"}) { uint32_t hit = 0; for(; c >= 2 && c < 0x0FFFFFF8 && !hit; c = le(ft * 512ull + c * 4ull, 4) & 0x0FFFFFFF) for(uint32_t e = 0; e < per * 16 && !hit; ++e) { uint64_t a = (dat + (c - 2ull) * per) * 512 + e * 32; if(a + 32 <= size && !memcmp(img + a, want, 11) && !(img[a + 11] & 8)) { hit = le(a + 20, 2) << 16 | le(a + 26, 2); len = le(a + 28, 4); } } if(!hit) return; c = hit; }
+		for(const char *want : {"ESLITE     ", "SAVES   DAT"}) { uint32_t hit = 0; for(; c >= 2 && c < 0x0FFFFFF8 && !hit; c = le(ft * 512ull + c * 4ull, 4) & 0x0FFFFFFF) for(uint32_t e = 0; e < per * 16 && !hit; ++e) { uint64_t a = (dat + (c - 2ull) * per) * 512 + e * 32; if(a + 32 <= size && !memcmp(img + a, want, 11) && !(img[a + 11] & 8)) { hit = le(a + 20, 2) << 16 | le(a + 26, 2); len = le(a + 28, 4); entry = a; } } if(!hit) { entry = 0; return; } c = hit; }
 		for(uint32_t s = 0, n = len / 512; s < n && c >= 2 && c < 0x0FFFFFF8; s += per, c = le(ft * 512ull + c * 4ull, 4) & 0x0FFFFFFF) for(uint32_t i = s < 8 ? 8 - s : 0; i < per && s + i < n; ++i) { uint32_t a = dat + (c - 2) * per + i; if(!may.empty() && may.back().first + may.back().second == a) ++may.back().second; else may.push_back({a, 1}); }
 	}
 	bool open(const std::string &f) { int d = ::open(f.c_str(), keep ? O_RDWR : O_RDONLY); struct stat s; if(d < 0 || fstat(d, &s)) return false; size = s.st_size; img = (uint8_t *)mmap(nullptr, size, PROT_READ | PROT_WRITE, keep ? MAP_SHARED : MAP_PRIVATE, d, 0); if(img == MAP_FAILED) return false; findSaves(); return true; }
 	bool option(const std::string &a, const std::string &v) { // the simulators' options for writing: name without dashes
 		if(a == "keep") keep = v != "0"; else if(a == "cutwrite") cutAt = stol(v); else if(a == "refuse") refuse = stol(v); else if(a == "forget") forget = stol(v); else if(a == "garble") garble = stol(v); else if(a == "stuck") stuck = stol(v); else if(a == "hang") hang = stol(v); else if(a == "sulk") sulk = stol(v); else if(a == "other") other = stol(v); else if(a == "pull") pull = stol(v); else if(a == "slow") slow = stol(v); else if(a == "once") once = stol(v); else if(a == "crash") crash = stol(v); else if(a == "reseat") reseat = stod(v); else if(a == "busy") busy = stod(v) * 1000; else return false; return true; }
+	bool dates() const { // the block is the folder's sector, with new dates of the file and nothing else
+		if(!entry || wnext != entry / 512) return false; for(int i = 0, e = entry % 512; i < 512; ++i) if(wbuf[i] != img[wnext * 512 + i] && !(i == e + 18 || i == e + 19 || (i >= e + 22 && i <= e + 25))) return false; return true;
+	}
 	void store(double now) { // a block has come
-		++written; bool in = false; for(auto &m : may) if(wnext >= m.first && wnext - m.first < m.second) in = true; if(!in) { printf("SD card: A WRITE OUTSIDE THE FILE FOR SAVED GAMES, sector %llu\n", (unsigned long long)wnext); fflush(stdout); exit(3); }
+		++written; bool in = false; for(auto &m : may) if(wnext >= m.first && wnext - m.first < m.second) in = true; if(!in && dates()) { in = true; ++dated; } if(!in) { printf("SD card: A WRITE OUTSIDE THE FILE FOR SAVED GAMES, sector %llu\n", (unsigned long long)wnext); fflush(stdout); exit(3); }
 		if(crash && written == crash) { crashed = true; lost = 1; if(reseat) back = now + reseat * 1e6; printf("SD card: its controller crashes in written block %ld\n", written); fflush(stdout); wst = 0; multi = single = false; out.clear(); return; }
-		if((hang && written % hang == 0) || (sulk && written % sulk == 0) || (other && written == other)) { lost = sulk && written % sulk == 0 ? 2 : 1; if(other && written == other) { swapped = true; may.clear(); } if(once) hang = sulk = 0; printf("SD card: loses its state in written block %ld\n", written); fflush(stdout); wst = 0; multi = single = false; out.clear(); if(lost == 2) out.push_back(0xED); return; }
+		if((hang && written % hang == 0) || (sulk && written % sulk == 0) || (other && written == other)) { lost = sulk && written % sulk == 0 ? 2 : 1; if(other && written == other) { swapped = true; may.clear(); entry = 0; } if(once) hang = sulk = 0; printf("SD card: loses its state in written block %ld\n", written); fflush(stdout); wst = 0; multi = single = false; out.clear(); if(lost == 2) out.push_back(0xED); return; }
 		uint8_t *to = img + wnext * 512; int say = 0xE5; if(crc16(wbuf.data(), 512) != (wbuf[512] << 8 | wbuf[513])) { fault("wrong checksum of a written block"); say = 0xEB; }
 		if(cutAt && written == cutAt) { memcpy(to, wbuf.data(), 200); for(int i = 200; i < 300; ++i) to[i] = rand(); printf("SD card: THE POWER GOES OFF in the middle of written block %ld (sector %llu)\n", written, (unsigned long long)wnext); fflush(stdout); if(keep) msync(img, size, MS_SYNC); exit(7); }
 		if(refuse && written % refuse == 0) say = 0xED; else if(garble && written % garble == 0) say = 0xEB; if(say == 0xE5) { if(!forget || written % forget) memcpy(to, wbuf.data(), 512); ++wnext; } out.push_back(say); busyUntil = stuck && written >= stuck ? 1e30 : slow && written == slow ? now + 2.5e9 : now + 8 * 40 + busy; wst = say == 0xE5 && wmulti ? 1 : wmulti ? 3 : 0;
@@ -116,6 +121,29 @@ struct SdModel {
 		if(!cs && oldcs) { ob = 0; newpin = 1; pending = true; tchange = now + 10; }
 		if(cs && !oldcs) { cur = 0xFF; ob = 7; bits = 0; cmd.clear(); } // the first bit is on the line before the first clock
 		old = clk; oldcs = cs; if(pending && now + 8 >= tchange) { pin = newpin; pending = false; } return pin; // what the chip's next clock (10 ns later, 2 ns setup) will see
+	}
+};
+// The clock chip, a PCF2123: SPI mode 0, selected when high, read with 90 + register, at most 5 MHz. A command that writes ends the run with code 3.
+struct RtcModel {
+	time_t base = 1798633496; bool there = true, stopped = false, half = false; long reads = 0, bad = 0; // 2026-12-30 12:24:56; stopped: its battery was empty; half: it counts 12 hours
+	uint8_t reg[16] = {}; int n = 0, at = 0; bool sel = false;
+	bool option(const std::string &a, const std::string &v) { // clock=none | stopped | 12h | seconds since 1970
+		if(a != "clock") return false; if(v == "none") there = false; else if(v == "stopped") stopped = true; else if(v == "12h") half = true; else base = stol(v); return true;
+	}
+	void fault(const char *s) { ++bad; printf("clock chip: %s\n", s); fflush(stdout); }
+	void select(bool on, double now) { // the time stands still while it is read
+		if(on && !sel) { n = 0; time_t t = base + time_t(now / 1e9); tm d; gmtime_r(&t, &d); auto bcd = [](int v) { return uint8_t(v / 10 << 4 | v % 10); }; reg[0] = half ? 4 : 0; reg[2] = bcd(d.tm_sec) | (stopped ? 128 : 0); reg[3] = bcd(d.tm_min);
+			reg[4] = half ? bcd((d.tm_hour + 11) % 12 + 1) | (d.tm_hour >= 12 ? 32 : 0) : bcd(d.tm_hour); reg[5] = bcd(d.tm_mday); reg[6] = d.tm_wday; reg[7] = bcd(d.tm_mon + 1); reg[8] = bcd(d.tm_year % 100); } sel = on;
+	}
+	int next() const { return n && there ? reg[at & 15] : 0xFF; } // the byte it will send
+	void take(uint8_t v) { if(n++) ++at; else { if(!(v & 128)) { printf("clock chip: A WRITE COMMAND (%02x)\n", v); fflush(stdout); exit(3); } if((v & 0x70) != 0x10) fault("a wrong command"); at = v & 15; ++reads; } }
+	// the same bit by bit: called with every clock of the chip, returns the data line
+	bool old = false; int bits = 0, in = 0, cur = 0xFF, pin = 1; double tr = -1e9;
+	int edge(double now, bool ce, bool clk, bool mosi) {
+		if(ce != sel) { select(ce, now); bits = 0; pin = 1; cur = 0xFF; old = clk; if(!ce) return 1; } if(!ce) { old = clk; return 1; }
+		if(clk && !old) { if(now - tr < 199.9) fault("clock faster than 5 MHz"); tr = now; in = (in << 1 | mosi) & 255; if(++bits == 8) { bits = 0; take(in); cur = next(); } }
+		if(!clk && old) pin = cur >> (7 - bits) & 1;
+		old = clk; return pin;
 	}
 };
 // A PS/2 device: sends bytes, takes bytes from the host. Lines are open drain; the host's wishes arrive after 5 us (shift register on the board).

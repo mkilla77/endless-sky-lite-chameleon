@@ -25,14 +25,17 @@ Most pictures: Creative Commons BY-SA 4.0. The changed pictures in ART.PAK are
 under the same licence as the originals they were made from.
 
 SAVED GAMES
-  All pilots and settings are kept in the file ESLITE/SAVES.DAT. The game never
-  writes to any other place on this card.
+  All pilots and settings are kept in the file ESLITE/SAVES.DAT. The game writes
+  only to this file. With the core eslite_a5 or a later one it also gives the
+  file the date and time of the save, from the Chameleon's clock (set it in the
+  Chameleon's menu). Nothing else on this card is ever changed.
   FIRST TIME: copy the empty SAVES.DAT into the folder ESLITE, ONCE. Never copy
   the empty file again later: it would replace your pilots.
   The game saves by itself when you land, when you take off, when you open the
   menu (Esc) on a planet and when you change a setting. After Esc on a planet
   you can switch the power off. A flight is not saved.
-  If the power fails while it saves, the save before that one is used.
+  If the power fails while it saves, the save before that one is used. Better
+  leave the power on until it has saved; that takes less than half a second.
   BACKUP: copy SAVES.DAT to your PC. To go back, copy it to the card again.
   Without this file the game runs too, but the pilots are lost at power-off.
   "THE CARD HAS CRASHED": leave the Chameleon on, take the card out, wait five

@@ -20,12 +20,12 @@ architecture eslite of chameleon2_toplevel is
 			sl, sr : out std_logic;
 			led : out std_logic_vector(2 downto 0); joy : in std_logic_vector(27 downto 0); keys : in std_logic_vector(63 downto 0); btn : in std_logic_vector(7 downto 0);
 			ps2i : in std_logic_vector(3 downto 0); ps2o : out std_logic_vector(3 downto 0);
-			spi_clk, spi_mosi : out std_logic; spi_miso : in std_logic; spi_cs : out std_logic;
+			spi_clk, spi_mosi : out std_logic; spi_miso : in std_logic; spi_cs, spi_rtc : out std_logic;
 			usb_ck, usb_rx, usb_cts_n : in std_logic; usb_tx : out std_logic;
 			sim_v, sim_wr : out std_logic; sim_a : out std_logic_vector(19 downto 0); sim_d : out std_logic_vector(31 downto 0); sim_rv : in std_logic; sim_q : in std_logic_vector(31 downto 0)
 		);
 	end component;
-	signal clk, mclk, pclk, rclk, locked, ena_1mhz, reset, arst, hs, vs, ir1, ir2, pstep, pup, pdone, spi_cs : std_logic;
+	signal clk, mclk, pclk, rclk, locked, ena_1mhz, reset, arst, hs, vs, ir1, ir2, pstep, pup, pdone, spi_cs, spi_rtc : std_logic;
 	signal rgb : std_logic_vector(14 downto 0);
 	signal sa : std_logic_vector(12 downto 0);
 	signal sba, sdqm : std_logic_vector(1 downto 0);
@@ -74,12 +74,12 @@ begin
 
 	core : chip port map (clk => clk, mclk => mclk, pclk => pclk, arst => arst, locked => locked, pdone => pdone, pstep => pstep, pup => pup, hs => hs, vs => vs, de => open, underrun => open, rgb => rgb,
 		sa => sa, sba => sba, scs_n => open, sras_n => ram_ras, scas_n => ram_cas, swe_n => ram_we, sdqm => sdqm, sdo => sdo, soe => soe, sdi => sdi, sl => sigma_l, sr => sigma_r,
-		led => led, joy => joy, keys => std_logic_vector(keys), btn => btn, ps2i => ps2i, ps2o => ps2o, spi_clk => spi_clk, spi_mosi => spi_mosi, spi_miso => spi_miso, spi_cs => spi_cs,
+		led => led, joy => joy, keys => std_logic_vector(keys), btn => btn, ps2i => ps2i, ps2o => ps2o, spi_clk => spi_clk, spi_mosi => spi_mosi, spi_miso => spi_miso, spi_cs => spi_cs, spi_rtc => spi_rtc,
 		usb_ck => usart_clk, usb_rx => usart_tx, usb_cts_n => usart_rts, usb_tx => usart_rx, sim_v => open, sim_wr => open, sim_a => open, sim_d => open, sim_rv => '0', sim_q => (others => '0'));
 
 	-- The flash chip holds the C64 core (slot 0). It shares the SPI lines, so its select line is fixed to "off" here: no program can reach it.
-	-- The clock chip (selected when high) is not used yet.
-	mmc_cs <= not spi_cs; flash_cs <= '1'; rtc_cs <= '0';
+	-- The clock chip is selected when high. spi.sv lets programs read it, never write to it.
+	mmc_cs <= not spi_cs; flash_cs <= '1'; rtc_cs <= spi_rtc;
 	ram_a <= unsigned(sa); ram_ba <= unsigned(sba); ram_ldqm <= sdqm(0); ram_udqm <= sdqm(1);
 	data : for i in 0 to 15 generate ram_d(i) <= sdo(i) when soe(i) = '1' else 'Z'; end generate;
 	sdi <= std_logic_vector(ram_d);

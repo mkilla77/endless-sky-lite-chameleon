@@ -1,8 +1,10 @@
 /* See save.h. CC0. */
 #include "save.h"
+#include "clock.h"
 struct saves saves;
 enum { HEAD = 0x56535345, PLACE = 0x50535345, PIECES = 64, PART = 8 };
 static struct { u from, at, count; } piece[PIECES]; static u pieces; /* sectors of the file, and where they lie on the card */
+static u entry, offset, first;                                 /* the file's own entry in the folder: sector, byte; its first cluster */
 static u part[PART * 128]; static u opened;                    /* sd.again when the file was found: does it still count? */
 static u crc32(u c, const void *from, u n) {
 	static u t[256]; const u8 *p = from; if(!t[1]) for(u i = 0; i < 256; ++i) { u v = i; for(u j = 0; j < 8; ++j) v = v >> 1 ^ (v & 1 ? 0xEDB88320u : 0); t[i] = v; }
@@ -19,14 +21,15 @@ static u start(u p) { return SAVE_FIRST + p * SAVE_ROOM; }
 static u unread; /* a place could not even be read */
 static u good(u p, struct saves *s) { /* a place whose first sector and data are both right */
 	if(get(start(p), part, 1)) { unread = 1; return 0; } if(part[0] != PLACE || part[1] != 1 || part[127] != crc32(0, part, 508)) return 0;
-	*s = (struct saves){1, part[2], p, part[3], part[4], 0}; if(!s->number || !s->bytes || s->bytes > SAVE_MOST || part[5] != p) return 0;
+	*s = (struct saves){1, part[2], p, part[3], part[4], 0, 0, 0}; if(!s->number || !s->bytes || s->bytes > SAVE_MOST || part[5] != p) return 0;
 	u c = 0; for(u at = 0; at < s->bytes; at += sizeof part) { u n = s->bytes - at < sizeof part ? s->bytes - at : sizeof part; if(get(start(p) + 1 + at / 512, part, (n + 511) / 512)) { unread = 1; return 0; } c = crc32(c, part, n); }
 	return c == s->check;
 }
 const char *saveOpen(void) {
-	struct file f; u r; saves = (struct saves){0, 0, 0, 0, 0, 0}; pieces = 0; sdForbid();
+	struct file f; u r; saves = (struct saves){0, 0, 0, 0, 0, 0, 0, 0}; pieces = entry = 0; sdForbid();
 	if((r = fatFind("ESLITE/SAVES.DAT", &f))) return r == FAT_NOTFOUND ? "THE CARD HAS NO FILE ESLITE/SAVES.DAT" : fatText(r);
 	if(f.dir || f.size != SAVE_SECTORS * 512) return "ESLITE/SAVES.DAT HAS THE WRONG SIZE";
+	entry = f.sector; offset = f.offset; first = f.first;
 	u c = f.first, have = ~0u, s = 0; do { /* where it lies: the chain of clusters */
 		if(c < 2 || c >= fat.clusters + 2) return fatText(FAT_BROKEN);
 		u at = fat.data + (c - 2) * fat.per, n = SAVE_SECTORS - s < fat.per ? SAVE_SECTORS - s : fat.per;
@@ -68,7 +71,15 @@ static const char *store(const void *from_, u n) {
 	for(i = 0; i < 128; ++i) part[i] = 0;
 	if((r = get(s, part, 1))) return fatText(r);
 	if(part[0] != PLACE || part[2] != number || part[127] != crc32(0, part, 508)) return "THE CARD DID NOT KEEP WHAT WAS WRITTEN";
-	saves = (struct saves){1, number, p, n, c, now() - t}; return 0;
+	saves = (struct saves){1, number, p, n, c, now() - t, 0, 0}; return 0;
+}
+static const char *date(void) { /* the file's date in its folder = now. The folder's sector is read afresh, and it must still be the one that was found */
+	struct clock at; const char *e = clockRead(&at); u r, c; u8 *d = (u8 *)part + offset; if(e) return e; if((r = entry ? sdRead(entry, part, 1) : SD_ADDRESS)) return fatText(r);
+	for(u i = 0; i < 11; ++i) if(d[i] != (u8)"SAVES   DAT"[i]) return "THE FILE'S ENTRY IS NOT WHERE IT WAS";
+	if(d[11] & 0x18 || ((d[21] << 8 | d[20]) << 16 | d[27] << 8 | d[26]) != (int)first || (d[31] << 24 | d[30] << 16 | d[29] << 8 | d[28]) != SAVE_SECTORS * 512) return "THE FILE'S ENTRY IS NOT WHERE IT WAS";
+	const u when = clockFat(&at); d[22] = when; d[23] = when >> 8; d[18] = d[24] = when >> 16; d[19] = d[25] = when >> 24; c = crc32(0, part, 512); /* written at, last used on, written on */
+	if((r = sdAllow(entry, 1))) return fatText(r); r = sdWrite(entry, part, 1); sdTake(); if(r || (r = sdRead(entry, part, 1))) return fatText(r);
+	if(crc32(0, part, 512) != c) return "THE CARD DID NOT KEEP WHAT WAS WRITTEN"; saves.dated = when; return 0;
 }
 const char *saveWrite(const void *from, u n) {
 	const char *e; u r; sd.slips = 0; if(!n || n > SAVE_MOST) return "TOO MUCH TO SAVE";
@@ -76,7 +87,7 @@ const char *saveWrite(const void *from, u n) {
 		/* The card was started again since the file was found, so it may have been in a PC: look again where the file lies, and which save in it is the newest. */
 		if(sd.again != opened) { if((r = fatMount())) return fatText(r); if((e = saveOpen())) return e; }
 		if(!saves.ready) return "NO FILE FOR SAVED GAMES";
-		if(!(e = store(from, n))) { opened = sd.again; return 0; }
+		const u number = saves.number; if(!(e = store(from, n))) { opened = sd.again; if(saves.number != number) saves.undated = sd.slips ? "THE CARD HAD TROUBLE" : date(); return 0; }
 		if(i || sd.again == opened || sd.slips > 3) return e; /* more than three tries: enough */
 	}
 }

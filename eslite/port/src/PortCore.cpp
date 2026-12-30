@@ -45,6 +45,7 @@ namespace PortCore {
 extern "C" {
 #include "fat.h"
 #include "input.h"
+#include "clock.h"
 #include "save.h"
 #include "snd.h"
 	extern volatile uint32_t hwRun;
@@ -234,6 +235,11 @@ namespace PortCore {
 			printf("SAVES: IN MEMORY ONLY: %s\n", noFile);
 		else
 			printf("SAVES: on the card, number %u, %u bytes\n", saves.number, saves.bytes);
+		struct clock time;
+		if(const char *why = clockRead(&time))
+			printf("CLOCK: %s\n", why);
+		else
+			printf("CLOCK: %04u-%02u-%02u %02u:%02u:%02u\n", time.year, time.month, time.day, time.hour, time.minute, time.second);
 		inputTrap = hwTrap;
 		inputStart();
 		PortStick::Settle();
@@ -403,7 +409,13 @@ namespace PortCore {
 		if(why)
 			printf("NOT SAVED on the card: %s\n", why);
 		else
+		{
 			printf("SAVED on the card: number %u, %u bytes, %u ms\n", saves.number, saves.bytes, saves.time / 1000);
+			if(const u d = saves.dated)
+				printf("DATED %04u-%02u-%02u %02u:%02u:%02u\n", (d >> 25) + 1980, d >> 21 & 15, d >> 16 & 31, d >> 11 & 31, d >> 5 & 63, (d & 31) * 2);
+			else if(saves.undated && IO(0x58) >= CLOCK_CORE)
+				printf("NOT DATED: %s\n", saves.undated);
+		}
 		return why;
 	}
 

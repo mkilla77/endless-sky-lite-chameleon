@@ -6,7 +6,7 @@
 # slow: the card is busy for 2.5 seconds after a block; stuck: for ever. It must never be started again in that time (a fault, so the emulator's exit code is not 0).
 # crash: the card's controller crashes (seen on the board on 2026-12-30); after 9 s it is taken out and put in again: then the game must save by itself. crashed: it stays in: no write command.
 # other: another card is put in while a block is written: it must not get one single write command. pull: the card is out for three seconds.
-V=$1; C=${2:-26122901}; W=/work/eslite; X=/b/cardfail-$V-$C; N=cardfail-$V-$C; D=/b/card/$N; S="python3 $W/tools/cardsaves.py"; mkdir -p $X; rm -f $X/*; cd $W; bad=0
+V=$1; C=${2:-26123001}; W=/work/eslite; X=/b/cardfail-$V-$C; N=cardfail-$V-$C; D=/b/card/$N; S="python3 $W/tools/cardsaves.py"; mkdir -p $X; rm -f $X/*; cd $W; bad=0
 bash tools/mkgame.sh $V $N > $X/mk.txt 2>&1 || { tail -5 $X/mk.txt; exit 1; }
 $S put $D.img ${OLD:-/b/saves-rv32fc-h6/good.dat}; printf '9000 shot start\n10800 shot wait\n27000 shot end\n28000 end\n' > $X/ev.txt
 run() { local n=$1; shift; cp --sparse=always $D.img $X/$n.img; nice timeout 110 ${EMU:-/b/emu5} $X/$n.img $D/ESLITE.BIN --core $C --seconds 45 --timed 1.09 --keep 1 --shots $X --log $X/$n.log --events <(sed "s/shot /shot $n-/; s/^27000/${E:-27}000/; s/^28000/$((${E:-27} + 1))000/" $X/ev.txt) "$@" > $X/$n.emu 2>&1; echo $? > $X/$n.exit; $S same $X/$n.img $D.img > $X/$n.same || echo WRONG >> $X/$n.same; }

@@ -2,14 +2,14 @@
 // (chip/board), so that the simulation (chip/sim) runs exactly what Quartus compiles.
 // Clocks: clk CPU, blitter, devices; mclk SDRAM; pclk pixels. They are treated as unrelated; every crossing goes through a FIFO or a
 // two-step synchroniser.
-module chip #(parameter CLKS = 100, BOOT = 1, INIT = 27000, tREFI = 1030, tRCD = 3, tRP = 3, tRC = 9, tRAS = 6, tWR = 2, tRRD = 2, CL = 3, BUILD = 32'h26122901, ROM = "rom.hex") (
+module chip #(parameter CLKS = 100, BOOT = 1, INIT = 27000, tREFI = 1030, tRCD = 3, tRP = 3, tRC = 9, tRAS = 6, tWR = 2, tRRD = 2, CL = 2, BUILD = 32'h26123001, ROM = "rom.hex") (
 	input  logic clk, mclk, pclk, arst,                      // arst: may come at any time
 	input  logic locked, pdone, output logic pstep, pup,     // the PLL: moves the clock of the SDRAM chip (ramphase.sv)
 	output logic hs, vs, de, underrun, output logic [14:0] rgb,
 	output logic [12:0] sa, output logic [1:0] sba, output logic scs_n, sras_n, scas_n, swe_n, output logic [1:0] sdqm, output logic [15:0] sdo, soe, input logic [15:0] sdi,
 	output logic sl, sr,
 	output logic [2:0] led, input logic [27:0] joy, input logic [63:0] keys, input logic [7:0] btn, input logic [3:0] ps2i, output logic [3:0] ps2o,
-	output logic spi_clk, spi_mosi, input logic spi_miso, output logic spi_cs,  // the SD card's select line; there is none for the flash chip
+	output logic spi_clk, spi_mosi, input logic spi_miso, output logic spi_cs, spi_rtc,  // the select lines of SD card and clock chip; there is none for the flash chip
 	input  logic usb_ck, usb_rx, usb_cts_n, output logic usb_tx,
 	output logic sim_v, sim_wr, output logic [19:0] sim_a, output logic [31:0] sim_d, input logic sim_rv, input logic [31:0] sim_q);
 
@@ -50,7 +50,7 @@ module chip #(parameter CLKS = 100, BOOT = 1, INIT = 27000, tREFI = 1030, tRCD =
 	// ---- devices
 	logic bstart, showt, bbusy, showb, vsync, reconf, aw, airq; logic [22:0] bcmds; logic [18:0] bfb, show; logic [3:0] rslot; logic [4:0] slot; logic [5:0] aa; logic [31:0] ad, aq, usec; logic pht, phd; logic [8:0] phs; logic sd_v; logic [22:0] sd_a; logic [31:0] sd_d;
 	io #(.CLKS(CLKS), .BOOT(BOOT), .BUILD(BUILD)) dev (.clk, .rst(irst), .io_v, .io_wr, .io_a, .io_d, .io_rv, .io_q, .boot, .irq, .bstart, .bcmds, .bfb, .show, .showt, .bbusy, .showb, .vsync, .led, .reconf, .rslot, .slot,
-		.joy, .keys, .btn, .ps2i, .ps2o, .spi_clk, .spi_mosi, .spi_miso, .spi_cs, .sd_v, .sd_a, .sd_d, .sd_ack(x_ack && xs[1]), .pht, .phd, .phs, .usec, .aw, .aa, .ad, .aq, .airq, .sim_v, .sim_rv, .sim_q);
+		.joy, .keys, .btn, .ps2i, .ps2o, .spi_clk, .spi_mosi, .spi_miso, .spi_cs, .spi_rtc, .sd_v, .sd_a, .sd_d, .sd_ack(x_ack && xs[1]), .pht, .phd, .phs, .usec, .aw, .aa, .ad, .aq, .airq, .sim_v, .sim_rv, .sim_q);
 	ramphase rp (.clk, .pht, .phd, .phs, .pclk, .locked, .pdone, .pstep, .pup);
 	always_ff @(posedge clk) begin sim_wr <= io_wr; sim_a <= io_a; sim_d <= io_d; end // together with sim_v
 	logic a_v, a_ack, a_rv; logic [22:0] a_a;

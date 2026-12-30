@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Makes the flash file of a finished compile and checks it. Writes a file on the PC, nothing else.
   flashfile.py <run, e.g. chip_a1_s5> <name, e.g. eslite_a1> [--trial]     --trial: only in the run's folder, also for a run that is not good enough
-Checks: every clock met at all corners; the SDRAM clock's counter; flash chip and clock chip locked in the compiled netlist; the boot program in the
+Checks: every clock met at all corners; the SDRAM clock's counter; flash chip locked in the compiled netlist, clock chip connected (chip/sim/devtest.sh tests that it can only be read); the boot program in the
 file is the present one; the file's beginning and size as in the cores that work on this board; the power estimate."""
 import hashlib, json, os, re, shutil, subprocess, sys
 J = os.path.join; HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); Q = os.environ.get("QUARTUS_BIN", r"C:\intelFPGA_lite\18.1\quartus\bin64"); sys.path.insert(0, J(ROOT, "board")); import flash
@@ -14,7 +14,7 @@ def tool(t, *args):
 rows = [l.rstrip("\n").split("\t") for l in open(J(HERE, "chip_results.tsv"), encoding="utf-8") if l.startswith(run + "\t")]; row = rows[-1]
 sta = open(J(d, "out", "chip.sta.summary"), errors="replace").read(); slack = [float(x) for x in re.findall(r"^Slack : (-?[\d.]+)", sta, re.M)]; check(len(slack) > 20 and min(slack) >= 0, "timing: %d checks at all corners, smallest reserve %.3f ns" % (len(slack), min(slack)))
 import pllcheck; k = pllcheck.moved(pllcheck.netlist(d)); check(k == 3 and "WRONG" not in "\t".join(row), "the step input moves clk%s of the PLL (3 = the SDRAM chip's clock), worked out from the netlist" % k)
-m = open(J(d, "out", "chip.map.rpt"), errors="replace").read(); stuck = dict(re.findall(r'Pin "(\w+)" is stuck at (VCC|GND)', m)); check(stuck.get("flash_cs") == "VCC", "flash chip: its select line is stuck at %s (VCC = never selected)" % stuck.get("flash_cs")); check(stuck.get("rtc_cs") == "GND", "clock chip: its select line is stuck at %s (GND = never selected)" % stuck.get("rtc_cs"))
+m = open(J(d, "out", "chip.map.rpt"), errors="replace").read(); stuck = dict(re.findall(r'Pin "(\w+)" is stuck at (VCC|GND)', m)); check(stuck.get("flash_cs") == "VCC", "flash chip: its select line is stuck at %s (VCC = never selected)" % stuck.get("flash_cs")); fr = open(J(d, "out", "chip.fit.rpt"), errors="replace").read(); check("rtc_cs" not in stuck and re.search(r"(?m)^; rtc_cs +; N6 ", fr) is not None, "clock chip: its select line is driven by the chip, pin N6")
 check(open(J(d, "rom.hex")).read() == open(J(ROOT, "chip", "rom", "rom.hex")).read(), "boot program: the present one")
 build = int(re.search(r"BUILD = 32'h([0-9a-fA-F]+)", open(J(ROOT, "chip", "rtl", "chip.sv"), encoding="utf-8").read())[1], 16)
 q = open(J(d, "chip.qsf")).read()

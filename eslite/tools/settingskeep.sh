@@ -1,7 +1,7 @@
 #!/bin/bash
 # Work container: do changed settings, keys and sound sliders live on - after a second pilot and after switching off and on?  settingskeep.sh VARIANT [core number]
 # (scripts settings1.txt, settings2.txt; the middle of the six pages must be the same picture each time)
-V=$1; C=${2:-26122901}; W=/work/eslite; X=/b/setkeep-$V-$C; E=${EMU:-/b/emu5}; S="python3 $W/tools/cardsaves.py"; mkdir -p $X; rm -rf $X/*; cd $W
+V=$1; C=${2:-26123001}; W=/work/eslite; X=/b/setkeep-$V-$C; E=${EMU:-/b/emu5}; S="python3 $W/tools/cardsaves.py"; mkdir -p $X; rm -rf $X/*; cd $W
 for n in 1 2; do bash tools/mkgame.sh $V settings$n-$V-$C --script $W/game/scripts/settings$n.txt > $X/card$n.txt 2>&1 & done; wait
 printf 'log END of the script\n+300 end\n' > $X/end.txt
 for n in 1 2; do cp --sparse=always /b/card/settings$n-$V-$C.img $X/$n.img; [ $n = 2 ] && $S get $X/1.img $X/1.dat && $S put $X/2.img $X/1.dat

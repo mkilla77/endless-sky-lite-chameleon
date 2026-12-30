@@ -55,7 +55,7 @@ else
   # The core's drivers (soft/), only in the hardware firmware.
   ifneq ($(findstring ES_HW,$(OPT)),)
     SOFT ?= /work/soft
-    SOFT_SRCS := sd fat save input snd text
+    SOFT_SRCS := sd fat save clock input snd text
     PREINCLUDE += -I$(SOFT)
   endif
 endif

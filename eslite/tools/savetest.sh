@@ -2,7 +2,7 @@
 # Work container: saved games on the card, played in the emulator: savetest.sh VARIANT [core number]   (scripts saves1.txt, saves2.txt)
 # 1. play with an empty SAVES.DAT, power off, take that file to a second card and go on; 2. the power goes off in the middle of a save, at several blocks:
 # afterwards the game starts with the save before it; 3. bad cards; 4. a card without the file. Nothing else on the cards may change.
-V=$1; C=${2:-26122901}; W=/work/eslite; X=/b/saves-$V; E=${EMU:-/b/emu5}; S="python3 $W/tools/cardsaves.py"; mkdir -p $X; rm -rf $X/*; cd $W; bad=0
+V=$1; C=${2:-26123001}; W=/work/eslite; X=/b/saves-$V; E=${EMU:-/b/emu5}; S="python3 $W/tools/cardsaves.py"; mkdir -p $X; rm -rf $X/*; cd $W; bad=0
 for n in 1 2; do bash tools/mkgame.sh $V saves$n-$V --script $W/game/scripts/saves$n.txt > $X/card$n.txt 2>&1 & done; wait
 printf 'log END of the script\n+300 end\n' > $X/end.txt
 play() { local n=$1 k=$2; shift 2; nice $E $X/$n.img /b/card/saves$k-$V/ESLITE.BIN --core $C --seconds ${T:-150} --timed 1.09 --events $X/end.txt --shots $X/$n --log $X/$n.log "$@" > $X/$n.emu 2>&1; echo $? > $X/$n.exit; }

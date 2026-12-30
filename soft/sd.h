@@ -13,8 +13,9 @@ u sdStart(u sector, void *to, u count); u sdBusy(void); u sdEnd(void);
 extern u sdDivider;                               /* 1 = 25 MHz, 2 = 16.7, 3 = 12.5; bit 9: read the card's answers 10 ns earlier (margin test) */
 #ifdef SD_WRITE
 /* Writing. Only into areas that were named with sdAllow before; everything else is refused before the card gets a command. */
-u sdAllow(u first, u count);                      /* up to 64 areas */
+u sdAllow(u first, u count);                      /* up to 65 areas */
 void sdForbid(void);                              /* none any more */
+void sdTake(void);                                /* the area named last not any more */
 u sdWrite(u sector, const void *from, u count);   /* waits until the card has stored it; tries four times, the last time block by block. All sectors must lie in one area.
 	If the card does not even take the first command, it may have been out of its place: then all areas are forgotten, and the caller has to look again where its file lies */
 #endif

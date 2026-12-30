@@ -6,7 +6,7 @@
 //   20 W   bit 0 boot ROM off, 1 green LED, 2 red LED, 3 drive LED; bit 8: start flash slot in bits 12-15 (reconfigures the FPGA). R the same, bits 16-20: slot this core came from
 //   24 R   joysticks 1 and 2 (bits 0-6, 8-14), 3 and 4 (16-22, 24-30)            28, 2C R C64 keys    30 R buttons, restore, dock, card
 //   34 R   keyboard byte, bit 8 new, bit 9 parity error    38 R the same for the mouse         3C W PS/2 lines: 0 kbd clk, 1 kbd dat, 2 mouse clk, 3 mouse dat (0 = pull low), R line state
-//   40, 44, 48, 54   SD card and its copy unit: spi.sv. The flash chip and the clock chip are on the same lines but cannot be selected
+//   40, 44, 48, 54   SD card and its copy unit, clock chip (reading only): spi.sv. The flash chip is on the same lines but cannot be selected
 //   4C W   timer interrupt every n microseconds (0 = off)
 //   50 W   move the SDRAM chip's clock by one step of the PLL (312.5 ps): bit 1 = 1 later, 0 earlier. R bits 0-7 steps moved so far (signed), bit 8 busy (ramphase.sv)
 //   58 R   build number of this core
@@ -19,7 +19,7 @@ module io #(parameter CLKS = 100, BOOT = 1, BUILD = 0) (                 // cloc
 	output logic [2:0] led, output logic reconf, output logic [3:0] rslot, input logic [4:0] slot,
 	input  logic [27:0] joy, input logic [63:0] keys, input logic [7:0] btn,
 	input  logic [3:0] ps2i, output logic [3:0] ps2o,
-	output logic spi_clk, spi_mosi, input logic spi_miso, output logic spi_cs, output logic sd_v, output logic [22:0] sd_a, output logic [31:0] sd_d, input logic sd_ack,
+	output logic spi_clk, spi_mosi, input logic spi_miso, output logic spi_cs, spi_rtc, output logic sd_v, output logic [22:0] sd_a, output logic [31:0] sd_d, input logic sd_ack,
 	output logic pht, phd, input logic [8:0] phs, output logic [31:0] usec,
 	output logic aw, output logic [5:0] aa, output logic [31:0] ad, input logic [31:0] aq, input logic airq,
 	output logic sim_v, input logic sim_rv, input logic [31:0] sim_q);
@@ -48,7 +48,7 @@ module io #(parameter CLKS = 100, BOOT = 1, BUILD = 0) (                 // cloc
 	// ---- SD card
 	logic [31:0] ssh; logic sbusy; logic [9:0] sstat; logic wr; assign wr = io_v && io_wr && !io_a[19];
 	spi sd (.clk, .rst, .w40(wr && io_a[7:2] == 6'h10), .w44(wr && io_a[7:2] == 6'h11), .w48(wr && io_a[7:2] == 6'h12), .w54(wr && io_a[7:2] == 6'h15), .d(io_d), .sh(ssh), .busy(sbusy), .stat(sstat),
-		.spi_clk, .spi_mosi, .spi_miso, .spi_cs, .m_v(sd_v), .m_a(sd_a), .m_d(sd_d), .m_ack(sd_ack));
+		.spi_clk, .spi_mosi, .spi_miso, .spi_cs, .spi_rtc, .m_v(sd_v), .m_a(sd_a), .m_d(sd_d), .m_ack(sd_ack));
 	initial pht = 1'b0;                                      // not reset: a change is a step of the PLL
 	// ---- registers
 	assign irq = |(iw & ien);
