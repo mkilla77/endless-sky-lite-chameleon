@@ -1,0 +1,6 @@
+qA VxA cpu=90 sdram=120
+qM VxM cpu=90 sdram=120
+qN VxN cpu=90 sdram=120
+qO VxO cpu=90 sdram=120
+qP VxP cpu=90 sdram=120
+qQ VxQ cpu=90 sdram=120

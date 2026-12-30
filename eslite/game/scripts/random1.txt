@@ -1,0 +1,32 @@
+# 3000 random key presses and mouse clicks after the start, seed 1.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+key d
+wait 60
+talk
+random 9000 1
+print
+shot 01
+quit

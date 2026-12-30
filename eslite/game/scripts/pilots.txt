@@ -1,0 +1,74 @@
+# Two pilots: the second one and going back to the first need a fresh universe each time.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+key d
+wait 60
+talk
+until flying 600
+print
+key Escape
+wait 20
+shot 01-menu
+key l
+wait 20
+shot 02-pilots
+key n
+wait 20
+key s
+wait 30
+print
+shot 03-second
+text Bob
+key Tab
+text Two
+key Return
+wait 20
+key Return
+wait 20
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+print
+key Escape
+wait 20
+key l
+wait 20
+shot 04-both
+key Down
+wait 10
+key Up
+wait 10
+shot 05-chosen
+key l
+wait 30
+print
+shot 06-loaded
+quit

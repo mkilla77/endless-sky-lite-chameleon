@@ -1,0 +1,16 @@
+# Quit in the title menu: a question first, "Cancel" chosen; then really.
+wait 60
+key q
+wait 40
+shot quit-1
+key Return
+wait 40
+shot quit-2
+key q
+wait 20
+key Right
+wait 20
+shot quit-3
+key Return
+wait 200
+print

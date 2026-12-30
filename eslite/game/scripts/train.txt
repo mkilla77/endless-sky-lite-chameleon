@@ -1,0 +1,226 @@
+# What the compiler learns from (tools/gamebuild.sh): flying, fights with 6, 10 and 20 ships, landing, the planet's screens, the maps, two jumps.
+# A long flight without loading the game again: 13 systems, in each a fight, a landing, the port, trade, outfits and jobs: For memory and speed (about 30 minutes).
+# The whole round: buy a ship, outfits, trade, take off, map, jump, land, sell.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+talk
+key t
+wait 30
+key Down
+key Return
+wait 30
+key p
+wait 60
+talk
+key j
+wait 40
+key Down
+wait 30
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key o
+wait 60
+key l
+wait 20
+talk
+key i
+wait 40
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key d
+wait 60
+talk
+until flying 900
+heal always
+wait 600
+key m
+wait 60
+key Escape
+wait 6
+goto Arcturus
+key j
+until system Arcturus 7000
+fleet Small Southern Pirates 6 ahead
+key r
+down Tab
+wait 1200
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 30
+key Down
+key Return
+wait 30
+key p
+wait 60
+talk
+key j
+wait 40
+key Down
+wait 30
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key o
+wait 60
+key l
+wait 20
+talk
+key i
+wait 40
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key d
+wait 60
+talk
+until flying 900
+heal always
+wait 600
+key m
+wait 60
+key Escape
+wait 6
+goto Rutilicus
+key j
+until system Rutilicus 7000
+fleet Small Southern Pirates 10 ahead
+key r
+down Tab
+wait 1200
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 30
+key Down
+key Return
+wait 30
+key p
+wait 60
+talk
+key j
+wait 40
+key Down
+wait 30
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key o
+wait 60
+key l
+wait 20
+talk
+key i
+wait 40
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key d
+wait 60
+talk
+until flying 900
+heal always
+wait 600
+key m
+wait 60
+key Escape
+wait 6
+goto Cebalrai
+key j
+until system Cebalrai 7000
+fleet Large Southern Pirates 20 ahead
+key r
+down Tab
+wait 1200
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 30
+key Down
+key Return
+wait 30
+key p
+wait 60
+talk
+key j
+wait 40
+key Down
+wait 30
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key o
+wait 60
+key l
+wait 20
+talk
+key i
+wait 40
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key d
+wait 60
+talk
+until flying 900
+heal always
+wait 600
+print
+# Battles: 10 ships shoot at each other, then 20.
+fleet Large Southern Pirates 5 ahead
+fleet Large Republic 5 ahead
+key r
+down Tab
+wait 1000
+print
+fleet Large Southern Pirates 5 ahead
+fleet Large Republic 5 ahead
+wait 800
+fleet Large Southern Pirates 10 ahead
+fleet Large Republic 10 ahead
+wait 500
+up Tab
+print
+expect flying
+quit

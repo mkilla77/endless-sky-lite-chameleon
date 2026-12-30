@@ -1,0 +1,73 @@
+# Test of the devices: PS/2 keyboard, mouse, C64 keyboard and joystick, in the title menu and in flight (emu --mouse --events input.txt, no game script).
+log CORE
++4000 shot 1-title
+# keyboard: n = new pilot, s = start, name with a capital letter
++300 key n
++600 key s
++600 down shift
++100 key m
++100 up shift
++100 key i
++150 key a
++150 key tab
++150 key t
++150 key e
++150 key s
++150 key t
++300 shot 2-name
++200 key return
++800 key return
++800 shot 3-ships
+# joystick 2: fire = Return: the help window goes away
++200 joy 2 16
++100 joy 2 0
++500 shot 4-joy
+# mouse: to the Star Barge, then a click
++200 mouse -100 0 0
++100 mouse -110 -80 0
++100 mouse 0 -10 0
++200 mouse 0 0 1
++100 mouse 0 0 0
++800 shot 5-mouse
+# C64 keyboard: b (key 28: bit 35) = buy, RETURN (key 1: bit 8) = the name is fine
++100 c64 FFFFFFF7FFFFFFFF
++100 c64 FFFFFFFFFFFFFFFF
++600 shot 6-c64
++100 c64 FFFFFFFFFFFFFEFF
++100 c64 FFFFFFFFFFFFFFFF
++800 shot 7-bought
++200 key l
++800 joy 2 16
++100 joy 2 0
++600 joy 2 16
++100 joy 2 0
++600 joy 2 16
++100 joy 2 0
++600 joy 2 16
++100 joy 2 0
++600 joy 2 16
++100 joy 2 0
++600 joy 2 16
++100 joy 2 0
++600 joy 2 16
++100 joy 2 0
++600 joy 2 16
++100 joy 2 0
++800 key d
++800 joy 2 16
++100 joy 2 0
++800 joy 2 16
++100 joy 2 0
++3000 shot 8-flight
+# joystick in flight: right and forward; then the C64's cursor keys with shift (up)
++200 joy 2 8
++500 shot 9-right
++100 joy 2 1
++1500 shot 10-thrust
++100 joy 2 0
++100 c64 FFFFFFFFFFFFFFFF
++100 c64 FDFFFFFFFFFFFFFE
++100 c64 FFFFFFFFFFFFFFFF
++100 key f3
++1500 shot 11-speed
++100 end

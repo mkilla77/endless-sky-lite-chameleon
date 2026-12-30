@@ -1,0 +1,38 @@
+# Nothing but the game's own traffic in Alioth for three minutes: one of the busiest systems (the user's slow moments of 2026-12-30). tools/limittest.sh puts the limit in.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+talk
+key d
+wait 60
+talk
+until flying 600
+heal always
+limit 24
+enter Alioth
+repeat 36
+wait 300
+print
+end
+quit

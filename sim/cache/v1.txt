@@ -1,0 +1,10 @@
+q0 VxA cpu=90 sdram=120
+q0d8 VxA cpu=90 sdram=120 depth=8
+qi1 VxA cpu=90 sdram=120 depth=8 ipre=1
+qi2 VxA cpu=90 sdram=120 depth=8 ipre=2
+qi3 VxA cpu=90 sdram=120 depth=8 ipre=3
+qd1 VxA cpu=90 sdram=120 depth=8 dpre=1
+qd4 VxA cpu=90 sdram=120 depth=8 dpre=4
+qd16 VxA cpu=90 sdram=120 depth=8 dpre=16
+qi1d4 VxA cpu=90 sdram=120 depth=8 ipre=1 dpre=4
+qi2d4 VxA cpu=90 sdram=120 depth=8 ipre=2 dpre=4

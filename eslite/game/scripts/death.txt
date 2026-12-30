@@ -1,0 +1,54 @@
+# Losing the ship: the game over menu, and reloading the saved game (the game memory is loaded again).
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+key d
+wait 60
+talk
+until flying 600
+print
+# Bounty hunters want nothing but the player. Pirates often only disable and plunder the ship and then leave it alone, and friendly ships help (one play in four failed so).
+clear
+fleet Hired Guns 10 ahead
+until dead 3600
+print
+wait 60
+shot 01-dead
+key Escape
+until menu 300
+wait 30
+shot 02-menu
+key r
+wait 30
+print
+expect landed
+shot 03-reloaded
+key d
+wait 60
+talk
+until flying 600
+wait 60
+shot 04-flying
+print
+quit

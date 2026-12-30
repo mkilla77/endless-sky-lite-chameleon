@@ -1,0 +1,95 @@
+# The setting "Asteroid fields" in Ascella, the system with the most asteroids: 2 all, 1 only those that can be mined, 0 none; by the page and in the middle of fights.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+talk
+key d
+wait 60
+talk
+until flying 600
+heal always
+enter Ascella
+wait 60
+expect rocks some
+expect mines some
+shot rocks-all
+fleet Large Southern Pirates 3 ahead
+fleet Large Militia 3 ahead
+wait 900
+key Escape
+wait 20
+key p
+wait 10
+key s
+wait 10
+expect asteroids 2
+click 130 -87
+wait 6
+expect asteroids 1
+shot rocks-page
+move 128 -87
+wait 200
+shot rocks-tip
+key Escape
+wait 20
+key Escape
+wait 60
+expect flying
+expect rocks none
+expect mines some
+shot rocks-mines
+fleet Large Southern Pirates 3 ahead
+fleet Large Militia 3 ahead
+wait 600
+asteroids 0
+wait 60
+expect rocks none
+expect mines none
+shot rocks-none
+fleet Large Southern Pirates 3 ahead
+fleet Large Militia 3 ahead
+wait 600
+asteroids 2
+wait 60
+expect rocks some
+expect mines some
+wait 600
+asteroids 1
+wait 200
+asteroids 2
+wait 200
+asteroids 0
+wait 100
+enter Alioth
+wait 100
+expect rocks none
+asteroids 2
+wait 2
+enter Ascella
+wait 600
+expect rocks some
+expect mines some
+print
+end
+quit

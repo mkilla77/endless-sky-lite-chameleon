@@ -1,0 +1,60 @@
+# The first dock: button 3 of port 2 arrives as button 2 of port 4 (port/src/PortStick.cpp, Shared). On the joystick page button 3 is Return and changes the marked option, button 2 is Escape.
+wait 60
+nohelp
+key p
+wait 10
+key j
+wait 10
+expect port 2, 3 or 4
+# port 2 is used, port 4 has never shown anything else: it is button 3
+joy 2 8 1
+wait 4
+joy 4 32 4
+wait 10
+expect port 2
+key Left
+wait 4
+expect port 2, 3 or 4
+# the second dock has a line of its own for it
+joy 2 64 4
+wait 10
+expect port 2
+key Left
+wait 4
+# a joystick in port 4 moves: from now on its button 2 is button 2, and the page closes
+joy 4 4 1
+wait 4
+joy 4 32 4
+wait 20
+expect menu
+expect port 2, 3 or 4
+key Right
+wait 4
+expect port 2, 3 or 4
+# only port 2 is chosen: port 4 cannot be meant, so it is button 3 again
+key p
+wait 10
+key j
+wait 10
+key Right
+wait 4
+expect port 2
+joy 4 32 4
+wait 10
+expect port 3
+# only port 1: its button 3 is button 2 of port 3
+key Left
+wait 4
+key Left
+wait 4
+key Left
+wait 4
+key Left
+wait 4
+expect port 1
+joy 1 4 1
+wait 4
+joy 3 32 4
+wait 10
+expect port off
+quit

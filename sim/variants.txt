@@ -1,0 +1,18 @@
+v100 VxA
+v90 VxA cpu=90 sdram=120
+v90-133 VxA cpu=90
+v95 VxA cpu=95
+v100-114 VxA sdram=114
+v100-100 VxA sdram=100
+v90-90 VxA cpu=90 sdram=90
+nomerge VxA merge=4
+merge32 VxA merge=32
+depth2 VxA depth=2
+depth8 VxA depth=8
+depth16 VxA depth=16
+age4 VxA age=4
+age64 VxA age=64
+notraffic VxA scan=0 blit=none
+ideal9 VxA ideal=9
+dcache8 VxD
+predict1 VxI

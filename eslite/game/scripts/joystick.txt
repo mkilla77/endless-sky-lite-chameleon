@@ -1,0 +1,340 @@
+# The joystick page of the settings, by keys and by clicks, then a flight with nothing but the joystick in port 2: thrust, star map, landing, jump.
+wait 60
+nohelp
+key p
+wait 10
+key j
+wait 10
+shot joy-1-page
+expect port 2, 3 or 4
+expect stick 0 Forward thrust
+expect stick 5 Fire secondary weapon
+expect stick 6 Stop your ship
+expect stick 7 Initiate hyperspace jump
+expect stick 8 Land on planet / station
+expect stick 9 Select nearest hostile ship
+expect stick 10 View star map
+expect hold button 2
+# "Port" is marked: right and left change it, all the way around
+key Right
+wait 4
+expect port 2
+key Left
+wait 4
+key Left
+wait 4
+expect port off
+key Right
+wait 4
+# the button for the second functions
+key Down 2
+key Down 2
+key Down 2
+key Return
+wait 4
+expect hold button 3
+shot joy-1-hold
+key Left
+wait 4
+expect hold button 2
+# Button 3: its line, then the key of the function
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key x
+wait 4
+expect stick 6 nothing
+key Return
+wait 4
+shot joy-2-choose
+key l
+wait 4
+expect stick 6 Land on planet / station
+# Escape while choosing leaves it as it is, and the page stays open
+key Return
+wait 4
+key Escape
+wait 4
+expect menu
+expect stick 6 Land on planet / station
+# Button 2 + up
+key Down 2
+key x
+wait 4
+expect stick 7 nothing
+key Return
+wait 4
+key j
+wait 4
+expect stick 7 Initiate hyperspace jump
+# Button 2 + down: through the list, then nothing, then landing
+key Down 2
+key x
+wait 4
+key Right
+wait 4
+expect stick 8 Forward thrust
+key x
+wait 4
+expect stick 8 nothing
+key Left
+wait 4
+expect stick 8 Show main menu
+key Return
+wait 4
+key l
+wait 4
+expect stick 8 Land on planet / station
+# a click on Button 2 + left, then on "Select next ship" and on "Select nearest hostile ship"; Button 2 + right, "Stop your ship", then the key of the map; Button 3, "Stop your ship"
+click -130 127
+wait 6
+click 130 17
+wait 6
+expect stick 9 Select next ship
+click 130 -3
+wait 6
+expect stick 9 Select nearest hostile ship
+click -130 147
+wait 6
+click 130 -83
+wait 6
+expect stick 10 Stop your ship
+click -130 147
+wait 6
+key m
+wait 6
+expect stick 10 View star map
+click -130 32
+wait 6
+click 130 -83
+wait 6
+expect stick 6 Stop your ship
+shot joy-3-chosen
+# no function for an option: a click on the list does nothing there
+click -130 -183
+wait 6
+click 130 -3
+wait 6
+click -130 -183
+wait 6
+expect stick 0 Forward thrust
+expect stick 9 Select nearest hostile ship
+# the stick moves the pointer: a touch by a point or two, longer ones farther; button 1 clicks
+move 0 0
+joy 2 8 1
+expect pointer 1 0
+move 0 0
+joy 3 8 60
+expect not pointer 0 0
+joy 2 4
+wait 100
+shot joy-4-pressed
+joy 2 0
+wait 4
+# opposite directions at once: the later one counts
+move 0 0
+joy 2 8
+wait 20
+joy 2 12
+wait 200
+expect pointer -512 0
+joy 2 0
+wait 4
+move -130 -203
+joy 2 16 4
+wait 6
+expect port 2
+# only port 2 counts now, but on this page every port works
+joy 4 16 4
+wait 6
+expect port 3
+joy 4 16 4
+wait 6
+expect port 4
+key Left
+wait 4
+key Left
+wait 4
+expect port 2
+# button 2 is Escape
+joy 2 32 4
+wait 20
+move 0 0
+joy 3 8 30
+expect pointer 0 0
+# a new pilot with a ship
+key n
+wait 10
+key s
+wait 20
+text Joy
+key Tab
+text Stick
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+key d
+wait 60
+talk
+until flying 600
+wait 120
+# thrust from port 2, not from port 3
+joy 3 1 60
+expect not fast
+joy 2 1 90
+expect fast
+shot joy-5-flight
+# button 3 works at once: stop
+joy 2 64
+wait 4
+expect does Stop your ship
+wait 10
+joy 2 0
+until not fast 1800
+# button 2 fires its weapon when it is let go
+joy 2 32
+wait 20
+expect not does Fire secondary weapon
+joy 2 0
+wait 2
+expect does Fire secondary weapon
+wait 10
+expect not does Fire secondary weapon
+# held for long it goes on firing, and the stick steers as always
+joy 2 32
+wait 60
+expect does Fire secondary weapon
+joy 2 36
+wait 6
+expect does Fire secondary weapon
+expect does Turn left
+expect not does Select nearest hostile ship
+joy 2 0
+wait 6
+expect not does Fire secondary weapon
+# first turning, then button 2: a weapon, not a second function
+joy 2 4
+wait 6
+joy 2 36
+wait 6
+expect does Turn left
+expect not does Select nearest hostile ship
+joy 2 0
+wait 2
+expect does Fire secondary weapon
+wait 10
+# button 2 and left: the target only, no turn and no weapon, also when it is let go
+joy 2 32
+wait 6
+joy 2 36
+wait 6
+expect does Select nearest hostile ship
+expect not does Turn left
+joy 2 32
+wait 60
+expect not does Fire secondary weapon
+joy 2 0
+wait 2
+expect not does Fire secondary weapon
+wait 10
+# button 2 held, then right: the map opens. What is still held does not close it again.
+joy 2 32
+wait 6
+joy 2 40
+wait 30
+expect panel
+joy 2 0
+wait 6
+expect panel
+joy 2 32 4
+wait 20
+expect flying
+# button 2 and down: landing
+joy 2 32
+wait 6
+joy 2 34
+wait 6
+joy 2 0
+until planet 7200
+talk
+key d
+wait 60
+talk
+until flying 600
+# button 2 and up: jump
+goto Rutilicus
+joy 2 32
+wait 6
+joy 2 33
+wait 20
+joy 2 0
+until system Rutilicus 14400
+print
+heal
+# now button 3 is the one to hold: button 2 fires at once, button 3 stops the ship when it is let go, button 3 and right open the map
+key Escape
+wait 30
+key p
+wait 10
+key j
+wait 10
+key Down 2
+key Down 2
+key Down 2
+key Return
+wait 4
+expect hold button 3
+key Escape
+wait 20
+key Escape
+wait 20
+expect flying
+joy 2 32
+wait 4
+expect does Fire secondary weapon
+joy 2 0
+wait 4
+joy 2 64
+wait 60
+expect not does Stop your ship
+joy 2 0
+wait 2
+expect does Stop your ship
+wait 10
+joy 2 64
+wait 6
+joy 2 72
+wait 30
+expect panel
+joy 2 0
+wait 6
+joy 2 32 4
+wait 20
+expect flying
+# turning and firing at the same time, a diagonal
+joy 2 21 60
+shot joy-6-fire
+joy 2 0
+wait 30
+key Escape
+wait 30
+expect menu
+print
+quit

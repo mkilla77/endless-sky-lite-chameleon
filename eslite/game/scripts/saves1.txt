@@ -1,0 +1,54 @@
+# Saved games on the card, first part: a card with an empty SAVES.DAT. A new pilot flies, lands (saved), buys, opens the menu (saved), takes off (saved).
+# Then tests/saves: the same card in the second part (saves2.txt).
+wait 60
+shot saves-1-title
+nohelp
+expect not pilot
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+key d
+wait 60
+talk
+until flying 600
+wait 300
+key l
+until landed 7200
+wait 60
+talk
+credits 1234567
+print
+key Escape
+wait 60
+shot saves-2-menu
+key q
+wait 40
+shot saves-3-quit
+key Return
+wait 40
+key p
+wait 40
+key Escape
+wait 60
+print
+quit

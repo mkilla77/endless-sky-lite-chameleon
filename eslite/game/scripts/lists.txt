@@ -1,0 +1,122 @@
+# Arrow keys, Return and clicks in every list of the title menu, also in the empty ones (the Plugins page read past an empty list until 2026-12-29).
+nohelp
+key p
+wait 20
+# Plugins: this version has none.
+key p
+wait 20
+shot lists-01-plugins
+key Down
+wait 6
+key Down
+wait 6
+key Up
+wait 6
+key Return
+wait 6
+shot lists-02-plugins
+key o
+wait 6
+move -200 -100
+wait 6
+click
+wait 6
+wheel 1
+wait 6
+wheel -1
+wait 6
+# Settings, keys and sound: down, up, the next page and back.
+repeat 2
+key s
+wait 10
+key Up
+wait 6
+key Down
+wait 6
+key Down
+wait 6
+key n
+wait 10
+key Down
+wait 6
+key Up
+wait 6
+key r
+wait 10
+key Down
+wait 6
+key c
+wait 10
+key Up
+wait 6
+key Down
+wait 6
+key n
+wait 10
+key Down
+wait 6
+key r
+wait 10
+key a
+wait 10
+key Down
+wait 6
+key Up
+wait 6
+key p
+wait 10
+key Up
+wait 6
+key Down
+wait 6
+end
+shot lists-03-plugins
+key b
+wait 20
+expect menu
+# The list of pilots, empty.
+key l
+wait 20
+shot lists-04-pilots
+key Down
+wait 6
+key Up
+wait 6
+key Down
+wait 6
+key b
+wait 20
+# The rules of a new game and their presets.
+key n
+wait 20
+key Down
+wait 6
+key Up
+wait 6
+key g
+wait 20
+key Down
+wait 6
+key Up
+wait 6
+key p
+wait 10
+shot lists-05-presets
+key Down
+wait 6
+key Down
+wait 6
+key Up
+wait 6
+key g
+wait 10
+key Down
+wait 6
+key Escape
+wait 20
+key Escape
+wait 20
+shot lists-06-end
+expect menu
+print
+quit

@@ -1,0 +1,48 @@
+# Saved games on the card, second part, after the power was off: the pilot is there, with the money of the last landing. A second pilot, the first one deleted.
+wait 60
+shot saves-4-title
+expect pilot
+print
+key e
+wait 60
+talk
+expect landed
+print
+shot saves-5-planet
+key Escape
+wait 30
+key l
+wait 20
+key n
+wait 20
+key s
+wait 30
+nohelp
+text Bob
+key Tab
+text Two
+key Return
+wait 20
+key Return
+wait 60
+talk
+wait 20
+key Escape
+wait 30
+key Escape
+wait 30
+expect menu
+key l
+wait 20
+print
+shot saves-6-both
+wait 30
+text D
+wait 20
+shot saves-7-delete
+text Bob Two
+wait 10
+key Return
+wait 60
+shot saves-8-deleted
+quit

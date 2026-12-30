@@ -1,0 +1,61 @@
+# The star map with every system explored, the hardest case: at rest, moved, zoomed, in other colours, with another system chosen; the same places again.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 20000000
+explore
+key m
+wait 300
+print
+repeat 20
+drag 100 100 95 98
+end
+wait 60
+repeat 10
+drag 0 0 -20 30
+end
+wait 60
+shot map1
+key -
+wait 120
+key -
+wait 120
+shot map2
+repeat 10
+drag 0 0 25 0
+end
+key +
+wait 60
+key +
+wait 60
+key +
+wait 120
+shot map3
+key -
+wait 60
+click 60 60
+wait 120
+click -90 40
+wait 120
+key p
+wait 120
+key o
+wait 120
+key s
+wait 120
+shot map4
+key Escape
+wait 30
+key m
+wait 120
+print
+quit

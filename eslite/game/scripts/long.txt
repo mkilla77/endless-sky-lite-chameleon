@@ -1,0 +1,974 @@
+# A long flight without loading the game again: 13 systems, in each a fight, a landing, the port, trade, outfits and jobs: For memory and speed (about 30 minutes).
+# The whole round: buy a ship, outfits, trade, take off, map, jump, land, sell.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+talk
+key d
+wait 60
+talk
+until flying 600
+heal always
+repeat 2
+goto Arcturus
+key j
+until system Arcturus 7000
+wait 60
+fleet Small Southern Pirates 3 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Rutilicus
+key j
+until system Rutilicus 7000
+wait 60
+fleet Small Southern Pirates 4 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+shot fight-Rutilicus
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Cebalrai
+key j
+until system Cebalrai 7000
+wait 60
+fleet Small Southern Pirates 5 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Kaus Borealis
+key j
+until system Kaus Borealis 7000
+wait 60
+fleet Small Southern Pirates 6 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Cebalrai
+key j
+until system Cebalrai 7000
+wait 60
+fleet Small Southern Pirates 7 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Rasalhague
+key j
+until system Rasalhague 7000
+wait 60
+fleet Small Southern Pirates 8 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Cebalrai
+key j
+until system Cebalrai 7000
+wait 60
+fleet Small Southern Pirates 3 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Menkent
+key j
+until system Menkent 7000
+wait 60
+fleet Small Southern Pirates 4 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Vega
+key j
+until system Vega 7000
+wait 60
+fleet Small Southern Pirates 5 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Sol
+key j
+until system Sol 7000
+wait 60
+fleet Small Southern Pirates 6 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+shot fight-Sol
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Vega
+key j
+until system Vega 7000
+wait 60
+fleet Small Southern Pirates 7 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Menkent
+key j
+until system Menkent 7000
+wait 60
+fleet Small Southern Pirates 8 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+goto Rutilicus
+key j
+until system Rutilicus 7000
+wait 60
+fleet Small Southern Pirates 3 ahead
+key r
+down Tab
+wait 600
+wait 600
+wait 400
+up Tab
+key l
+until landed 12000
+wait 20
+talk
+key t
+wait 6
+key Down
+key Return
+wait 2
+key Return
+wait 6
+key e
+wait 6
+key p
+wait 20
+talk
+key j
+wait 10
+key Down
+wait 4
+key Down
+wait 4
+key Escape
+wait 6
+if menu key Escape
+wait 6
+key i
+wait 10
+key Escape
+wait 6
+if menu key Escape
+wait 6
+print
+key d
+wait 60
+talk
+wait 200
+if not flying shot stuck
+if not flying key Return
+wait 30
+if not flying key Return
+wait 30
+if not flying key Escape
+wait 30
+# if nothing was there to close, that has opened the title menu
+if menu key Escape
+# someone at the spaceport had offered a job: "d" was the answer to that
+if not flying key d
+wait 60
+talk
+wait 60
+if not flying key d
+wait 60
+talk
+until flying 900
+key m
+wait 60
+key Escape
+wait 6
+if menu key Escape
+wait 6
+end
+print
+quit

@@ -1,0 +1,2 @@
+other	Marauder Quicksilver variant "Marauder Quicksilver (Safe)": 1 undefined outfit installed.
+other	The start scenario "hai space" (named "Hai Origins") has an invalid starting conversation. conversation action gift ship model "Grasshopper (Hai Start)"

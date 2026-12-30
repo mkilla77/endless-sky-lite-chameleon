@@ -1,0 +1,30 @@
+# For tools/escapetest.sh: a new pilot with a ship, on the planet's panel. The script ends there; the test then goes on with a real (PS/2) keyboard and mouse.
+wait 60
+nohelp
+expect not pilot
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+wait 60
+print
+shot escape-1-planet

@@ -1,0 +1,42 @@
+# The setting "Most ships in a system": by click, by the keys, its description, and that no fleet comes while there are that many ships.
+wait 60
+nohelp
+key p
+wait 10
+key s
+wait 10
+expect limit 24
+click 130 -103
+wait 6
+expect limit 18
+click 130 -103
+wait 6
+expect limit 12
+move 128 -103
+wait 200
+shot limit-tip
+click 130 -103
+wait 6
+expect limit 24
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Down 2
+key Return
+wait 6
+expect limit 18
+move 505 375
+wait 10
+shot limit-page
+quit

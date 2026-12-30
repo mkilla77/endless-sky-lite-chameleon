@@ -1,0 +1,86 @@
+# For --hash: fights among Ascella's asteroids.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+talk
+key d
+wait 60
+talk
+until flying 600
+heal always
+enter Ascella
+fleet Large Southern Pirates 3 ahead
+fleet Large Militia 3 ahead
+wait 49
+shot rh2-01
+wait 49
+shot rh2-02
+wait 49
+shot rh2-03
+wait 49
+shot rh2-04
+wait 49
+shot rh2-05
+wait 49
+shot rh2-06
+wait 49
+shot rh2-07
+wait 49
+shot rh2-08
+wait 49
+shot rh2-09
+wait 49
+shot rh2-10
+wait 49
+shot rh2-11
+wait 49
+shot rh2-12
+wait 49
+shot rh2-13
+wait 49
+shot rh2-14
+fleet Large Southern Pirates 3 ahead
+fleet Large Militia 3 ahead
+wait 49
+shot rh2-15
+wait 49
+shot rh2-16
+wait 49
+shot rh2-17
+wait 49
+shot rh2-18
+wait 49
+shot rh2-19
+wait 49
+shot rh2-20
+wait 49
+shot rh2-21
+wait 49
+shot rh2-22
+wait 49
+shot rh2-23
+wait 49
+shot rh2-24
+end
+quit

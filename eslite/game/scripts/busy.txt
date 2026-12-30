@@ -1,0 +1,58 @@
+# As busy as Alioth, one of the systems with the most traffic (the user's slow moments of 2026-12-30): merchants, militia and pirates arrive one after the other and fight.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+talk
+key d
+wait 60
+talk
+until flying 600
+heal always
+fleet Small Southern Merchants 3
+wait 300
+print
+fleet Large Southern Merchants 2
+wait 300
+print
+fleet Small Militia 2
+wait 300
+print
+fleet Large Southern Merchants 2
+wait 300
+print
+fleet Small Southern Pirates 3
+wait 300
+print
+fleet Large Southern Pirates 3
+wait 300
+print
+wait 300
+print
+shot busy1
+wait 300
+print
+wait 300
+print
+shot busy2
+quit

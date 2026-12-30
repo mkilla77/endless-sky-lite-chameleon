@@ -1,0 +1,45 @@
+# A long look at the shipyard, the outfitter and the map: how long does drawing take there?
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 20000000
+key Right
+wait 6
+key Right
+wait 600
+repeat 12
+key Right
+wait 60
+end
+shot shipyard
+wait 600
+key Down
+wait 600
+key b
+wait 20
+key Return
+wait 60
+key l
+wait 60
+key o
+wait 600
+repeat 10
+key Right
+wait 60
+end
+shot outfitter
+wait 600
+key m
+wait 900
+shot map
+print
+quit

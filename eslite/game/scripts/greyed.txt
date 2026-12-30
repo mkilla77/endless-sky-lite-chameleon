@@ -1,0 +1,138 @@
+# The settings that do nothing on the Chameleon are grey: neither a click nor the keys may change or reach them. tools/greyedtest.sh compares the pictures 1 and 2 of each page.
+wait 60
+nohelp
+key p
+wait 10
+key s
+wait 10
+move 505 375
+wait 10
+shot grey-first1
+click -128 -204
+wait 4
+move -128 -204
+wheel 1
+wait 2
+click -128 -123
+wait 4
+move -128 -123
+wheel 1
+wait 2
+click -128 -104
+wait 4
+move -128 -104
+wheel 1
+wait 2
+click -128 -83
+wait 4
+move -128 -83
+wheel 1
+wait 2
+click -128 172
+wait 4
+move -128 172
+wheel 1
+wait 2
+click 128 -204
+wait 4
+move 128 -204
+wheel 1
+wait 2
+click 128 -183
+wait 4
+move 128 -183
+wheel 1
+wait 2
+click 128 -163
+wait 4
+move 128 -163
+wheel 1
+wait 2
+key p
+wait 4
+key o
+wait 4
+move 505 375
+wait 10
+shot grey-first2
+key n
+wait 10
+key n
+wait 10
+move 505 375
+wait 10
+shot grey-third1
+click -128 -163
+wait 4
+move -128 -163
+wheel 1
+wait 2
+click -128 -143
+wait 4
+move -128 -143
+wheel 1
+wait 2
+key p
+wait 4
+move 505 375
+wait 10
+shot grey-third2
+key a
+wait 10
+move 505 375
+wait 10
+shot grey-audio1
+click -117.5 -208.5
+wait 4
+move -117.5 -208.5
+wheel 1
+wait 2
+click -180 -208.5
+wait 4
+move -180 -208.5
+wheel 1
+wait 2
+click -300 -150
+wait 4
+move -300 -150
+wheel 1
+wait 2
+key p
+wait 4
+move 505 375
+wait 10
+shot grey-audio2
+key c
+wait 10
+key n
+wait 10
+move 505 375
+wait 10
+shot grey-controls1
+click -128 -143
+wait 4
+move -128 -143
+wheel 1
+wait 2
+key p
+wait 4
+key o
+wait 4
+move 505 375
+wait 10
+shot grey-controls2
+key s
+wait 10
+key r
+wait 10
+key r
+wait 10
+move 505 375
+wait 10
+shot grey-works1
+click 128 -143
+wait 4
+move 505 375
+wait 10
+shot grey-works2
+quit

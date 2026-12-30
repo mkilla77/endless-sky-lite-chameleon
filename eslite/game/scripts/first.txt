@@ -1,0 +1,48 @@
+# A new pilot: the introduction, a name, then what the first planet offers.
+key n
+wait 10
+key s
+wait 20
+shot 01
+key Return
+wait 10
+key Return
+wait 10
+shot 02
+key Return
+wait 10
+key Return
+wait 10
+shot 03
+text Mia
+key Tab
+text Test
+shot 04
+key Return
+wait 30
+shot 05
+
+
+key Return
+wait 40
+shot 06
+key Right
+wait 10
+shot 07
+key b
+wait 20
+shot 08
+key Return
+wait 30
+shot 09
+key l
+wait 20
+shot 10
+print
+key d
+wait 60
+shot 11
+wait 120
+shot 12
+print
+quit

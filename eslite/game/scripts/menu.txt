@@ -1,0 +1,18 @@
+# The title menu, its settings, the key list, back again.
+shot 01-title
+key p
+wait 20
+shot 02-settings
+key Escape
+wait 10
+key n
+wait 20
+shot 03-start
+key g
+wait 20
+shot 04-rules
+key Escape
+wait 10
+key Escape
+wait 10
+quit

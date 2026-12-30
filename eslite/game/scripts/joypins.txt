@@ -1,0 +1,69 @@
+# For tools/joytest.sh: the joystick at the pins of the core, moved by the emulator (joypins.events) each time this script writes a line with "STATE".
+wait 60
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+key d
+wait 60
+talk
+until flying 600
+wait 60
+# 1: up is held for three seconds, but its contact opens every 60 ms for 5 to 15 ms: the thrust must never stop
+print
+wait 30
+repeat 90
+expect thrust
+wait 1
+end
+expect fast
+until not thrust 120
+# 2: button 2 for 5 ms closes the player's page
+key i
+wait 20
+expect panel
+move 0 0
+print
+until flying 120
+# 3: the stick moves the pointer to the edge of the map, then the mouse moves it back from there
+key m
+wait 20
+expect panel
+move 0 0
+print
+until pointer 511 0 240
+until pointer 255 0 240
+# 4: opposite contacts at the same time, as seen on the board: the later one counts
+print
+until pointer 511 0 240
+until pointer -512 0 240
+# 5: port 1 does nothing unless it is chosen (the stick of 4 is let go first)
+wait 240
+move 0 0
+print
+wait 90
+expect pointer 0 0
+key Escape
+wait 20
+expect flying
+quit

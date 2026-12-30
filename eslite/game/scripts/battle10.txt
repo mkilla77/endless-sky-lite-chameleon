@@ -1,0 +1,50 @@
+# The battle of the gate, 10 ships and no others: 4 pirates and 5 ships of the Republic around the player, all other ships sent away.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+talk
+key d
+wait 60
+talk
+until flying 600
+heal always
+wait 300
+clear
+fleet Large Southern Pirates 4 ahead
+fleet Large Republic 5 ahead
+key r
+down Tab
+wait 60
+print
+wait 120
+print
+shot ten1
+wait 120
+print
+wait 120
+print
+shot ten2
+wait 200
+up Tab
+print

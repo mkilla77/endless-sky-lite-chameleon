@@ -1,0 +1,59 @@
+# The battle of the gate: 10 ships around the player who shoot at each other, then 20. States for the exact chip simulation are saved in it (emu --save).
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+talk
+key d
+wait 60
+talk
+until flying 600
+heal always
+wait 300
+fleet Large Southern Pirates 5 ahead
+fleet Large Republic 5 ahead
+key r
+down Tab
+wait 60
+print
+wait 300
+shot battle1
+print
+wait 300
+shot battle2
+print
+wait 300
+print
+fleet Large Southern Pirates 10 ahead
+fleet Large Republic 10 ahead
+wait 60
+print
+wait 300
+shot battle3
+print
+wait 300
+shot battle4
+print
+wait 300
+up Tab
+print

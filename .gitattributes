@@ -1,0 +1,6 @@
+# byte for byte: the exact rebuild depends on it
+* -text
+*.gz binary
+*.rbf binary
+*.png binary
+*.bin binary

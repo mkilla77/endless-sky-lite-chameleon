@@ -1,0 +1,25 @@
+f10 --scenario fight --ships 10 --steps 600 --warmup 60
+f10s2 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 2
+f10s3 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 3
+f30 --scenario fight --ships 30 --steps 300 --warmup 60
+f30s4 --scenario fight --ships 30 --steps 300 --warmup 60 --seed 4
+sol --system Sol --steps 1800 --warmup 600 --ship-cap 24
+vega --system Vega --steps 1200 --warmup 200 --seed 9
+idle --steps 300 --warmup 60
+map --scenario map --steps 60 --warmup 5
+f10s5 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 5
+f20s5 --scenario fight --ships 20 --steps 600 --warmup 60 --seed 5
+f10s6 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 6
+f20s6 --scenario fight --ships 20 --steps 600 --warmup 60 --seed 6
+f10s7 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 7
+f20s7 --scenario fight --ships 20 --steps 600 --warmup 60 --seed 7
+f10s8 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 8
+f20s8 --scenario fight --ships 20 --steps 600 --warmup 60 --seed 8
+f10s9 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 9
+f20s9 --scenario fight --ships 20 --steps 600 --warmup 60 --seed 9
+f10s10 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 10
+f20s10 --scenario fight --ships 20 --steps 600 --warmup 60 --seed 10
+f10s11 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 11
+f20s11 --scenario fight --ships 20 --steps 600 --warmup 60 --seed 11
+f10s12 --scenario fight --ships 10 --steps 600 --warmup 60 --seed 12
+f20s12 --scenario fight --ships 20 --steps 600 --warmup 60 --seed 12

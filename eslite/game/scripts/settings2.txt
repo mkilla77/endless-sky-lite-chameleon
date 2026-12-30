@@ -1,0 +1,31 @@
+# After switching off and on: the same pages again. tools/settingskeep.sh
+wait 60
+key p
+wait 20
+move 505 375
+wait 10
+shot set-c-controls
+key j
+wait 20
+shot set-c-stick
+expect port 2
+expect hold button 3
+expect limit 18
+expect asteroids 1
+expect stick 6 View star map
+key s
+wait 20
+shot set-c-page1
+key n
+wait 20
+shot set-c-page2
+key n
+wait 20
+shot set-c-page3
+key a
+wait 20
+shot set-c-audio
+key Escape
+wait 60
+print
+quit

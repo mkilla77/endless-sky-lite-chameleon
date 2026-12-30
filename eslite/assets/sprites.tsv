@@ -1,0 +1,3343 @@
+# name	width height frames swizzle-mask-frames loaded area (Endless Sky v0.11.4)
+_menu/buttonless side panel	260 400 1 1 1 0
+_menu/compass	320 320 1 1 1 0
+_menu/forest2	190 190 1 1 1 0
+_menu/g5	88 88 1 1 1 0
+_menu/haze	400 400 1 1 1 0
+_menu/haze-133	460 460 1 1 1 0
+_menu/haze-33	400 400 1 1 1 0
+_menu/haze-67	400 400 1 1 1 0
+_menu/haze-black	600 600 1 1 1 0
+_menu/haze-blackbody	510 510 1 1 1 0
+_menu/haze-brown	460 460 2 1 1 0
+_menu/haze-chanai	500 500 1 1 1 0
+_menu/haze-coal	400 400 1 1 1 0
+_menu/haze-dark-nebula	510 510 1 1 1 0
+_menu/haze-full	760 760 1 1 1 0
+_menu/haze-ghila	750 750 1 1 1 0
+_menu/haze-lathia	600 600 1 1 1 0
+_menu/haze-maithi	750 750 1 1 1 0
+_menu/haze-mitera	900 900 3 1 1 0
+_menu/haze-none	1 1 1 1 1 0
+_menu/haze-red	400 400 1 1 1 0
+_menu/haze-sarifa	700 700 7 1 1 0
+_menu/haze-tear	700 700 2 1 1 0
+_menu/haze-twilight	900 900 1 1 1 0
+_menu/haze-twilight-thick	1020 1020 1 1 1 0
+_menu/haze-twilight-thin	765 765 1 1 1 0
+_menu/haze-twilit-embers	900 900 1 1 1 0
+_menu/haze-yellow	510 510 1 1 1 0
+_menu/oberon	60 60 1 1 1 0
+_menu/scenario panel	620 400 1 1 1 0
+_menu/side panel	260 400 1 1 1 0
+_menu/title	300 40 1 1 1 0
+asteroid/bioroid/spin	100 100 60 1 1 5000
+asteroid/gold/spin	70 70 51 1 1 2450
+asteroid/integral tree/tree a	600 600 1 1 1 180000
+asteroid/integral tree/tree b	600 600 1 1 1 180000
+asteroid/integral tree/tree c	600 600 1 1 1 180000
+asteroid/integral tree/tree d	600 600 1 1 1 180000
+asteroid/integral tree/tree e	600 600 1 1 1 180000
+asteroid/integral tree/tree f	600 600 1 1 1 180000
+asteroid/iron/spin	100 100 60 1 1 5000
+asteroid/large metal/spin	100 100 54 1 1 5000
+asteroid/large plant cluster/large plant cluster	80 80 48 1 1 3200
+asteroid/large plant/large plant	80 80 96 1 1 3200
+asteroid/large plant2/large plant2	80 80 48 1 1 3200
+asteroid/large rock/spin	100 100 60 1 1 5000
+asteroid/large space flora/large space flora	140 140 57 1 1 9800
+asteroid/lead/spin	80 80 48 1 1 3200
+asteroid/livecrystal/livecrystal	256 256 80 1 1 32768
+asteroid/medium metal/spin	80 80 48 1 1 3200
+asteroid/medium rock/spin	90 90 57 1 1 4050
+asteroid/plant cluster/plant cluster	40 40 48 1 1 800
+asteroid/plant/plant	40 40 48 1 1 800
+asteroid/plant2/plant2	40 40 48 1 1 800
+asteroid/silicon/spin	100 100 54 1 1 5000
+asteroid/silver/spin	60 60 42 1 1 1800
+asteroid/small metal/spin	60 60 42 1 1 1800
+asteroid/small rock/spin	70 70 51 1 1 2450
+asteroid/space flora/space flora	70 70 57 1 1 2450
+asteroid/titanium/spin	90 90 57 1 1 4050
+asteroid/water droplet/droplet	180 180 31 1 1 16200
+asteroid/yottrite/spin	90 90 57 1 1 4050
+effect/acuit hit	60 100 5 1 1 0
+effect/afterburner	40 40 5 1 1 0
+effect/anti-missile 3 die	8 100 6 1 1 0
+effect/anti-missile 3 fire	16 16 2 1 1 0
+effect/antimatter spark	10 200 3 1 1 0
+effect/archon teleport/archonateleport	310 390 21 1 1 0
+effect/archon teleport/archonbteleport	310 390 21 1 1 0
+effect/archon teleport/archoncteleport	310 390 21 1 1 0
+effect/ast hit	20 32 5 1 1 0
+effect/asteroid adult 2 flare	200 200 2 1 1 0
+effect/asteroid adult 3 flare	200 200 2 1 1 0
+effect/asteroid adult 4 flare	200 200 2 1 1 0
+effect/asteroid adult 5 flare	200 200 2 1 1 0
+effect/asteroid adult flare	200 200 2 1 1 0
+effect/asteroid am circle defense	200 200 2 1 1 0
+effect/asteroid am fire	400 400 5 1 1 0
+effect/asteroid circle trail	20 20 5 1 1 0
+effect/asteroid glow	400 400 5 1 1 0
+effect/asteroid laser	30 400 1 1 1 0
+effect/asteroid medium flare	110 110 2 1 1 0
+effect/asteroid projectile print	40 40 3 1 1 0
+effect/asteroid projectile static	40 40 3 1 1 0
+effect/asteroid young 2 flare	70 70 2 1 1 0
+effect/asteroid young 3 flare	60 60 2 1 1 0
+effect/asteroid young 4 flare	70 70 2 1 1 0
+effect/asteroid young flare	70 70 2 1 1 0
+effect/atomic flare/huge	60 336 4 1 1 0
+effect/atomic flare/large	50 280 4 1 1 0
+effect/atomic flare/medium	40 224 4 1 1 0
+effect/atomic flare/small	30 168 4 1 1 0
+effect/atomic flare/tiny	20 112 4 1 1 0
+effect/attractor impact	60 60 5 1 1 0
+effect/avgi flare/antimatter	150 2100 16 1 1 0
+effect/avgi flare/fusion	300 720 16 1 1 0
+effect/avgi flare/ntr	180 480 16 1 1 0
+effect/avgi flare/rcs	300 660 16 1 1 0
+effect/avgi flare/remass	240 600 16 1 1 0
+effect/balfire	80 140 7 1 1 0
+effect/banisher impact	60 40 5 1 1 0
+effect/bimodal impact	12 320 4 1 1 0
+effect/bimodal switch impact	80 80 5 1 1 0
+effect/blaster impact	30 30 4 1 1 0
+effect/blaze-pike hit	100 100 5 1 1 0
+effect/blink	200 200 10 1 1 0
+effect/blood	60 60 7 1 1 0
+effect/blue optical laser glare	150 150 3 1 1 0
+effect/bolide	18 18 7 1 1 0
+effect/bombardment impact	40 40 5 1 1 0
+effect/box	30 30 8 1 1 0
+effect/bullet impact	30 30 8 1 1 0
+effect/bunrodea flare/large	120 240 3 1 1 0
+effect/burning spark	56 56 10 1 1 0
+effect/buzzer am	18 600 2 1 1 0
+effect/chfire	40 100 6 1 1 0
+effect/coalition flare/large	40 300 5 1 1 0
+effect/coalition flare/small	30 180 5 1 1 0
+effect/composed	200 800 13 1 1 0
+effect/corrosion spark	64 64 15 1 1 0
+effect/detainer impact	180 180 9 1 1 0
+effect/detainer sparks	30 150 7 1 1 0
+effect/distancer	40 40 2 1 1 0
+effect/drag cannon impact	15 15 2 1 1 0
+effect/dragonflame	42 8000 5 1 1 0
+effect/drain	100 800 13 1 1 0
+effect/drak bolt impact	80 80 7 1 1 0
+effect/efreti flare/huge	60 300 5 1 1 0
+effect/efreti flare/large	50 250 5 1 1 0
+effect/efreti flare/medium	40 200 5 1 1 0
+effect/efreti flare/small	30 150 5 1 1 0
+effect/efreti flare/tiny	20 100 5 1 1 0
+effect/electron impact	40 40 3 1 1 0
+effect/ember tear/ember tear fire	398 398 1 1 1 0
+effect/ember tear/ember tear impact	726 726 1 1 1 0
+effect/ember tear/ember tear spark	160 160 6 1 1 0
+effect/ember tear/ember tear vortex	904 1878 14 1 1 0
+effect/emp ring	300 90 13 1 1 0
+effect/emp spark	20 40 7 1 1 0
+effect/emp torpedo fire	20 40 6 1 1 0
+effect/explosion/huge	200 200 10 1 1 0
+effect/explosion/large	140 140 9 1 1 0
+effect/explosion/medium	100 100 8 1 1 0
+effect/explosion/neutron	50 50 6 1 1 0
+effect/explosion/nuke	1000 1000 8 1 1 0
+effect/explosion/pug/huge	200 200 10 1 1 0
+effect/explosion/pug/large	140 140 10 1 1 0
+effect/explosion/pug/medium	100 100 10 1 1 0
+effect/explosion/pug/small	70 70 10 1 1 0
+effect/explosion/pug/tiny	50 50 10 1 1 0
+effect/explosion/quarg/huge	250 250 9 1 1 0
+effect/explosion/quarg/large	175 175 9 1 1 0
+effect/explosion/quarg/medium	125 125 9 1 1 0
+effect/explosion/quarg/small	87 87 9 1 1 0
+effect/explosion/quarg/tiny	62 62 9 1 1 0
+effect/explosion/small	70 70 7 1 1 0
+effect/explosion/tiny	50 50 6 1 1 0
+effect/finisher impact	350 350 7 1 1 0
+effect/finisher sparks	40 40 4 1 1 0
+effect/finisher trail	30 100 4 1 1 0
+effect/fire-lance impact	100 100 4 1 1 0
+effect/firestorm ring	300 90 13 1 1 0
+effect/fissionflare	60 180 4 1 1 0
+effect/flame	40 40 6 1 1 0
+effect/flotsam aluminum	30 30 1 1 1 0
+effect/flotsam anomalous mass	28 30 1 1 1 0
+effect/flotsam anomalous shield restorer	35 30 1 1 1 0
+effect/flotsam antimatter power cell	50 38 1 1 1 0
+effect/flotsam copper	30 30 1 1 1 0
+effect/flotsam gold	30 30 1 1 1 0
+effect/flotsam integral wood	50 50 1 1 1 0
+effect/flotsam iron	30 30 1 1 1 0
+effect/flotsam jamfruit pod	38 38 1 1 1 0
+effect/flotsam lead	30 30 1 1 1 0
+effect/flotsam neodymium	30 30 1 1 1 0
+effect/flotsam nucleolysis beam	40 30 1 1 1 0
+effect/flotsam platinum	30 30 1 1 1 0
+effect/flotsam pollen particle	33 30 1 1 1 0
+effect/flotsam silicon	30 30 1 1 1 0
+effect/flotsam silver	30 30 1 1 1 0
+effect/flotsam telescopic antimissile	40 35 1 1 1 0
+effect/flotsam titanium	30 30 1 1 1 0
+effect/flotsam tungsten	30 30 1 1 1 0
+effect/flotsam uranium	30 30 1 1 1 0
+effect/flotsam voidfish	25 25 1 1 1 0
+effect/flotsam yottrite	32 32 1 1 1 0
+effect/fusionflare	167 500 4 1 1 0
+effect/grab-strike impact	60 60 5 1 1 0
+effect/graviton flare	40 90 1 1 1 0
+effect/graviton flare/graviton flare	40 120 10 1 1 0
+effect/green optical laser glare	150 150 3 1 1 0
+effect/gridfire cloud	100 100 3 1 1 0
+effect/gridfire fire	40 40 3 1 1 0
+effect/gridfire hit	10 250 5 1 1 0
+effect/hasur afterburner	106 136 3 1 1 0
+effect/heaver hyperspace hit	400 400 18 1 1 0
+effect/heaver shard hit	100 100 13 1 1 0
+effect/heavy laser impact	30 30 3 1 1 0
+effect/horizon grappler	30 800 2 1 1 0
+effect/incipias flare/metallic hydrogen large	30 150 11 1 1 0
+effect/incipias flare/metallic hydrogen medium	20 100 11 1 1 0
+effect/incipias flare/metallic hydrogen small	12 60 11 1 1 0
+effect/inhibitor impact	20 80 6 1 1 0
+effect/ion explosion	300 300 5 1 1 0
+effect/ion flare/huge	60 180 4 1 1 0
+effect/ion flare/large	50 150 4 1 1 0
+effect/ion flare/medium	40 120 4 1 1 0
+effect/ion flare/small	30 90 4 1 1 0
+effect/ion flare/tiny	20 60 4 1 1 0
+effect/ion impact	100 100 5 1 1 0
+effect/ion rain impact	30 50 5 1 1 0
+effect/ionball ring	150 45 12 1 1 0
+effect/ionic afterburner	100 100 6 1 1 0
+effect/ionic impact	100 100 5 1 1 0
+effect/irfire	15 15 4 1 1 0
+effect/jd detainer	600 600 33 1 1 0
+effect/jump drive	120 120 2 1 1 0
+effect/jump drive red	55 55 8 1 1 0
+effect/ka'het flare/large	20 150 6 1 1 0
+effect/ka'het flare/medium	15 150 6 1 1 0
+effect/ka'het flare/small	10 150 6 1 1 0
+effect/kis impact	15 15 2 1 1 0
+effect/korath afterburner	60 60 9 1 1 0
+effect/korath digger hit	24 24 5 1 1 0
+effect/korath flare/huge	60 300 5 1 1 0
+effect/korath flare/large	50 250 5 1 1 0
+effect/korath flare/medium	40 200 5 1 1 0
+effect/korath flare/small	30 150 5 1 1 0
+effect/korath flare/tiny	20 100 5 1 1 0
+effect/korath inferno hit	100 100 5 1 1 0
+effect/large anti missile	10 400 2 1 1 0
+effect/laser impact	20 20 3 1 1 0
+effect/leak	40 40 4 1 1 0
+effect/leak big	80 80 4 1 1 0
+effect/meteor fire	20 40 6 1 1 0
+effect/mhd spark	10 20 7 1 1 0
+effect/minelayer split	50 50 4 1 1 0
+effect/missile death	40 40 4 1 1 0
+effect/moonbeam fleck	10 40 2 1 1 0
+effect/moonbeam impact	10 60 4 1 1 0
+effect/nano spark	20 10 5 1 1 0
+effect/overcharged pulse laser impact	40 40 3 1 1 0
+effect/particle impact	60 60 8 1 1 0
+effect/piercer explosion	90 90 10 1 1 0
+effect/piercer fire	40 40 5 1 1 0
+effect/piercer impact	60 60 5 1 1 0
+effect/plasma cloud	256 256 5 1 1 0
+effect/plasma exhaust	64 128 8 1 1 0
+effect/plasma explosion	50 50 8 1 1 0
+effect/plasma fire	128 128 4 1 1 0
+effect/plasma flare/huge	60 240 5 1 1 0
+effect/plasma flare/large	50 200 5 1 1 0
+effect/plasma flare/medium	40 160 5 1 1 0
+effect/plasma flare/small	30 120 5 1 1 0
+effect/plasma flare/tiny	20 80 5 1 1 0
+effect/plasma impact	512 400 10 1 1 0
+effect/plasma particle	20 20 1 1 1 0
+effect/point defense die	40 20 6 1 1 0
+effect/point defense fire	20 640 3 1 1 0
+effect/point defense hit	20 640 3 1 1 0
+effect/predecessor flare	100 170 2 1 1 0
+effect/proton impact	40 50 8 1 1 0
+effect/puff	80 80 4 1 1 0
+effect/pug flare/huge	48 216 5 1 1 0
+effect/pug flare/large	40 180 5 1 1 0
+effect/pug flare/medium	32 144 5 1 1 0
+effect/pug flare/small	24 108 5 1 1 0
+effect/pug flare/tiny	16 72 5 1 1 0
+effect/pulse impact	40 40 4 1 1 0
+effect/pwave impact	40 40 4 1 1 0
+effect/pwaveflare	40 380 4 1 1 0
+effect/quarg anti missile	10 1000 2 1 1 0
+effect/queru afterburner	96 166 4 1 1 0
+effect/railspark	50 50 3 1 1 0
+effect/ranseur	100 2416 6 1 1 0
+effect/ravager impact	30 30 3 1 1 0
+effect/remnant afterburner/remnant afterburner	28 400 3 1 1 0
+effect/remnant flare/large	28 400 3 1 1 0
+effect/remnant flare/medium	20 280 3 1 1 0
+effect/remnant flare/small	14 200 3 1 1 0
+effect/remnant leak	80 80 4 1 1 0
+effect/remnant leak sparkle	40 40 4 1 1 0
+effect/repeater impact	30 30 5 1 1 0
+effect/repulsor impact	60 60 4 1 1 0
+effect/resja afterburner	100 170 5 1 1 0
+effect/scin flare/large	100 200 2 1 1 0
+effect/scin flare/med	66 132 2 1 1 0
+effect/scin flare/small	50 100 2 1 1 0
+effect/scin flare/tiny	26 52 2 1 1 0
+effect/seeker impact	80 80 6 1 1 0
+effect/sheragiam	13 900 3 1 1 0
+effect/shunt-strike-hit	84 84 6 1 1 0
+effect/shunt-strike-sparkle	125 125 5 1 1 0
+effect/sidewinder fire	30 40 5 1 1 0
+effect/singularity	120 120 4 1 1 0
+effect/skylance impact	60 60 2 1 1 0
+effect/slicer impact	20 20 4 1 1 0
+effect/slowing	60 60 5 1 1 0
+effect/small anti missile	10 300 2 1 1 0
+effect/smoke	120 120 8 1 1 0
+effect/spark	40 40 5 1 1 0
+effect/stagnation beam impact	30 30 6 1 1 0
+effect/star tail hit	120 120 20 1 1 0
+effect/star tail live	60 60 9 1 1 0
+effect/static	30 30 7 1 1 0
+effect/subsidurial death/subsidurial death	200 300 6 1 1 0
+effect/successor flare/afterburner/afterburner	72 150 10 1 1 0
+effect/successor flare/large	36 140 5 1 1 0
+effect/successor flare/medium	22 84 5 1 1 0
+effect/successor flare/small	13 50 5 1 1 0
+effect/successor flare/tiny	8 32 5 1 1 0
+effect/successor pulse laser impact	40 40 3 1 1 0
+effect/sunbeam impact	25 25 3 1 1 0
+effect/swarm	10 20 3 1 1 0
+effect/talcgun	30 330 3 1 1 0
+effect/thrasher impact	30 30 6 1 1 0
+effect/torpedo fire	40 40 3 1 1 0
+effect/tracker cloud	120 120 6 1 1 0
+effect/tracker fire	50 50 6 1 1 0
+effect/tracker impact	60 60 6 1 1 0
+effect/tractor beam	30 600 2 1 1 0
+effect/typhoon fire	40 40 3 1 1 0
+effect/uv excimer laser glare	450 450 3 1 1 0
+effect/vi flare/large	60 120 3 1 1 0
+effect/vi flare/medium	40 80 3 1 1 0
+effect/vi flare/small	30 60 3 1 1 0
+effect/void spark	32 32 3 1 1 0
+effect/void sprite adult death	400 320 6 1 1 0
+effect/void sprite infant death	150 150 6 1 1 0
+effect/void sprite parts/void sprite parts	36 36 20 1 1 0
+effect/wanderer anti-missile	6 720 4 1 1 0
+effect/wanderer flare/large	50 200 5 1 1 0
+effect/wanderer flare/medium	40 160 5 1 1 0
+effect/wanderer flare/small	30 120 5 1 1 0
+effect/wanderer flare/tiny	20 80 5 1 1 0
+effect/warder	10 700 2 1 1 0
+effect/yellow spark	60 60 5 1 1 0
+effect/zapper impact	128 128 4 1 1 0
+font/ubuntu14r	2744 32 1 1 1 0
+font/ubuntu18r	3528 36 1 1 1 0
+hardpoint/acuit	20 52 1 1 1 0
+hardpoint/annihilator turret	16 40 1 1 1 0
+hardpoint/anti-missile	16 16 1 1 1 0
+hardpoint/anti-missile hai	14 14 1 1 1 0
+hardpoint/asteroid am circle	162 162 2 1 1 0
+hardpoint/astuit	20 40 1 1 1 0
+hardpoint/ballistic	26 58 1 1 1 0
+hardpoint/banisher	16 30 1 1 1 0
+hardpoint/bimodal turret	12 48 1 1 1 0
+hardpoint/blaster turret	14 36 1 1 1 0
+hardpoint/blaze-pike	12 40 1 1 1 0
+hardpoint/blue optical laser	16 16 1 1 1 0
+hardpoint/bombardment turret	16 40 1 1 1 0
+hardpoint/burrower	22 130 1 1 1 0
+hardpoint/buzzer am	12 30 1 1 1 0
+hardpoint/choleric	24 64 1 1 1 0
+hardpoint/digger turret	11 25 1 1 1 0
+hardpoint/disruptor	16 60 1 1 1 0
+hardpoint/dual sunbeam turret	20 50 1 1 1 0
+hardpoint/electron turret	16 34 1 1 1 0
+hardpoint/factory/microbot factory	94 130 15 1 1 0
+hardpoint/firestorm battery	24 40 1 1 1 0
+hardpoint/gat turret hardpoint	16 34 1 1 1 0
+hardpoint/grab-strike	16 26 1 1 1 0
+hardpoint/green optical laser	16 16 1 1 1 0
+hardpoint/hai ionic turret	16 30 1 1 1 0
+hardpoint/heavy anti-missile	16 20 1 1 1 0
+hardpoint/heavy anti-missile hai	16 18 1 1 1 0
+hardpoint/heavy laser turret	16 34 1 1 1 0
+hardpoint/heliarch attractor	16 36 1 1 1 0
+hardpoint/heliarch repulsor	20 36 1 1 1 0
+hardpoint/horizon grappler	22 22 1 1 1 0
+hardpoint/inhibitor turret	23 30 1 1 1 0
+hardpoint/ion hail turret	16 40 1 1 1 0
+hardpoint/ion torch	22 72 1 1 1 0
+hardpoint/irate	18 48 1 1 1 0
+hardpoint/javelin turret	15 15 1 1 1 0
+hardpoint/korath heaver	12 30 1 1 1 0
+hardpoint/korath inferno	12 40 1 1 1 0
+hardpoint/laser turret	14 38 1 1 1 0
+hardpoint/locust turret	16 30 1 1 1 0
+hardpoint/medium vls	18 18 1 1 1 0
+hardpoint/mining laser turret	16 38 1 1 1 0
+hardpoint/mod blaster turret	14 36 1 1 1 0
+hardpoint/moonbeam turret	12 36 1 1 1 0
+hardpoint/nuke	12 75 1 1 1 0
+hardpoint/overcharged pulse laser turret	12 32 1 1 1 0
+hardpoint/plasma turret	20 30 1 1 1 0
+hardpoint/plasmadyne scoop	210 210 1 1 1 0
+hardpoint/point defense	20 20 1 1 1 0
+hardpoint/proton turret	20 43 1 1 1 0
+hardpoint/pug anti-missile	22 26 1 1 1 0
+hardpoint/pug gridfire turret	16 16 1 1 1 0
+hardpoint/pug zapper turret	20 28 1 1 1 0
+hardpoint/pulse turret	16 28 1 1 1 0
+hardpoint/pwavehp	18 47 1 1 1 0
+hardpoint/quad blaster turret	14 36 1 1 1 0
+hardpoint/quarg anti missile	18 30 1 1 1 0
+hardpoint/quarg ribault	20 30 1 1 1 0
+hardpoint/quarg skydagger	18 36 1 1 1 0
+hardpoint/quarg skylance	18 45 1 1 1 0
+hardpoint/ravager turret	20 40 1 1 1 0
+hardpoint/repeater turret	10 30 1 1 1 0
+hardpoint/sheragiam	18 18 1 1 1 0
+hardpoint/shooting star flare/ss-rays	120 120 60 1 1 0
+hardpoint/shunt-strike	22 28 1 1 1 0
+hardpoint/slicer turret	18 70 1 1 1 0
+hardpoint/small vls	10 20 1 1 1 0
+hardpoint/speckle turret	16 42 1 1 1 0
+hardpoint/stagnation beam	15 20 1 1 1 0
+hardpoint/successor pulse laser turret	10 32 1 1 1 0
+hardpoint/sunbeam turret	20 50 1 1 1 0
+hardpoint/t3 anti missile	20 20 1 1 1 0
+hardpoint/thrasher turret	18 30 1 1 1 0
+hardpoint/tiny vls	10 10 1 1 1 0
+hardpoint/tractor beam	16 20 1 1 1 0
+hardpoint/ureb turret	15 90 1 1 1 0
+hardpoint/wanderer anti-missile	18 24 1 1 1 0
+hardpoint/warder	14 14 1 1 1 0
+icon/dragonflame	30 30 1 1 1 0
+icon/emp	30 30 1 1 1 0
+icon/finisher	30 30 1 1 1 0
+icon/firelight	30 30 1 1 1 0
+icon/firestorm torpedo	30 30 1 1 1 0
+icon/flamethrower	30 30 1 1 1 0
+icon/gat	30 30 1 1 1 0
+icon/gat turret	30 30 1 1 1 0
+icon/hv spike	30 30 1 1 1 0
+icon/javelin	30 30 1 1 1 0
+icon/javelin turret	30 30 1 1 1 0
+icon/korath heaver	30 30 1 1 1 0
+icon/meteor	30 30 1 1 1 0
+icon/mhd	30 30 1 1 1 0
+icon/minelayer	30 30 1 1 1 0
+icon/nettle	30 30 1 1 1 0
+icon/nuke	30 30 1 1 1 0
+icon/orchid	30 30 1 1 1 0
+icon/piercer	30 30 1 1 1 0
+icon/rail gun	30 30 1 1 1 0
+icon/rocket	30 30 1 1 1 0
+icon/shard	30 30 1 1 1 0
+icon/sidewinder	30 30 1 1 1 0
+icon/swarm	30 30 1 1 1 0
+icon/thunderhead	30 30 1 1 1 0
+icon/torpedo	30 30 1 1 1 0
+icon/tracker	30 30 1 1 1 0
+icon/typhoon	30 30 1 1 1 0
+label/arachi	210 140 1 1 1 0
+label/core	352 172 1 1 1 0
+label/deep	82 366 1 1 1 0
+label/dirt belt	436 426 1 1 1 0
+label/earth	216 50 1 1 1 0
+label/gegno	400 200 1 1 1 0
+label/graveyard	416 243 1 1 1 0
+label/hai	264 242 1 1 1 0
+label/incipias	300 189 1 1 1 0
+label/kimek	176 166 1 1 1 0
+label/korath	346 334 1 1 1 0
+label/north	390 200 1 1 1 0
+label/outer limits	551 107 1 1 1 0
+label/paradise	332 264 1 1 1 0
+label/rim	222 286 1 1 1 0
+label/saryds	202 128 1 1 1 0
+label/south	442 68 1 1 1 0
+label/successors	572 287 1 1 1 0
+label/tangled shroud	698 145 1 1 1 0
+label/twilight	561 244 1 1 1 0
+label/umbral	287 302 1 1 1 0
+label/wanderers	510 258 1 1 1 0
+label/waste	498 246 1 1 1 0
+land/aera	720 360 1 0 0 0
+land/asteroid0	720 360 1 0 0 0
+land/asteroid1	720 360 1 0 0 0
+land/badlands0	720 360 1 0 0 0
+land/badlands1	720 360 1 0 0 0
+land/badlands10	720 360 1 0 0 0
+land/badlands11	720 360 1 0 0 0
+land/badlands12	720 360 1 0 0 0
+land/badlands13	720 360 1 0 0 0
+land/badlands2	720 360 1 0 0 0
+land/badlands3	720 360 1 0 0 0
+land/badlands4	720 360 1 0 0 0
+land/badlands5	720 360 1 0 0 0
+land/badlands6	720 360 1 0 0 0
+land/badlands7	720 360 1 0 0 0
+land/badlands8	720 360 1 0 0 0
+land/badlands9-harro	720 360 1 0 0 0
+land/beach0	720 360 1 0 0 0
+land/beach1	720 360 1 0 0 0
+land/beach10-sfiera	720 360 1 0 0 0
+land/beach11-harro	720 360 1 0 0 0
+land/beach12-harro	720 360 1 0 0 0
+land/beach13	720 360 1 0 0 0
+land/beach14	720 360 1 0 0 0
+land/beach15	720 360 1 0 0 0
+land/beach18	720 360 1 0 0 0
+land/beach19	720 360 1 0 0 0
+land/beach2	720 360 1 0 0 0
+land/beach20	720 360 1 0 0 0
+land/beach3	720 360 1 0 0 0
+land/beach4	720 360 1 0 0 0
+land/beach5	720 360 1 0 0 0
+land/beach6	720 360 1 0 0 0
+land/beach7-sfiera	720 360 1 0 0 0
+land/beach8-sfiera	720 360 1 0 0 0
+land/beach9-sfiera	720 360 1 0 0 0
+land/bwerner0	720 360 1 0 0 0
+land/bwerner1	720 360 1 0 0 0
+land/bwerner2	720 360 1 0 0 0
+land/bwerner3	720 360 1 0 0 0
+land/bwerner4	720 360 1 0 0 0
+land/bwerner5	720 360 1 0 0 0
+land/bwerner6	720 360 1 0 0 0
+land/bwerner7	720 360 1 0 0 0
+land/bwerner8	720 360 1 0 0 0
+land/canyon0	720 360 1 0 0 0
+land/canyon01	720 360 1 0 0 0
+land/canyon02	720 360 1 0 0 0
+land/canyon03	720 360 1 0 0 0
+land/canyon04	720 360 1 0 0 0
+land/canyon05	720 360 1 0 0 0
+land/canyon1	720 360 1 0 0 0
+land/canyon10-harro	720 360 1 0 0 0
+land/canyon11	720 360 1 0 0 0
+land/canyon12	720 360 1 0 0 0
+land/canyon13	720 360 1 0 0 0
+land/canyon14	720 360 1 0 0 0
+land/canyon15	720 360 1 0 0 0
+land/canyon16	720 360 1 0 0 0
+land/canyon18	720 360 1 0 0 0
+land/canyon2	720 360 1 0 0 0
+land/canyon3	720 360 1 0 0 0
+land/canyon4	720 360 1 0 0 0
+land/canyon5	720 360 1 0 0 0
+land/canyon6	720 360 1 0 0 0
+land/canyon7	720 360 1 0 0 0
+land/canyon8	720 360 1 0 0 0
+land/canyon9	720 360 1 0 0 0
+land/city0	720 360 1 0 0 0
+land/city1	720 360 1 0 0 0
+land/city10	720 360 1 0 0 0
+land/city11	720 360 1 0 0 0
+land/city13-sfiera	720 360 1 0 0 0
+land/city14-sfiera	720 360 1 0 0 0
+land/city15-sfiera	720 360 1 0 0 0
+land/city16-sfiera	720 360 1 0 0 0
+land/city17-sfiera	720 360 1 0 0 0
+land/city18-iridium	720 360 1 0 0 0
+land/city19	720 360 1 0 0 0
+land/city2	720 360 1 0 0 0
+land/city20	720 360 1 0 0 0
+land/city21	720 360 1 0 0 0
+land/city22	720 360 1 0 0 0
+land/city23	720 360 1 0 0 0
+land/city24	720 360 1 0 0 0
+land/city25	720 360 1 0 0 0
+land/city26	720 360 1 0 0 0
+land/city27	720 360 1 0 0 0
+land/city28	720 360 1 0 0 0
+land/city3	720 360 1 0 0 0
+land/city4	720 360 1 0 0 0
+land/city5	720 360 1 0 0 0
+land/city6	720 360 1 0 0 0
+land/city7	720 360 1 0 0 0
+land/city8	720 360 1 0 0 0
+land/city9	720 360 1 0 0 0
+land/clouds10	720 360 1 0 0 0
+land/clouds11	720 360 1 0 0 0
+land/clouds14	720 360 1 0 0 0
+land/clouds15	720 360 1 0 0 0
+land/clouds9	720 360 1 0 0 0
+land/clouds_00	720 360 1 0 0 0
+land/clouds_01	720 360 1 0 0 0
+land/clouds_02	720 360 1 0 0 0
+land/clouds_03	720 360 1 0 0 0
+land/clouds_04	720 360 1 0 0 0
+land/clouds_05	720 360 1 0 0 0
+land/clouds_06	720 360 1 0 0 0
+land/clouds_07	720 360 1 0 0 0
+land/clouds_08	720 360 1 0 0 0
+land/desert0	720 360 1 0 0 0
+land/desert1	720 360 1 0 0 0
+land/desert10-harro	720 360 1 0 0 0
+land/desert11	720 360 1 0 0 0
+land/desert12	720 360 1 0 0 0
+land/desert13	720 360 1 0 0 0
+land/desert14	720 360 1 0 0 0
+land/desert15	720 360 1 0 0 0
+land/desert19	720 360 1 0 0 0
+land/desert2	720 360 1 0 0 0
+land/desert20	720 360 1 0 0 0
+land/desert21	720 360 1 0 0 0
+land/desert3	720 360 1 0 0 0
+land/desert4	720 360 1 0 0 0
+land/desert5	720 360 1 0 0 0
+land/desert6	720 360 1 0 0 0
+land/desert7	720 360 1 0 0 0
+land/desert8-sfiera	720 360 1 0 0 0
+land/desert9-sfiera	720 360 1 0 0 0
+land/dmottl0	720 360 1 0 0 0
+land/dmottl1	720 360 1 0 0 0
+land/dmottl2	720 360 1 0 0 0
+land/dmottl3	720 360 1 0 0 0
+land/dmottl4	720 360 1 0 0 0
+land/dmottl5	720 360 1 0 0 0
+land/dokimi	720 360 1 0 0 0
+land/dune0	720 360 1 0 0 0
+land/dune1	720 360 1 0 0 0
+land/dune2	720 360 1 0 0 0
+land/dune3	720 360 1 0 0 0
+land/dune4	720 360 1 0 0 0
+land/dune5	720 360 1 0 0 0
+land/dune6-harro	720 360 1 0 0 0
+land/dune7	720 360 1 0 0 0
+land/earthrise	720 360 1 0 0 0
+land/enceladus_1	720 360 1 0 0 0
+land/enceladus_2	720 360 1 0 0 0
+land/enceladus_3	720 360 1 0 0 0
+land/enceladus_4	720 360 1 0 0 0
+land/fields0	720 360 1 0 0 0
+land/fields1	720 360 1 0 0 0
+land/fields10-sfiera	720 360 1 0 0 0
+land/fields11-sfiera	720 360 1 0 0 0
+land/fields12-sfiera	720 360 1 0 0 0
+land/fields13	720 360 1 0 0 0
+land/fields13-sfiera	720 360 1 0 0 0
+land/fields14	720 360 1 0 0 0
+land/fields15	720 360 1 0 0 0
+land/fields16	720 360 1 0 0 0
+land/fields17	720 360 1 0 0 0
+land/fields18	720 360 1 0 0 0
+land/fields19	720 360 1 0 0 0
+land/fields2	720 360 1 0 0 0
+land/fields20	720 360 1 0 0 0
+land/fields21	720 360 1 0 0 0
+land/fields22	720 360 1 0 0 0
+land/fields23	720 360 1 0 0 0
+land/fields24	720 360 1 0 0 0
+land/fields25	720 360 1 0 0 0
+land/fields26	720 360 1 0 0 0
+land/fields27	720 360 1 0 0 0
+land/fields28	720 360 1 0 0 0
+land/fields29	720 360 1 0 0 0
+land/fields3	720 360 1 0 0 0
+land/fields4	720 360 1 0 0 0
+land/fields5	720 360 1 0 0 0
+land/fields6	720 360 1 0 0 0
+land/fields7	720 360 1 0 0 0
+land/fields8	720 360 1 0 0 0
+land/fields9	720 360 1 0 0 0
+land/fog0	720 360 1 0 0 0
+land/fog1	720 360 1 0 0 0
+land/fog10	720 360 1 0 0 0
+land/fog11	720 360 1 0 0 0
+land/fog12	720 360 1 0 0 0
+land/fog15	720 360 1 0 0 0
+land/fog16	720 360 1 0 0 0
+land/fog2	720 360 1 0 0 0
+land/fog3	720 360 1 0 0 0
+land/fog4	720 360 1 0 0 0
+land/fog5	720 360 1 0 0 0
+land/fog6	720 360 1 0 0 0
+land/fog7	720 360 1 0 0 0
+land/fog8	720 360 1 0 0 0
+land/fog9	720 360 1 0 0 0
+land/forest0	720 360 1 0 0 0
+land/forest1	720 360 1 0 0 0
+land/forest10	720 360 1 0 0 0
+land/forest11	720 360 1 0 0 0
+land/forest12	720 360 1 0 0 0
+land/forest13	720 360 1 0 0 0
+land/forest14	720 360 1 0 0 0
+land/forest15	720 360 1 0 0 0
+land/forest16	720 360 1 0 0 0
+land/forest2	720 360 1 0 0 0
+land/forest3	720 360 1 0 0 0
+land/forest4	720 360 1 0 0 0
+land/forest5	720 360 1 0 0 0
+land/forest6	720 360 1 0 0 0
+land/forest7	720 360 1 0 0 0
+land/forest8	720 360 1 0 0 0
+land/forest9	720 360 1 0 0 0
+land/garden1	720 360 1 0 0 0
+land/gliese	720 360 1 0 0 0
+land/haze0	720 360 1 0 0 0
+land/haze1	720 360 1 0 0 0
+land/hills0	720 360 1 0 0 0
+land/hills1	720 360 1 0 0 0
+land/hills10	720 360 1 0 0 0
+land/hills11	720 360 1 0 0 0
+land/hills13	720 360 1 0 0 0
+land/hills14	720 360 1 0 0 0
+land/hills15	720 360 1 0 0 0
+land/hills16	720 360 1 0 0 0
+land/hills2	720 360 1 0 0 0
+land/hills3	720 360 1 0 0 0
+land/hills4	720 360 1 0 0 0
+land/hills5-sfiera	720 360 1 0 0 0
+land/hills6-sfiera	720 360 1 0 0 0
+land/hills7-harro	720 360 1 0 0 0
+land/hills8	720 360 1 0 0 0
+land/humo	720 360 1 0 0 0
+land/igna	720 360 1 0 0 0
+land/industrial0-iridium	720 360 1 0 0 0
+land/lava0	720 360 1 0 0 0
+land/lava1	720 360 1 0 0 0
+land/lava10	720 360 1 0 0 0
+land/lava11	720 360 1 0 0 0
+land/lava12	720 360 1 0 0 0
+land/lava13	720 360 1 0 0 0
+land/lava14	720 360 1 0 0 0
+land/lava15	720 360 1 0 0 0
+land/lava16	720 360 1 0 0 0
+land/lava2	720 360 1 0 0 0
+land/lava3	720 360 1 0 0 0
+land/lava4	720 360 1 0 0 0
+land/lava5	720 360 1 0 0 0
+land/lava6	720 360 1 0 0 0
+land/lava7-sfiera	720 360 1 0 0 0
+land/lava8	720 360 1 0 0 0
+land/lava9	720 360 1 0 0 0
+land/loc0	720 360 1 0 0 0
+land/loc1	720 360 1 0 0 0
+land/loc2	720 360 1 0 0 0
+land/loc3	720 360 1 0 0 0
+land/mars0	720 360 1 0 0 0
+land/mars1	720 360 1 0 0 0
+land/mars2	720 360 1 0 0 0
+land/mars3	720 360 1 0 0 0
+land/mars4	720 360 1 0 0 0
+land/mercury1	720 360 1 0 0 0
+land/methuselah	720 360 1 0 0 0
+land/mfield0	720 360 1 0 0 0
+land/mfield1	720 360 1 0 0 0
+land/mfield2	720 360 1 0 0 0
+land/mfield3	720 360 1 0 0 0
+land/mfield4	720 360 1 0 0 0
+land/mfield5	720 360 1 0 0 0
+land/moon0	720 360 1 0 0 0
+land/moon1	720 360 1 0 0 0
+land/mountain0	720 360 1 0 0 0
+land/mountain1	720 360 1 0 0 0
+land/mountain10-sfiera	720 360 1 0 0 0
+land/mountain11-sfiera	720 360 1 0 0 0
+land/mountain12-sfiera	720 360 1 0 0 0
+land/mountain13-sfiera	720 360 1 0 0 0
+land/mountain14-sfiera	720 360 1 0 0 0
+land/mountain15-sfiera	720 360 1 0 0 0
+land/mountain16-striker	720 360 1 0 0 0
+land/mountain17-harro	720 360 1 0 0 0
+land/mountain18-harro	720 360 1 0 0 0
+land/mountain19-harro	720 360 1 0 0 0
+land/mountain2	720 360 1 0 0 0
+land/mountain20-harro	720 360 1 0 0 0
+land/mountain21-harro	720 360 1 0 0 0
+land/mountain22-spfld	720 360 1 0 0 0
+land/mountain23-spfld	720 360 1 0 0 0
+land/mountain24-spfld	720 360 1 0 0 0
+land/mountain25-spfld	720 360 1 0 0 0
+land/mountain26	720 360 1 0 0 0
+land/mountain27	720 360 1 0 0 0
+land/mountain28	720 360 1 0 0 0
+land/mountain3	720 360 1 0 0 0
+land/mountain33	720 360 1 0 0 0
+land/mountain38	720 360 1 0 0 0
+land/mountain4	720 360 1 0 0 0
+land/mountain41	720 360 1 0 0 0
+land/mountain45	720 360 1 0 0 0
+land/mountain46	720 360 1 0 0 0
+land/mountain5	720 360 1 0 0 0
+land/mountain6	720 360 1 0 0 0
+land/mountain7	720 360 1 0 0 0
+land/mountain8	720 360 1 0 0 0
+land/mountain9	720 360 1 0 0 0
+land/myrabella0	720 360 1 0 0 0
+land/myrabella1	720 360 1 0 0 0
+land/myrabella2	720 360 1 0 0 0
+land/myrabella3	720 360 1 0 0 0
+land/myrabella4	720 360 1 0 0 0
+land/myrabella5	720 360 1 0 0 0
+land/myrabella6	720 360 1 0 0 0
+land/myrabella7	720 360 1 0 0 0
+land/myrabella8	720 360 1 0 0 0
+land/nasa0	720 360 1 0 0 0
+land/nasa1	720 360 1 0 0 0
+land/nasa10	720 360 1 0 0 0
+land/nasa11	720 360 1 0 0 0
+land/nasa12	720 360 1 0 0 0
+land/nasa13	720 360 1 0 0 0
+land/nasa14	720 360 1 0 0 0
+land/nasa15	720 360 1 0 0 0
+land/nasa16	720 360 1 0 0 0
+land/nasa17	720 360 1 0 0 0
+land/nasa18	720 360 1 0 0 0
+land/nasa19	720 360 1 0 0 0
+land/nasa2	720 360 1 0 0 0
+land/nasa20	720 360 1 0 0 0
+land/nasa21	720 360 1 0 0 0
+land/nasa22	720 360 1 0 0 0
+land/nasa23	720 360 1 0 0 0
+land/nasa24	720 360 1 0 0 0
+land/nasa25	720 360 1 0 0 0
+land/nasa26	720 360 1 0 0 0
+land/nasa27	720 360 1 0 0 0
+land/nasa28	720 360 1 0 0 0
+land/nasa29	720 360 1 0 0 0
+land/nasa3	720 360 1 0 0 0
+land/nasa30	720 360 1 0 0 0
+land/nasa31	720 360 1 0 0 0
+land/nasa32	720 360 1 0 0 0
+land/nasa33	720 360 1 0 0 0
+land/nasa34	720 360 1 0 0 0
+land/nasa35	720 360 1 0 0 0
+land/nasa36	720 360 1 0 0 0
+land/nasa37	720 360 1 0 0 0
+land/nasa38	720 360 1 0 0 0
+land/nasa39	720 360 1 0 0 0
+land/nasa4	720 360 1 0 0 0
+land/nasa40	720 360 1 0 0 0
+land/nasa41	720 360 1 0 0 0
+land/nasa5	720 360 1 0 0 0
+land/nasa6	720 360 1 0 0 0
+land/nasa7	720 360 1 0 0 0
+land/nasa8	720 360 1 0 0 0
+land/nasa9	720 360 1 0 0 0
+land/occupas	720 360 1 0 0 0
+land/path1	720 360 1 0 0 0
+land/path2	720 360 1 0 0 0
+land/path3	720 360 1 0 0 0
+land/path4	720 360 1 0 0 0
+land/peripheria	720 360 1 0 0 0
+land/redias	720 360 1 0 0 0
+land/sea0	720 360 1 0 0 0
+land/sea1	720 360 1 0 0 0
+land/sea10-sfiera	720 360 1 0 0 0
+land/sea11-sfiera	720 360 1 0 0 0
+land/sea12-sfiera	720 360 1 0 0 0
+land/sea13-sfiera	720 360 1 0 0 0
+land/sea14-sfiera	720 360 1 0 0 0
+land/sea15-harro	720 360 1 0 0 0
+land/sea16-harro	720 360 1 0 0 0
+land/sea17-harro	720 360 1 0 0 0
+land/sea18	720 360 1 0 0 0
+land/sea19	720 360 1 0 0 0
+land/sea2	720 360 1 0 0 0
+land/sea20	720 360 1 0 0 0
+land/sea21	720 360 1 0 0 0
+land/sea22	720 360 1 0 0 0
+land/sea23	720 360 1 0 0 0
+land/sea24	720 360 1 0 0 0
+land/sea3	720 360 1 0 0 0
+land/sea4	720 360 1 0 0 0
+land/sea5	720 360 1 0 0 0
+land/sea6	720 360 1 0 0 0
+land/sea7	720 360 1 0 0 0
+land/sea8	720 360 1 0 0 0
+land/sea9	720 360 1 0 0 0
+land/sivael0	720 360 1 0 0 0
+land/sivael1	720 360 1 0 0 0
+land/sivael2	720 360 1 0 0 0
+land/sivael3	720 360 1 0 0 0
+land/sivael4	720 360 1 0 0 0
+land/sivael5	720 360 1 0 0 0
+land/sivael6	720 360 1 0 0 0
+land/sivael7	720 360 1 0 0 0
+land/sivael8	720 360 1 0 0 0
+land/sivael9	720 360 1 0 0 0
+land/sky0	720 360 1 0 0 0
+land/sky1	720 360 1 0 0 0
+land/sky10	720 360 1 0 0 0
+land/sky11	720 360 1 0 0 0
+land/sky12	720 360 1 0 0 0
+land/sky13	720 360 1 0 0 0
+land/sky14	720 360 1 0 0 0
+land/sky2	720 360 1 0 0 0
+land/sky3	720 360 1 0 0 0
+land/sky4	720 360 1 0 0 0
+land/sky5	720 360 1 0 0 0
+land/sky6	720 360 1 0 0 0
+land/sky7	720 360 1 0 0 0
+land/sky8	720 360 1 0 0 0
+land/sky9	720 360 1 0 0 0
+land/snow0	720 360 1 0 0 0
+land/snow1	720 360 1 0 0 0
+land/snow10	720 360 1 0 0 0
+land/snow10-sfiera	720 360 1 0 0 0
+land/snow11-sfiera	720 360 1 0 0 0
+land/snow12	720 360 1 0 0 0
+land/snow13	720 360 1 0 0 0
+land/snow14	720 360 1 0 0 0
+land/snow15	720 360 1 0 0 0
+land/snow16	720 360 1 0 0 0
+land/snow17	720 360 1 0 0 0
+land/snow18	720 360 1 0 0 0
+land/snow19	720 360 1 0 0 0
+land/snow2	720 360 1 0 0 0
+land/snow20	720 360 1 0 0 0
+land/snow21	720 360 1 0 0 0
+land/snow22	720 360 1 0 0 0
+land/snow23	720 360 1 0 0 0
+land/snow24	720 360 1 0 0 0
+land/snow25	720 360 1 0 0 0
+land/snow26	720 360 1 0 0 0
+land/snow27	720 360 1 0 0 0
+land/snow28	720 360 1 0 0 0
+land/snow29	720 360 1 0 0 0
+land/snow3	720 360 1 0 0 0
+land/snow30	720 360 1 0 0 0
+land/snow33	720 360 1 0 0 0
+land/snow36	720 360 1 0 0 0
+land/snow37	720 360 1 0 0 0
+land/snow38	720 360 1 0 0 0
+land/snow39	720 360 1 0 0 0
+land/snow4	720 360 1 0 0 0
+land/snow40	720 360 1 0 0 0
+land/snow5	720 360 1 0 0 0
+land/snow6	720 360 1 0 0 0
+land/snow7	720 360 1 0 0 0
+land/snow8	720 360 1 0 0 0
+land/snow9	720 360 1 0 0 0
+land/space0	720 360 1 0 0 0
+land/space1	720 360 1 0 0 0
+land/space2	720 360 1 0 0 0
+land/space3	720 360 1 0 0 0
+land/space4	720 360 1 0 0 0
+land/space5	720 360 1 0 0 0
+land/space6	720 360 1 0 0 0
+land/space7	720 360 1 0 0 0
+land/station0	720 360 1 0 0 0
+land/station1	720 360 1 0 0 0
+land/station10	720 360 1 0 0 0
+land/station11	720 360 1 0 0 0
+land/station12	720 360 1 0 0 0
+land/station13	720 360 1 0 0 0
+land/station14	720 360 1 0 0 0
+land/station15	720 360 1 0 0 0
+land/station16	720 360 1 0 0 0
+land/station17	720 360 1 0 0 0
+land/station18	720 360 1 0 0 0
+land/station19	720 360 1 0 0 0
+land/station2	720 360 1 0 0 0
+land/station20	720 360 1 0 0 0
+land/station21	720 360 1 0 0 0
+land/station22	720 360 1 0 0 0
+land/station23	720 360 1 0 0 0
+land/station24	720 360 1 0 0 0
+land/station25	720 360 1 0 0 0
+land/station26	720 360 1 0 0 0
+land/station27	720 360 1 0 0 0
+land/station28	720 360 1 0 0 0
+land/station29	720 360 1 0 0 0
+land/station3	720 360 1 0 0 0
+land/station30	720 360 1 0 0 0
+land/station31	720 360 1 0 0 0
+land/station32	720 360 1 0 0 0
+land/station33	720 360 1 0 0 0
+land/station34	720 360 1 0 0 0
+land/station35	720 360 1 0 0 0
+land/station36	720 360 1 0 0 0
+land/station37	720 360 1 0 0 0
+land/station38	720 360 1 0 0 0
+land/station39	720 360 1 0 0 0
+land/station4	720 360 1 0 0 0
+land/station40	720 360 1 0 0 0
+land/station41	720 360 1 0 0 0
+land/station42	720 360 1 0 0 0
+land/station43	720 360 1 0 0 0
+land/station44	720 360 1 0 0 0
+land/station45	720 360 1 0 0 0
+land/station46	720 360 1 0 0 0
+land/station47	720 360 1 0 0 0
+land/station48	720 360 1 0 0 0
+land/station49	720 360 1 0 0 0
+land/station5	720 360 1 0 0 0
+land/station50	720 360 1 0 0 0
+land/station53	720 360 1 0 0 0
+land/station54	720 360 1 0 0 0
+land/station55	720 360 1 0 0 0
+land/station56	720 360 1 0 0 0
+land/station57	720 360 1 0 0 0
+land/station59	720 360 1 0 0 0
+land/station6	720 360 1 0 0 0
+land/station60	720 360 1 0 0 0
+land/station7	720 360 1 0 0 0
+land/station8	720 360 1 0 0 0
+land/station9	720 360 1 0 0 0
+land/treser	720 360 1 0 0 0
+land/tundra1	720 360 1 0 0 0
+land/turra	720 360 1 0 0 0
+land/valley0	720 360 1 0 0 0
+land/valley1	720 360 1 0 0 0
+land/valley10-sfiera	720 360 1 0 0 0
+land/valley11-harro	720 360 1 0 0 0
+land/valley12-harro	720 360 1 0 0 0
+land/valley13-harro	720 360 1 0 0 0
+land/valley14-harro	720 360 1 0 0 0
+land/valley15-harro	720 360 1 0 0 0
+land/valley2	720 360 1 0 0 0
+land/valley3	720 360 1 0 0 0
+land/valley4	720 360 1 0 0 0
+land/valley5	720 360 1 0 0 0
+land/valley6	720 360 1 0 0 0
+land/valley7	720 360 1 0 0 0
+land/valley8	720 360 1 0 0 0
+land/valley9	720 360 1 0 0 0
+land/vulpa	720 360 1 0 0 0
+land/water0	720 360 1 0 0 0
+land/water1	720 360 1 0 0 0
+land/water10-harro	720 360 1 0 0 0
+land/water11-harro	720 360 1 0 0 0
+land/water12	720 360 1 0 0 0
+land/water13	720 360 1 0 0 0
+land/water14	720 360 1 0 0 0
+land/water15	720 360 1 0 0 0
+land/water16	720 360 1 0 0 0
+land/water17	720 360 1 0 0 0
+land/water18	720 360 1 0 0 0
+land/water19	720 360 1 0 0 0
+land/water2	720 360 1 0 0 0
+land/water20	720 360 1 0 0 0
+land/water21	720 360 1 0 0 0
+land/water22	720 360 1 0 0 0
+land/water23	720 360 1 0 0 0
+land/water24	720 360 1 0 0 0
+land/water25	720 360 1 0 0 0
+land/water28	720 360 1 0 0 0
+land/water3	720 360 1 0 0 0
+land/water30	720 360 1 0 0 0
+land/water31	720 360 1 0 0 0
+land/water32	720 360 1 0 0 0
+land/water33	720 360 1 0 0 0
+land/water4	720 360 1 0 0 0
+land/water5	720 360 1 0 0 0
+land/water6	720 360 1 0 0 0
+land/water7	720 360 1 0 0 0
+land/water8	720 360 1 0 0 0
+land/water9	720 360 1 0 0 0
+map/a-dwarf-star	128 128 1 1 1 0
+map/a-giant-star	192 192 1 1 1 0
+map/a-large-star	160 160 1 1 1 0
+map/a-small-star	128 128 1 1 1 0
+map/a-star	128 128 1 1 1 0
+map/a-supergiant-star	256 256 1 1 1 0
+map/b-dwarf-star	128 128 1 1 1 0
+map/b-giant-star	192 192 1 1 1 0
+map/b-large-star	160 160 1 1 1 0
+map/b-small-star	128 128 1 1 1 0
+map/b-star	128 128 1 1 1 0
+map/b-supergiant-star	256 256 1 1 1 0
+map/big black hole	250 250 1 1 1 0
+map/black hole 3	300 300 1 1 1 0
+map/black hole 4	300 300 1 1 1 0
+map/black hole 5	300 300 1 1 1 0
+map/black hole 6	270 270 1 1 1 0
+map/black hole corona	300 300 1 1 1 0
+map/black hole star	250 250 1 1 1 0
+map/black-hole-star	341 256 1 1 1 0
+map/black-hole-still	300 300 1 1 1 0
+map/brown-dwarf-star	32 32 1 1 1 0
+map/carbon-star	192 192 1 1 1 0
+map/coal-black-hole-star	256 256 1 1 1 0
+map/f-dwarf-star	128 128 1 1 1 0
+map/f-giant-star	192 192 1 1 1 0
+map/f-large-star	160 160 1 1 1 0
+map/f-old-star	160 160 1 1 1 0
+map/f-small-star	128 128 1 1 1 0
+map/f-star	128 128 1 1 1 0
+map/f-supergiant-star	256 256 1 1 1 0
+map/g-dwarf-star	128 128 1 1 1 0
+map/g-giant-star	192 192 1 1 1 0
+map/g-large-star	160 160 1 1 1 0
+map/g-old-star	160 160 1 1 1 0
+map/g-small-star	128 128 1 1 1 0
+map/g-star	128 128 1 1 1 0
+map/g-supergiant-star	256 256 1 1 1 0
+map/giant-star	192 192 1 1 1 0
+map/k-dwarf-star	128 128 1 1 1 0
+map/k-giant-star	192 192 1 1 1 0
+map/k-large-star	160 160 1 1 1 0
+map/k-old-star	160 160 1 1 1 0
+map/k-small-star	128 128 1 1 1 0
+map/k-star	128 128 1 1 1 0
+map/k-supergiant-star	256 256 1 1 1 0
+map/m-dwarf-star	128 128 1 1 1 0
+map/m-giant-star	192 192 1 1 1 0
+map/m-large-star	160 160 1 1 1 0
+map/m-small-star	128 128 1 1 1 0
+map/m-star	128 128 1 1 1 0
+map/m-supergiant-star	256 256 1 1 1 0
+map/magnetar-star	256 256 1 1 1 0
+map/neutron-star	256 299 1 1 1 0
+map/nova-old-star	256 256 1 1 1 0
+map/nova-small-star	192 192 1 1 1 0
+map/nova-star	192 192 1 1 1 0
+map/o-dwarf-star	128 128 1 1 1 0
+map/o-giant-star	192 192 1 1 1 0
+map/o-large-star	160 160 1 1 1 0
+map/o-small-star	128 128 1 1 1 0
+map/o-star	128 128 1 1 1 0
+map/o-supergiant-star	256 256 1 1 1 0
+map/patir-star	300 300 1 1 1 0
+map/small-black-hole-star	113 113 1 1 1 0
+map/small-neutron-star	150 150 1 1 1 0
+map/twilight-black-hole-star	256 256 1 1 1 0
+map/unexplored-star	128 128 1 1 1 0
+map/wr-star	192 192 1 1 1 0
+outfit/acuit	180 180 1 1 1 0
+outfit/acumen	170 170 1 1 1 0
+outfit/aeon cell	160 150 1 1 1 0
+outfit/afterburner	140 100 1 1 1 0
+outfit/ameliorate cell	126 126 1 1 1 0
+outfit/android	90 150 1 1 1 0
+outfit/anomalous mass	82 90 1 1 1 0
+outfit/anomalous shield restorer	140 120 1 1 1 0
+outfit/anti-materiel gun	150 100 1 1 1 0
+outfit/anti-missile	120 120 1 1 1 0
+outfit/anti-missile hai	140 140 1 1 1 0
+outfit/antimatter power cell	200 150 1 1 1 0
+outfit/arc fusion torch	210 210 1 1 1 0
+outfit/asteroid scanner	120 120 1 1 1 0
+outfit/asteroid weapon 1	200 140 1 1 1 0
+outfit/asteroid weapon 2	160 120 1 1 1 0
+outfit/asteroid weapon 3	140 120 1 1 1 0
+outfit/asteroid weapon 4	130 160 1 1 1 0
+outfit/asteroid weapon 5	130 90 1 1 1 0
+outfit/asteroid weapon 6	120 100 1 1 1 0
+outfit/asteroid weapon 7	140 150 1 1 1 0
+outfit/asteroid weapon 8	140 120 1 1 1 0
+outfit/astuit	150 150 1 1 1 0
+outfit/auxiliary license	120 80 1 1 1 0
+outfit/ballistic cannon	180 120 1 1 1 0
+outfit/ballistic turret	180 180 1 1 1 0
+outfit/banisher	130 160 1 1 1 0
+outfit/battlezone battery	150 150 1 1 1 0
+outfit/beam antimatter drive	210 210 1 1 1 0
+outfit/beyond the hyperdrive	180 180 1 1 1 0
+outfit/bimodal coilgun	180 110 1 1 1 0
+outfit/bimodal coilgun turret	180 180 1 1 1 0
+outfit/blaster	150 120 1 1 1 0
+outfit/blaster turret	130 140 1 1 1 0
+outfit/blaze-pike	150 160 1 1 1 0
+outfit/blue optical laser	120 120 1 1 1 0
+outfit/blue screwdriver	130 100 1 1 1 0
+outfit/blue sun	160 160 1 1 1 0
+outfit/bombardment cannon	140 120 1 1 1 0
+outfit/bombardment turret	140 150 1 1 1 0
+outfit/brawl cell	150 150 1 1 1 0
+outfit/breeder	150 130 1 1 1 0
+outfit/brig	130 120 1 1 1 0
+outfit/bright cloud	120 120 1 1 1 0
+outfit/bullet	140 120 1 1 1 0
+outfit/bullet storage	140 120 1 1 1 0
+outfit/bunk room	160 130 1 1 1 0
+outfit/burrower	170 170 1 1 1 0
+outfit/buzzer	160 140 1 1 1 0
+outfit/caldera afterburner	140 120 1 1 1 0
+outfit/campaign core	180 180 1 1 1 0
+outfit/cargo expansion	160 150 1 1 1 0
+outfit/cargo scanner	100 120 1 1 1 0
+outfit/catalytic ramscoop	160 150 1 1 1 0
+outfit/chiisana rift steering	130 110 1 1 1 0
+outfit/chiisana rift thruster	120 120 1 1 1 0
+outfit/choleric cannon	180 180 1 1 1 0
+outfit/choleric turret	180 180 1 1 1 0
+outfit/city-ship license	120 80 1 1 1 0
+outfit/cloud piercer	200 200 1 1 1 0
+outfit/coalition license	120 120 1 1 1 0
+outfit/collar	120 120 1 1 1 0
+outfit/command center	150 150 1 1 1 0
+outfit/concealment lamina	160 140 1 1 1 0
+outfit/concentrating solar array	150 150 1 1 1 0
+outfit/concentrating solar cell	150 150 1 1 1 0
+outfit/control transceiver	100 130 1 1 1 0
+outfit/cooling ducts	100 120 1 1 1 0
+outfit/cooling ducts hai	110 110 1 1 1 0
+outfit/cooling module	90 110 1 1 1 0
+outfit/core	200 160 1 1 1 0
+outfit/crusade battery	190 190 1 1 1 0
+outfit/cryogenic deuterium tank	150 150 1 1 1 0
+outfit/crystal capacitor	110 110 1 1 1 0
+outfit/crystal pendant	150 200 1 1 1 0
+outfit/dark reactor	160 120 1 1 1 0
+outfit/dark storm	160 120 1 1 1 0
+outfit/decoy plating	100 100 1 1 1 0
+outfit/detainer	180 170 1 1 1 0
+outfit/deuterium slush tank	120 120 1 1 1 0
+outfit/diffuse deflector	140 140 1 1 1 0
+outfit/disruptor	150 150 1 1 1 0
+outfit/double plasma core	180 140 1 1 1 0
+outfit/drag cannon	180 180 1 1 1 0
+outfit/dragonflame	190 118 1 1 1 0
+outfit/dual sunbeam turret	160 160 1 1 1 0
+outfit/dwarf core	100 140 1 1 1 0
+outfit/dwarf core hai	90 120 1 1 1 0
+outfit/electron beam	170 140 1 1 1 0
+outfit/electron turret	170 180 1 1 1 0
+outfit/electroweak reactor	140 110 1 1 1 0
+outfit/embattery	180 180 1 1 1 0
+outfit/ember tear	190 110 1 1 1 0
+outfit/emergency ramscoop	80 90 1 1 1 0
+outfit/emp rack	140 140 1 1 1 0
+outfit/emp torpedo	100 90 1 1 1 0
+outfit/emp torpedo bay	140 110 1 1 1 0
+outfit/enforcer confrontation gear	160 110 1 1 1 0
+outfit/enforcer riot staff	200 120 1 1 1 0
+outfit/epoch cell	150 130 1 1 1 0
+outfit/excavator	100 100 1 1 1 0
+outfit/expeller	160 160 1 1 1 0
+outfit/external launch rail	130 90 1 1 1 0
+outfit/external launch tube	200 120 1 1 1 0
+outfit/finisher	90 80 1 1 1 0
+outfit/finisher maegrolain	180 180 1 1 1 0
+outfit/finisher pod	150 150 1 1 1 0
+outfit/finisher storage	120 150 1 1 1 0
+outfit/fire-lance	170 150 1 1 1 0
+outfit/firelight	90 60 1 1 1 0
+outfit/firelight bank	160 142 1 1 1 0
+outfit/firelight rack	180 180 1 1 1 0
+outfit/firestorm battery	140 150 1 1 1 0
+outfit/firestorm torpedo	180 150 1 1 1 0
+outfit/firestorm torpedo rack	200 180 1 1 1 0
+outfit/fission	160 100 1 1 1 0
+outfit/fission hai	150 100 1 1 1 0
+outfit/fissiondrive	180 180 1 1 1 0
+outfit/flamethrower	200 160 1 1 1 0
+outfit/fragmentation grenades	130 110 1 1 1 0
+outfit/fuel cell hai	100 90 1 1 1 0
+outfit/fuel module	150 120 1 1 1 0
+outfit/fuel pod	150 120 1 1 1 0
+outfit/fuel sail	180 180 1 1 1 0
+outfit/fusion	160 130 1 1 1 0
+outfit/fusion cannon	180 120 1 1 1 0
+outfit/fusion hai	160 120 1 1 1 0
+outfit/fusiondrive	180 180 1 1 1 0
+outfit/gas class shield	160 200 1 1 1 0
+outfit/gat	160 120 1 1 1 0
+outfit/gat turret	170 170 1 1 1 0
+outfit/grab-strike	150 160 1 1 1 0
+outfit/green optical laser	120 120 1 1 1 0
+outfit/guardian turret	150 180 1 1 1 0
+outfit/guile pulse laser	180 180 1 1 1 0
+outfit/hai boulder	180 120 1 1 1 0
+outfit/hai geode	150 150 1 1 1 0
+outfit/hai ionic blaster	160 100 1 1 1 0
+outfit/hai ionic turret	170 190 1 1 1 0
+outfit/hai jammer	180 180 1 1 1 0
+outfit/hai jammer overclocked	180 180 1 1 1 0
+outfit/hai pebble core	110 110 1 1 1 0
+outfit/hai rifle	140 90 1 1 1 0
+outfit/hai tracker	100 100 1 1 1 0
+outfit/hai tracker pod	140 120 1 1 1 0
+outfit/hai tracker storage	130 170 1 1 1 0
+outfit/hai williwaw	110 150 1 1 1 0
+outfit/harmonic keystone	180 180 1 1 1 0
+outfit/harvested aluminum	150 120 1 1 1 0
+outfit/harvested copper	150 120 1 1 1 0
+outfit/harvested gold	150 120 1 1 1 0
+outfit/harvested iron	150 120 1 1 1 0
+outfit/harvested lead	150 120 1 1 1 0
+outfit/harvested neodymium	150 120 1 1 1 0
+outfit/harvested platinum	150 120 1 1 1 0
+outfit/harvested silicon	150 120 1 1 1 0
+outfit/harvested silver	150 120 1 1 1 0
+outfit/harvested titanium	150 120 1 1 1 0
+outfit/harvested tungsten	150 120 1 1 1 0
+outfit/harvested uranium	150 120 1 1 1 0
+outfit/harvested yottrite	150 120 1 1 1 0
+outfit/heatsink partition	150 150 1 1 1 0
+outfit/heavy anti-missile	120 150 1 1 1 0
+outfit/heavy anti-missile hai	120 150 1 1 1 0
+outfit/heavy blaster	180 120 1 1 1 0
+outfit/heavy laser	160 140 1 1 1 0
+outfit/heavy laser turret	130 150 1 1 1 0
+outfit/heliarch attractor	140 150 1 1 1 0
+outfit/heliarch license	120 80 1 1 1 0
+outfit/heliarch repulsor	130 150 1 1 1 0
+outfit/high houses license	180 180 1 1 1 0
+outfit/hion	180 180 1 1 1 0
+outfit/holovid zone	150 150 1 1 1 0
+outfit/horizon grappler	150 150 1 1 1 0
+outfit/huge atomic steering	200 150 1 1 1 0
+outfit/huge atomic steering hai	160 120 1 1 1 0
+outfit/huge atomic thruster	180 140 1 1 1 0
+outfit/huge atomic thruster hai	160 120 1 1 1 0
+outfit/huge battery	140 160 1 1 1 0
+outfit/huge battery hai	140 160 1 1 1 0
+outfit/huge fuel cell	160 120 1 1 1 0
+outfit/huge ion steering	160 150 1 1 1 0
+outfit/huge ion thruster	160 140 1 1 1 0
+outfit/huge korath afterburner	180 152 1 1 1 0
+outfit/huge korath reverser	180 140 1 1 1 0
+outfit/huge korath steering	180 160 1 1 1 0
+outfit/huge korath thruster	180 140 1 1 1 0
+outfit/huge plasma steering	180 150 1 1 1 0
+outfit/huge plasma thruster	180 150 1 1 1 0
+outfit/huge shield	130 160 1 1 1 0
+outfit/hv spike	180 180 1 1 1 0
+outfit/hv spike rack	180 180 1 1 1 0
+outfit/hydra	160 100 1 1 1 0
+outfit/hydra pod	170 110 1 1 1 0
+outfit/hyperdrive	150 150 1 1 1 0
+outfit/inductive extractor	180 120 1 1 1 0
+outfit/inhibitor cannon	150 110 1 1 1 0
+outfit/inhibitor turret	150 150 1 1 1 0
+outfit/integral wood	150 150 1 1 1 0
+outfit/interference plating	140 100 1 1 1 0
+outfit/ion cannon	180 150 1 1 1 0
+outfit/ion hail turret	150 150 1 1 1 0
+outfit/ion rain gun	150 130 1 1 1 0
+outfit/ion torch	170 170 1 1 1 0
+outfit/ionic afterburner	140 130 1 1 1 0
+outfit/irate cannon	180 180 1 1 1 0
+outfit/irate carronade	170 170 1 1 1 0
+outfit/irate turret	180 180 1 1 1 0
+outfit/jamfruit pod	150 150 1 1 1 0
+outfit/javelin	140 120 1 1 1 0
+outfit/javelin mini pod	120 90 1 1 1 0
+outfit/javelin pod	150 110 1 1 1 0
+outfit/javelin storage	120 160 1 1 1 0
+outfit/javelin turret	150 150 1 1 1 0
+outfit/jump drive	136 156 1 1 1 0
+outfit/jump drive (broken)	156 156 1 1 1 0
+outfit/ka'het annihilator	180 180 1 1 1 0
+outfit/ka'het annihilator turret	150 150 1 1 1 0
+outfit/ka'het compact engine	120 120 1 1 1 0
+outfit/ka'het emp deployer	160 120 1 1 1 0
+outfit/ka'het grand restorer	180 150 1 1 1 0
+outfit/ka'het ion trap	160 120 1 1 1 0
+outfit/ka'het maeri engine	180 120 1 1 1 0
+outfit/ka'het mhd deployer	130 110 1 1 1 0
+outfit/ka'het mhd generator	160 160 1 1 1 0
+outfit/ka'het nullifier	200 150 1 1 1 0
+outfit/ka'het primary cooling	160 150 1 1 1 0
+outfit/ka'het ravager beam	150 120 1 1 1 0
+outfit/ka'het ravager turret	150 150 1 1 1 0
+outfit/ka'het reserve accumulator	120 120 1 1 1 0
+outfit/ka'het shield restorer	140 120 1 1 1 0
+outfit/ka'het support cooling	120 120 1 1 1 0
+outfit/ka'het sustainer engine	180 120 1 1 1 0
+outfit/ka'het taser	150 150 1 1 1 0
+outfit/ka'het telis engine	160 140 1 1 1 0
+outfit/ka'het vareti engine	170 190 1 1 1 0
+outfit/keystone	90 80 1 1 1 0
+outfit/korath bow drive	130 90 1 1 1 0
+outfit/korath digger	160 160 1 1 1 0
+outfit/korath digger turret	140 160 1 1 1 0
+outfit/korath fuel processor	110 120 1 1 1 0
+outfit/korath heaver	150 150 1 1 1 0
+outfit/korath inferno	160 180 1 1 1 0
+outfit/korath mine	120 120 1 1 1 0
+outfit/korath mine storage	180 170 1 1 1 0
+outfit/korath minelayer	180 150 1 1 1 0
+outfit/korath piercer storage	130 110 1 1 1 0
+outfit/korath rifle	150 96 1 1 1 0
+outfit/lantern fission core	150 130 1 1 1 0
+outfit/large atomic steering	200 150 1 1 1 0
+outfit/large atomic steering hai	160 120 1 1 1 0
+outfit/large atomic thruster	180 130 1 1 1 0
+outfit/large atomic thruster hai	150 120 1 1 1 0
+outfit/large battery	130 120 1 1 1 0
+outfit/large battery hai	130 120 1 1 1 0
+outfit/large battery module	160 120 1 1 1 0
+outfit/large betavoltaic	180 180 1 1 1 0
+outfit/large biochemical	120 130 1 1 1 0
+outfit/large cogeneration module	120 120 1 1 1 0
+outfit/large collector module	140 140 1 1 1 0
+outfit/large efreti steering	170 120 1 1 1 0
+outfit/large efreti thruster	170 110 1 1 1 0
+outfit/large fuel cell	120 120 1 1 1 0
+outfit/large heat shunt	160 150 1 1 1 0
+outfit/large ion steering	120 140 1 1 1 0
+outfit/large ion thruster	150 140 1 1 1 0
+outfit/large korath afterburner	180 150 1 1 1 0
+outfit/large korath generator	180 160 1 1 1 0
+outfit/large korath reverser	160 130 1 1 1 0
+outfit/large korath steering	170 150 1 1 1 0
+outfit/large korath thruster	160 130 1 1 1 0
+outfit/large nanite fabricator	160 140 1 1 1 0
+outfit/large plasma engines scin	180 180 1 1 1 0
+outfit/large plasma steering	180 150 1 1 1 0
+outfit/large plasma thruster	180 150 1 1 1 0
+outfit/large quarg steering	170 120 1 1 1 0
+outfit/large quarg thruster	170 100 1 1 1 0
+outfit/large radar jammer	130 130 1 1 1 0
+outfit/large radiant steering	180 160 1 1 1 0
+outfit/large radiant thruster	170 140 1 1 1 0
+outfit/large reactor module	160 140 1 1 1 0
+outfit/large regenerator	140 140 1 1 1 0
+outfit/large regenerator hai	140 150 1 1 1 0
+outfit/large remnant steering	150 140 1 1 1 0
+outfit/large remnant thruster	160 130 1 1 1 0
+outfit/large repair module	140 110 1 1 1 0
+outfit/large reverse module	140 100 1 1 1 0
+outfit/large shield	120 160 1 1 1 0
+outfit/large shield module	120 120 1 1 1 0
+outfit/large shield relay	160 160 1 1 1 0
+outfit/large steering module	140 100 1 1 1 0
+outfit/large successor battery	180 180 1 1 1 0
+outfit/large successor reactor	180 180 1 1 1 0
+outfit/large successor reverse	180 180 1 1 1 0
+outfit/large successor shield	180 180 1 1 1 0
+outfit/large successor steering	180 180 1 1 1 0
+outfit/large successor thruster	180 180 1 1 1 0
+outfit/large systems core	170 180 1 1 1 0
+outfit/large thrust module	140 100 1 1 1 0
+outfit/large torch steering vi	180 180 1 1 1 0
+outfit/large torch thruster vi	180 180 1 1 1 0
+outfit/laser	160 140 1 1 1 0
+outfit/laser rifle	120 80 1 1 1 0
+outfit/laser turret	140 160 1 1 1 0
+outfit/lasher pistol	90 70 1 1 1 0
+outfit/license	120 80 1 1 1 0
+outfit/liquid class shield	160 200 1 1 1 0
+outfit/liquid helium	160 130 1 1 1 0
+outfit/liquid nitrogen	160 130 1 1 1 0
+outfit/liquid sodium	160 160 1 1 1 0
+outfit/locust blaster	150 120 1 1 1 0
+outfit/locust turret	130 140 1 1 1 0
+outfit/luxury accommodations	150 150 1 1 1 0
+outfit/magnetic scoop	160 150 1 1 1 0
+outfit/magnetoplasma drive	180 180 1 1 1 0
+outfit/mandible cannon	160 120 1 1 1 0
+outfit/map	120 120 1 1 1 0
+outfit/mcs extractor	150 150 1 1 1 0
+outfit/medium atomic reverse hai	140 110 1 1 1 0
+outfit/medium atomic steering	200 150 1 1 1 0
+outfit/medium atomic steering hai	160 110 1 1 1 0
+outfit/medium atomic thruster	180 130 1 1 1 0
+outfit/medium atomic thruster hai	140 110 1 1 1 0
+outfit/medium battery	110 120 1 1 1 0
+outfit/medium battery hai	110 120 1 1 1 0
+outfit/medium betavoltaic	180 180 1 1 1 0
+outfit/medium efreti steering	140 100 1 1 1 0
+outfit/medium efreti thruster	150 100 1 1 1 0
+outfit/medium fuel cell	120 100 1 1 1 0
+outfit/medium ion steering	140 110 1 1 1 0
+outfit/medium ion thruster	140 110 1 1 1 0
+outfit/medium korath afterburner	160 120 1 1 1 0
+outfit/medium korath generator	130 150 1 1 1 0
+outfit/medium korath reverser	150 120 1 1 1 0
+outfit/medium korath steering	150 140 1 1 1 0
+outfit/medium korath thruster	150 120 1 1 1 0
+outfit/medium plasma steering	190 130 1 1 1 0
+outfit/medium plasma steering scin	180 180 1 1 1 0
+outfit/medium plasma thruster	190 130 1 1 1 0
+outfit/medium plasma thruster scin	180 180 1 1 1 0
+outfit/medium quarg steering	150 100 1 1 1 0
+outfit/medium quarg thruster	150 100 1 1 1 0
+outfit/medium radiant steering	160 150 1 1 1 0
+outfit/medium radiant thruster	150 130 1 1 1 0
+outfit/medium remnant steering	130 110 1 1 1 0
+outfit/medium remnant thruster	130 110 1 1 1 0
+outfit/medium shield	120 150 1 1 1 0
+outfit/medium successor reactor	180 180 1 1 1 0
+outfit/medium successor reverse	180 180 1 1 1 0
+outfit/medium successor shield	180 180 1 1 1 0
+outfit/medium successor steering	180 180 1 1 1 0
+outfit/medium successor thruster	180 180 1 1 1 0
+outfit/medium systems core	140 180 1 1 1 0
+outfit/medium torch steering vi	180 180 1 1 1 0
+outfit/medium torch thruster vi	180 180 1 1 1 0
+outfit/medium vls	150 140 1 1 1 0
+outfit/metallic hydrogen cell	120 150 1 1 1 0
+outfit/meteor	160 130 1 1 1 0
+outfit/meteor launcher	150 140 1 1 1 0
+outfit/meteor pod	150 140 1 1 1 0
+outfit/meteor storage	150 150 1 1 1 0
+outfit/mh blue-class steering	200 200 1 1 1 0
+outfit/mh blue-class thruster	200 200 1 1 1 0
+outfit/mh green-class steering	200 200 1 1 1 0
+outfit/mh green-class thruster	200 200 1 1 1 0
+outfit/mh red-class steering	200 200 1 1 1 0
+outfit/mh red-class thruster	200 200 1 1 1 0
+outfit/microbot defense station	164 150 1 1 1 0
+outfit/militia license	120 80 1 1 1 0
+outfit/millennium cell	100 150 1 1 1 0
+outfit/mining laser	176 132 1 1 1 0
+outfit/mining laser turret	150 170 1 1 1 0
+outfit/mod blaster	150 120 1 1 1 0
+outfit/mod blaster turret	130 150 1 1 1 0
+outfit/moonbeam	140 100 1 1 1 0
+outfit/moonbeam turret	140 140 1 1 1 0
+outfit/mouthparts	100 100 1 1 1 0
+outfit/mug	100 100 1 1 1 0
+outfit/multispectral scanner	180 120 1 1 1 0
+outfit/nami rift steering	150 120 1 1 1 0
+outfit/nami rift thruster	140 120 1 1 1 0
+outfit/nanite enhancer	140 140 1 1 1 0
+outfit/nanite limiter	60 120 1 1 1 0
+outfit/navy carrier license	120 80 1 1 1 0
+outfit/navy cruiser license	120 80 1 1 1 0
+outfit/navy license	120 80 1 1 1 0
+outfit/nerve gas	140 110 1 1 1 0
+outfit/nettle kkv	150 150 1 1 1 0
+outfit/nettle magazine	150 110 1 1 1 0
+outfit/nucleolysis beam	160 120 1 1 1 0
+outfit/nuke	160 128 1 1 1 0
+outfit/ookii rift steering	160 140 1 1 1 0
+outfit/ookii rift thruster	160 130 1 1 1 0
+outfit/ophrys stockpile	160 160 1 1 1 0
+outfit/ophrys torpedo	150 150 1 1 1 0
+outfit/optical laser rifle	180 150 1 1 1 0
+outfit/optical lasing generator	150 150 1 1 1 0
+outfit/orchid magazine	180 120 1 1 1 0
+outfit/orchid missile	210 210 1 1 1 0
+outfit/outfit expansion	160 150 1 1 1 0
+outfit/outfit scanner	130 120 1 1 1 0
+outfit/outskirts gauger	150 150 1 1 1 0
+outfit/overcharged betavoltaic	180 180 1 1 1 0
+outfit/overcharged pulse laser	180 180 1 1 1 0
+outfit/overcharged pulse laser turret	180 180 1 1 1 0
+outfit/overcharged shield module	130 130 1 1 1 0
+outfit/overclocked repair module	150 110 1 1 1 0
+outfit/particle cannon	160 120 1 1 1 0
+outfit/phantom pallet	150 150 1 1 1 0
+outfit/photoelectric lamina	160 140 1 1 1 0
+outfit/piercer	160 110 1 1 1 0
+outfit/piercer launcher	160 120 1 1 1 0
+outfit/plasma cannon	160 140 1 1 1 0
+outfit/plasma core	180 140 1 1 1 0
+outfit/plasma discharger	150 100 1 1 1 0
+outfit/plasma grenades	200 180 1 1 1 0
+outfit/plasma repeater	160 140 1 1 1 0
+outfit/plasma turret	160 170 1 1 1 0
+outfit/plasmadyne scoop	200 200 1 1 1 0
+outfit/plasmasickle	150 150 1 1 1 0
+outfit/point defense	110 160 1 1 1 0
+outfit/pollen particle	130 120 1 1 1 0
+outfit/proton gun	160 130 1 1 1 0
+outfit/proton turret	130 150 1 1 1 0
+outfit/pug akfar steering	120 120 1 1 1 0
+outfit/pug akfar thruster	120 120 1 1 1 0
+outfit/pug anti-missile	140 140 1 1 1 0
+outfit/pug biodefenses	160 160 1 1 1 0
+outfit/pug cormet steering	140 140 1 1 1 0
+outfit/pug cormet thruster	140 140 1 1 1 0
+outfit/pug gridfire turret	180 180 1 1 1 0
+outfit/pug lohmar steering	160 160 1 1 1 0
+outfit/pug lohmar thruster	160 160 1 1 1 0
+outfit/pug seeker	140 140 1 1 1 0
+outfit/pug staff	200 120 1 1 1 0
+outfit/pug zapper	140 140 1 1 1 0
+outfit/pug zapper turret	160 160 1 1 1 0
+outfit/pulse cannon	130 110 1 1 1 0
+outfit/pulse turret	120 140 1 1 1 0
+outfit/pwave turret	180 180 1 1 1 0
+outfit/quad blaster turret	150 160 1 1 1 0
+outfit/quarg aegis shield generator	150 150 1 1 1 0
+outfit/quarg ancile shield generator	150 150 1 1 1 0
+outfit/quarg antimatter core	150 150 1 1 1 0
+outfit/quarg aspis shield generator	130 130 1 1 1 0
+outfit/quarg central repair hub	150 150 1 1 1 0
+outfit/quarg countermeasures	140 140 1 1 1 0
+outfit/quarg culverin	180 180 1 1 1 0
+outfit/quarg peripheral repair hub	150 150 1 1 1 0
+outfit/quarg quantum battery	120 120 1 1 1 0
+outfit/quarg quasar core	150 150 1 1 1 0
+outfit/quarg ranseur	180 180 1 1 1 0
+outfit/quarg ribault	130 170 1 1 1 0
+outfit/quarg singularity core	150 150 1 1 1 0
+outfit/quarg skydagger	160 160 1 1 1 0
+outfit/quarg skylance	180 180 1 1 1 0
+outfit/quarg stratospear	150 150 1 1 1 0
+outfit/quark reactor	120 100 1 1 1 0
+outfit/radiant shield shunt	180 180 1 1 1 0
+outfit/radiative lamina	160 140 1 1 1 0
+outfit/railgun	140 90 1 1 1 0
+outfit/railgun h2h	140 90 1 1 1 0
+outfit/railslug	140 90 1 1 1 0
+outfit/railslug rack	140 140 1 1 1 0
+outfit/ramscoop	140 110 1 1 1 0
+outfit/rcs large	200 140 1 1 1 0
+outfit/rcs medium	210 150 1 1 1 0
+outfit/rcs small	160 120 1 1 1 0
+outfit/reactor limiter	40 110 1 1 1 0
+outfit/reactor overclocker	80 90 1 1 1 0
+outfit/reasoning node	120 100 1 1 1 0
+outfit/red screwdriver	130 100 1 1 1 0
+outfit/red sun	100 100 1 1 1 0
+outfit/refueling module	100 100 1 1 1 0
+outfit/remass injector	150 150 1 1 1 0
+outfit/remnant afterburner	160 160 1 1 1 0
+outfit/remnant capital license	80 120 1 1 1 0
+outfit/remnant license	100 100 1 1 1 0
+outfit/remnant rifle	180 110 1 1 1 0
+outfit/repeater	150 150 1 1 1 0
+outfit/repeater turret	150 150 1 1 1 0
+outfit/research laboratory	150 150 1 1 1 0
+outfit/reverse thruster	130 100 1 1 1 0
+outfit/reverse thruster ion	120 100 1 1 1 0
+outfit/reverse thruster plasma	120 120 1 1 1 0
+outfit/rock 0	120 130 1 1 1 0
+outfit/rock 1	120 120 1 1 1 0
+outfit/rock 2	150 130 1 1 1 0
+outfit/rock 3	140 140 1 1 1 0
+outfit/rock 4	100 110 1 1 1 0
+outfit/rocket	190 150 1 1 1 0
+outfit/rocket launcher	170 170 1 1 1 0
+outfit/rocket pod	160 130 1 1 1 0
+outfit/rocket storage	120 160 1 1 1 0
+outfit/salvage scanner	120 110 1 1 1 0
+outfit/savagery pike	236 160 1 1 1 0
+outfit/scan module	90 100 1 1 1 0
+outfit/scram drive	150 150 1 1 1 0
+outfit/scrambler turret	160 160 1 1 1 0
+outfit/scrap cell	126 126 1 1 1 0
+outfit/security station	140 140 1 1 1 0
+outfit/shard	180 180 1 1 1 0
+outfit/sheragi ews	180 180 1 1 1 0
+outfit/sheragiam	180 180 1 1 1 0
+outfit/sheragicooling	180 180 1 1 1 0
+outfit/shield booster	80 100 1 1 1 0
+outfit/shield cortex interface	180 180 1 1 1 0
+outfit/shield limiter	80 90 1 1 1 0
+outfit/shield refactor module	128 128 1 1 1 0
+outfit/shunt-strike	146 146 1 1 1 0
+outfit/sidewinder	130 120 1 1 1 0
+outfit/sidewinder launcher	150 140 1 1 1 0
+outfit/sidewinder pod	150 140 1 1 1 0
+outfit/sidewinder storage	130 130 1 1 1 0
+outfit/sjeja kinetic lance	180 180 1 1 1 0
+outfit/skadetear	120 120 1 1 1 0
+outfit/skirmish battery	150 150 1 1 1 0
+outfit/slicer	180 140 1 1 1 0
+outfit/slicer turret	180 170 1 1 1 0
+outfit/small atomic reverse hai	130 100 1 1 1 0
+outfit/small atomic steering	160 120 1 1 1 0
+outfit/small atomic steering hai	150 110 1 1 1 0
+outfit/small atomic thruster	160 110 1 1 1 0
+outfit/small atomic thruster hai	130 100 1 1 1 0
+outfit/small battery	100 110 1 1 1 0
+outfit/small battery hai	100 110 1 1 1 0
+outfit/small battery module	80 120 1 1 1 0
+outfit/small betavoltaic	180 180 1 1 1 0
+outfit/small biochemical	70 120 1 1 1 0
+outfit/small bunk room	130 100 1 1 1 0
+outfit/small cogeneration module	100 100 1 1 1 0
+outfit/small collector module	110 90 1 1 1 0
+outfit/small efreti steering	120 90 1 1 1 0
+outfit/small efreti thruster	140 90 1 1 1 0
+outfit/small embattery	180 180 1 1 1 0
+outfit/small fuel cell	110 100 1 1 1 0
+outfit/small heat shunt	120 120 1 1 1 0
+outfit/small ion steering	130 110 1 1 1 0
+outfit/small ion thruster	130 110 1 1 1 0
+outfit/small korath afterburner	150 106 1 1 1 0
+outfit/small korath generator	110 120 1 1 1 0
+outfit/small korath reverser	130 120 1 1 1 0
+outfit/small korath steering	140 130 1 1 1 0
+outfit/small korath thruster	130 120 1 1 1 0
+outfit/small nanite fabricator	100 100 1 1 1 0
+outfit/small nucleovoltaic	120 120 1 1 1 0
+outfit/small photovoltaic	120 100 1 1 1 0
+outfit/small plasma steering	150 140 1 1 1 0
+outfit/small plasma steering scin	180 180 1 1 1 0
+outfit/small plasma thruster	140 130 1 1 1 0
+outfit/small plasma thruster scin	180 180 1 1 1 0
+outfit/small quarg steering	130 130 1 1 1 0
+outfit/small quarg thruster	130 130 1 1 1 0
+outfit/small radar jammer	110 120 1 1 1 0
+outfit/small radiant steering	140 130 1 1 1 0
+outfit/small radiant thruster	130 110 1 1 1 0
+outfit/small radiothermal	100 120 1 1 1 0
+outfit/small reactor module	110 120 1 1 1 0
+outfit/small recovery module	150 150 1 1 1 0
+outfit/small regenerator	120 130 1 1 1 0
+outfit/small regenerator hai	120 130 1 1 1 0
+outfit/small remnant steering	110 100 1 1 1 0
+outfit/small remnant thruster	120 100 1 1 1 0
+outfit/small repair module	100 90 1 1 1 0
+outfit/small reverse module	110 90 1 1 1 0
+outfit/small sheragi cooling	180 180 1 1 1 0
+outfit/small shield	110 140 1 1 1 0
+outfit/small shield module	90 100 1 1 1 0
+outfit/small shield relay	120 100 1 1 1 0
+outfit/small steering module	110 90 1 1 1 0
+outfit/small successor battery	180 180 1 1 1 0
+outfit/small successor reactor	180 180 1 1 1 0
+outfit/small successor reverse	180 180 1 1 1 0
+outfit/small successor shield	180 180 1 1 1 0
+outfit/small successor steering	180 180 1 1 1 0
+outfit/small successor thruster	180 180 1 1 1 0
+outfit/small systems core	110 180 1 1 1 0
+outfit/small thermionic	140 120 1 1 1 0
+outfit/small thrust module	110 90 1 1 1 0
+outfit/small torch steering vi	180 180 1 1 1 0
+outfit/small torch thruster vi	180 180 1 1 1 0
+outfit/small vls	150 140 1 1 1 0
+outfit/solar battery	160 140 1 1 1 0
+outfit/solar cell	100 90 1 1 1 0
+outfit/spark fusion torch	180 180 1 1 1 0
+outfit/speck magazine	160 160 1 1 1 0
+outfit/speck round	140 100 1 1 1 0
+outfit/speckle coilgun	150 120 1 1 1 0
+outfit/speckle turret	150 150 1 1 1 0
+outfit/spectrometer array	220 160 1 1 1 0
+outfit/specular deflector	180 180 1 1 1 0
+outfit/stack core	150 160 1 1 1 0
+outfit/stagnation beam	200 200 1 1 1 0
+outfit/star tail cell	100 100 1 1 1 0
+outfit/star tail cell storage	180 180 1 1 1 0
+outfit/star tail launcher	168 100 1 1 1 0
+outfit/subarashii rift steering	170 140 1 1 1 0
+outfit/subarashii rift thruster	160 130 1 1 1 0
+outfit/successor armor heavy	180 180 1 1 1 0
+outfit/successor armor keystone	180 180 1 1 1 0
+outfit/successor armor light	180 180 1 1 1 0
+outfit/successor armor regen	180 180 1 1 1 0
+outfit/successor cooling	180 180 1 1 1 0
+outfit/successor engines tiny	180 180 1 1 1 0
+outfit/successor license	180 180 1 1 1 0
+outfit/successor pulse laser	180 180 1 1 1 0
+outfit/successor pulse laser turret	180 180 1 1 1 0
+outfit/sunbeam	160 120 1 1 1 0
+outfit/sunbeam turret	160 160 1 1 1 0
+outfit/supercapacitor	100 90 1 1 1 0
+outfit/surtrblood	120 120 1 1 1 0
+outfit/surveillance pod	120 140 1 1 1 0
+outfit/swarm missile	120 100 1 1 1 0
+outfit/swarm pod	160 130 1 1 1 0
+outfit/swarm storage	130 110 1 1 1 0
+outfit/swatter	140 160 1 1 1 0
+outfit/sword	200 200 1 1 1 0
+outfit/t3 anti missile	150 150 1 1 1 0
+outfit/tactical scanner	110 110 1 1 1 0
+outfit/teciimach bay	134 116 1 1 1 0
+outfit/teciimach pod	114 110 1 1 1 0
+outfit/telescopic antimissile	160 140 1 1 1 0
+outfit/thermoelectric cooler	90 80 1 1 1 0
+outfit/thorax cannon	170 140 1 1 1 0
+outfit/thrasher cannon	140 110 1 1 1 0
+outfit/thrasher turret	150 150 1 1 1 0
+outfit/thunderhead	130 90 1 1 1 0
+outfit/thunderhead launcher	180 120 1 1 1 0
+outfit/thunderhead storage	180 140 1 1 1 0
+outfit/tiny atomic engines hai	120 100 1 1 1 0
+outfit/tiny atomic reverse hai	130 90 1 1 1 0
+outfit/tiny atomic steering	140 110 1 1 1 0
+outfit/tiny atomic steering hai	150 100 1 1 1 0
+outfit/tiny atomic thruster	130 100 1 1 1 0
+outfit/tiny atomic thruster hai	130 90 1 1 1 0
+outfit/tiny battery	100 90 1 1 1 0
+outfit/tiny battery hai	100 90 1 1 1 0
+outfit/tiny efreti steering	100 70 1 1 1 0
+outfit/tiny efreti thruster	128 90 1 1 1 0
+outfit/tiny fuel cell	100 90 1 1 1 0
+outfit/tiny ion engines	130 100 1 1 1 0
+outfit/tiny ion steering	130 100 1 1 1 0
+outfit/tiny ion thruster	120 100 1 1 1 0
+outfit/tiny korath afterburner	150 102 1 1 1 0
+outfit/tiny korath engine	130 90 1 1 1 0
+outfit/tiny korath reverser	120 120 1 1 1 0
+outfit/tiny korath steering	130 120 1 1 1 0
+outfit/tiny korath thruster	120 120 1 1 1 0
+outfit/tiny photovoltaic	100 100 1 1 1 0
+outfit/tiny plasma engines scin	180 180 1 1 1 0
+outfit/tiny plasma steering	130 120 1 1 1 0
+outfit/tiny plasma thruster	120 120 1 1 1 0
+outfit/tiny radiant steering	120 110 1 1 1 0
+outfit/tiny radiant thruster	110 90 1 1 1 0
+outfit/tiny remnant engine	110 80 1 1 1 0
+outfit/tiny shield	110 130 1 1 1 0
+outfit/tiny successor shield	180 180 1 1 1 0
+outfit/tiny systems core	76 180 1 1 1 0
+outfit/tiny vls	150 150 1 1 1 0
+outfit/torpedo	150 120 1 1 1 0
+outfit/torpedo launcher	200 150 1 1 1 0
+outfit/torpedo storage	150 160 1 1 1 0
+outfit/torpedopod	200 150 1 1 1 0
+outfit/tractor beam	170 170 1 1 1 0
+outfit/trefoil board	180 180 1 1 1 0
+outfit/triple plasma core	180 160 1 1 1 0
+outfit/tripulse shredder	166 126 1 1 1 0
+outfit/tuur scanning suite	180 180 1 1 1 0
+outfit/twin blaster	152 86 1 1 1 0
+outfit/twin mod blaster	152 84 1 1 1 0
+outfit/typhoon	160 130 1 1 1 0
+outfit/typhoon launcher	200 180 1 1 1 0
+outfit/typhoon storage	120 150 1 1 1 0
+outfit/typhoonpod	200 180 1 1 1 0
+outfit/ultracapacitor bank	160 130 1 1 1 0
+outfit/ultracapacitor cell	90 100 1 1 1 0
+outfit/unknown	120 120 1 1 1 0
+outfit/ureb turret	210 210 1 1 1 0
+outfit/value detector	160 120 1 1 1 0
+outfit/vapor nuclear rocket	150 150 1 1 1 0
+outfit/veldt combat scanner	180 180 1 1 1 0
+outfit/void rifle	180 180 1 1 1 0
+outfit/void sprite parts	150 150 1 1 1 0
+outfit/voidfish	150 150 1 1 1 0
+outfit/wanderer anti-missile	140 140 1 1 1 0
+outfit/wanderer heat sink	160 120 1 1 1 0
+outfit/wanderer license	100 100 1 1 1 0
+outfit/wanderer military license	100 100 1 1 1 0
+outfit/wanderer outfits license	60 90 1 1 1 0
+outfit/wanderer ramscoop	120 100 1 1 1 0
+outfit/warder	100 120 1 1 1 0
+outfit/warforge battery	190 190 1 1 1 0
+outfit/warzone core	150 150 1 1 1 0
+outfit/water cooling	120 120 1 1 1 0
+outfit/white sun	160 140 1 1 1 0
+outfit/yellow sun	140 120 1 1 1 0
+outfit/zap fusion torch	200 200 1 1 1 0
+planet/aera	450 450 1 1 1 0
+planet/alvorada	168 168 1 1 1 0
+planet/asteroid base	100 100 1 1 1 0
+planet/asteroid magic	110 110 1 1 1 0
+planet/asura	300 300 1 1 1 0
+planet/aviskir	214 214 1 1 1 0
+planet/beryl/beryl	100 200 13 1 1 0
+planet/browndwarf-l	420 420 1 1 1 0
+planet/browndwarf-l-rogue	420 420 1 1 1 0
+planet/browndwarf-t	420 420 1 1 1 0
+planet/browndwarf-t-rogue	420 420 1 1 1 0
+planet/browndwarf-y	420 420 1 1 1 0
+planet/browndwarf-y-rogue	420 420 1 1 1 0
+planet/callisto	100 100 1 1 1 0
+planet/callisto-b	100 100 1 1 1 0
+planet/cloud0	160 160 1 1 1 0
+planet/cloud0-b	160 160 1 1 1 0
+planet/cloud1	210 210 1 1 1 0
+planet/cloud1-b	210 210 1 1 1 0
+planet/cloud2	210 210 1 1 1 0
+planet/cloud2-b	210 210 1 1 1 0
+planet/cloud3	170 170 1 1 1 0
+planet/cloud3-b	170 170 1 1 1 0
+planet/cloud4	190 190 1 1 1 0
+planet/cloud4-b	190 190 1 1 1 0
+planet/cloud5	240 240 1 1 1 0
+planet/cloud5-b	240 240 1 1 1 0
+planet/cloud6	180 180 1 1 1 0
+planet/cloud6-b	180 180 1 1 1 0
+planet/cloud7	150 150 1 1 1 0
+planet/cloud7-b	150 150 1 1 1 0
+planet/cloud8	160 160 1 1 1 0
+planet/cloud8-b	160 160 1 1 1 0
+planet/debris0	300 300 1 1 1 0
+planet/debris1	300 300 1 1 1 0
+planet/desert0	160 160 1 1 1 0
+planet/desert0-b	160 160 1 1 1 0
+planet/desert1	200 200 1 1 1 0
+planet/desert1-b	200 200 1 1 1 0
+planet/desert10	180 180 1 1 1 0
+planet/desert10-b	180 180 1 1 1 0
+planet/desert11	202 202 1 1 1 0
+planet/desert12	205 205 1 1 1 0
+planet/desert13	195 195 1 1 1 0
+planet/desert2	170 170 1 1 1 0
+planet/desert2-b	170 170 1 1 1 0
+planet/desert3	180 180 1 1 1 0
+planet/desert3-b	180 180 1 1 1 0
+planet/desert4	70 70 1 1 1 0
+planet/desert4-b	70 70 1 1 1 0
+planet/desert5	170 170 1 1 1 0
+planet/desert5-b	170 170 1 1 1 0
+planet/desert6	180 180 1 1 1 0
+planet/desert6-b	180 180 1 1 1 0
+planet/desert7	140 140 1 1 1 0
+planet/desert7-b	140 140 1 1 1 0
+planet/desert8	160 160 1 1 1 0
+planet/desert8-b	160 160 1 1 1 0
+planet/desert9	140 140 1 1 1 0
+planet/desert9-b	140 140 1 1 1 0
+planet/dust0	60 60 1 1 1 0
+planet/dust0-b	60 60 1 1 1 0
+planet/dust1	90 90 1 1 1 0
+planet/dust1-b	90 90 1 1 1 0
+planet/dust2	110 110 1 1 1 0
+planet/dust2-b	110 110 1 1 1 0
+planet/dust3	80 80 1 1 1 0
+planet/dust3-b	80 80 1 1 1 0
+planet/dust4	90 90 1 1 1 0
+planet/dust4-b	90 90 1 1 1 0
+planet/dust5	100 100 1 1 1 0
+planet/dust5-b	100 100 1 1 1 0
+planet/dust6	120 120 1 1 1 0
+planet/dust6-b	120 120 1 1 1 0
+planet/dust7	80 80 1 1 1 0
+planet/dust7-b	80 80 1 1 1 0
+planet/dust8	208 208 1 1 1 0
+planet/dust9	168 168 1 1 1 0
+planet/dyson1	200 200 1 1 1 0
+planet/dyson2	200 200 1 1 1 0
+planet/dyson3	400 400 1 1 1 0
+planet/earth	180 180 1 1 1 0
+planet/earth-b	180 180 1 1 1 0
+planet/europa	70 70 1 1 1 0
+planet/europa-b	70 70 1 1 1 0
+planet/exotic-metal-garden	100 100 1 1 1 0
+planet/fog0	230 230 1 1 1 0
+planet/fog0-b	230 230 1 1 1 0
+planet/forest0	200 200 1 1 1 0
+planet/forest0-b	200 200 1 1 1 0
+planet/forest1	170 170 1 1 1 0
+planet/forest1-b	170 170 1 1 1 0
+planet/forest10	166 166 1 1 1 0
+planet/forest11	193 193 1 1 1 0
+planet/forest12	278 278 1 1 1 0
+planet/forest2	190 190 1 1 1 0
+planet/forest2-b	190 190 1 1 1 0
+planet/forest3	150 150 1 1 1 0
+planet/forest3-b	150 150 1 1 1 0
+planet/forest4	200 200 1 1 1 0
+planet/forest4-b	200 200 1 1 1 0
+planet/forest5	180 180 1 1 1 0
+planet/forest5-b	180 180 1 1 1 0
+planet/forest6	150 150 1 1 1 0
+planet/forest6-b	150 150 1 1 1 0
+planet/forest7	194 194 1 1 1 0
+planet/forest8	210 210 1 1 1 0
+planet/forest9	195 195 1 1 1 0
+planet/ganymede	110 110 1 1 1 0
+planet/ganymede-b	110 110 1 1 1 0
+planet/gas0	410 410 1 1 1 0
+planet/gas0-b	410 410 1 1 1 0
+planet/gas0-hot	300 300 1 1 1 0
+planet/gas1	800 480 1 1 1 0
+planet/gas1-b	800 480 1 1 1 0
+planet/gas1-hot	200 200 1 1 1 0
+planet/gas10	280 280 1 1 1 0
+planet/gas10-b	280 280 1 1 1 0
+planet/gas10-hot	270 270 1 1 1 0
+planet/gas11	380 380 1 1 1 0
+planet/gas11-b	380 380 1 1 1 0
+planet/gas12	440 440 1 1 1 0
+planet/gas12-b	440 440 1 1 1 0
+planet/gas13	420 420 1 1 1 0
+planet/gas13-b	420 420 1 1 1 0
+planet/gas14	330 330 1 1 1 0
+planet/gas14-b	330 330 1 1 1 0
+planet/gas15	280 280 1 1 1 0
+planet/gas15-b	280 280 1 1 1 0
+planet/gas16	280 280 1 1 1 0
+planet/gas16-b	280 280 1 1 1 0
+planet/gas17	320 320 1 1 1 0
+planet/gas17-b	320 320 1 1 1 0
+planet/gas2	430 430 1 1 1 0
+planet/gas2-b	430 430 1 1 1 0
+planet/gas2-hot	250 250 1 1 1 0
+planet/gas3	450 450 1 1 1 0
+planet/gas3-b	450 450 1 1 1 0
+planet/gas3-c	944 944 1 1 1 0
+planet/gas3-hot	200 200 1 1 1 0
+planet/gas4	360 360 1 1 1 0
+planet/gas4-b	360 360 1 1 1 0
+planet/gas4-hot	200 200 1 1 1 0
+planet/gas5	390 390 1 1 1 0
+planet/gas5-b	390 390 1 1 1 0
+planet/gas5-hot	160 160 1 1 1 0
+planet/gas6	600 460 1 1 1 0
+planet/gas6-b	600 460 1 1 1 0
+planet/gas6-hot	300 300 1 1 1 0
+planet/gas7	370 370 1 1 1 0
+planet/gas7-b	370 370 1 1 1 0
+planet/gas7-hot	250 250 1 1 1 0
+planet/gas7-r	700 700 1 1 1 0
+planet/gas8	520 520 1 1 1 0
+planet/gas8-b	520 520 1 1 1 0
+planet/gas8-hot	220 220 1 1 1 0
+planet/gas9	350 350 1 1 1 0
+planet/gas9-b	350 350 1 1 1 0
+planet/gas9-hot	220 220 1 1 1 0
+planet/gateway-active	300 300 2 1 1 0
+planet/gateway-frozen	300 300 1 1 1 0
+planet/gateway-inactive	300 300 1 1 1 0
+planet/gliese	400 400 1 1 1 0
+planet/ice0	80 80 1 1 1 0
+planet/ice0-b	80 80 1 1 1 0
+planet/ice1	210 210 1 1 1 0
+planet/ice1-b	210 210 1 1 1 0
+planet/ice10	200 200 1 1 1 0
+planet/ice11	200 200 1 1 1 0
+planet/ice12	130 130 1 1 1 0
+planet/ice2	160 160 1 1 1 0
+planet/ice2-b	160 160 1 1 1 0
+planet/ice3	190 190 1 1 1 0
+planet/ice3-b	190 190 1 1 1 0
+planet/ice4	160 160 1 1 1 0
+planet/ice4-b	160 160 1 1 1 0
+planet/ice5	190 190 1 1 1 0
+planet/ice5-b	190 190 1 1 1 0
+planet/ice6	160 160 1 1 1 0
+planet/ice6-b	160 160 1 1 1 0
+planet/ice7	100 100 1 1 1 0
+planet/ice7-b	100 100 1 1 1 0
+planet/ice8	80 80 1 1 1 0
+planet/ice8-b	80 80 1 1 1 0
+planet/ice9	210 210 1 1 1 0
+planet/io	80 80 1 1 1 0
+planet/io-b	80 80 1 1 1 0
+planet/jupiter	400 400 1 1 1 0
+planet/jupiter-b	400 400 1 1 1 0
+planet/lava0	100 100 1 1 1 0
+planet/lava0-b	100 100 1 1 1 0
+planet/lava1	110 110 1 1 1 0
+planet/lava1-b	110 110 1 1 1 0
+planet/lava2	110 110 1 1 1 0
+planet/lava2-b	110 110 1 1 1 0
+planet/lava3	140 140 1 1 1 0
+planet/lava3-b	140 140 1 1 1 0
+planet/lava4	160 160 1 1 1 0
+planet/lava4-b	160 160 1 1 1 0
+planet/lava5	150 150 1 1 1 0
+planet/lava5-b	150 150 1 1 1 0
+planet/lava6	120 120 1 1 1 0
+planet/lava6-b	120 120 1 1 1 0
+planet/lava7	130 130 1 1 1 0
+planet/lava7-b	130 130 1 1 1 0
+planet/luna	80 80 1 1 1 0
+planet/luna-b	80 80 1 1 1 0
+planet/mars	150 150 1 1 1 0
+planet/mars-b	150 150 1 1 1 0
+planet/mendez	152 152 1 1 1 0
+planet/mercury	110 110 1 1 1 0
+planet/mercury-b	110 110 1 1 1 0
+planet/miranda	70 70 1 1 1 0
+planet/miranda-b	70 70 1 1 1 0
+planet/nebula1	125 125 1 1 1 0
+planet/neptune	300 300 1 1 1 0
+planet/neptune-b	300 300 1 1 1 0
+planet/oberon	60 60 1 1 1 0
+planet/oberon-b	60 60 1 1 1 0
+planet/ocean0	160 160 1 1 1 0
+planet/ocean0-b	160 160 1 1 1 0
+planet/ocean1	180 180 1 1 1 0
+planet/ocean1-b	180 180 1 1 1 0
+planet/ocean10	210 210 1 1 1 0
+planet/ocean2	200 200 1 1 1 0
+planet/ocean2-b	200 200 1 1 1 0
+planet/ocean3	170 170 1 1 1 0
+planet/ocean3-b	170 170 1 1 1 0
+planet/ocean4	190 190 1 1 1 0
+planet/ocean4-b	190 190 1 1 1 0
+planet/ocean5	160 160 1 1 1 0
+planet/ocean5-b	160 160 1 1 1 0
+planet/ocean6	210 210 1 1 1 0
+planet/ocean6-b	210 210 1 1 1 0
+planet/ocean7	170 170 1 1 1 0
+planet/ocean7-b	170 170 1 1 1 0
+planet/ocean8	200 200 1 1 1 0
+planet/ocean8-b	200 200 1 1 1 0
+planet/ocean9	180 180 1 1 1 0
+planet/ocean9-b	180 180 1 1 1 0
+planet/panels1	80 80 1 1 1 0
+planet/panels2	160 80 1 1 1 0
+planet/panels3	240 80 1 1 1 0
+planet/panels4	300 80 1 1 1 0
+planet/panels5	360 80 1 1 1 0
+planet/penrose machine	1600 1280 1 1 1 0
+planet/pontes	256 256 1 1 1 0
+planet/redias	525 525 1 1 1 0
+planet/rhea	90 90 1 1 1 0
+planet/rhea-b	90 90 1 1 1 0
+planet/ringworld	600 60 1 1 1 0
+planet/ringworld broken debris	600 60 1 1 1 0
+planet/ringworld broken debris small	300 60 1 1 1 0
+planet/ringworld broken left	600 60 1 1 1 0
+planet/ringworld broken right	600 60 1 1 1 0
+planet/ringworld left	600 60 1 1 1 0
+planet/ringworld right	600 60 1 1 1 0
+planet/rock0	80 80 1 1 1 0
+planet/rock0-b	80 80 1 1 1 0
+planet/rock1	170 170 1 1 1 0
+planet/rock1-b	170 170 1 1 1 0
+planet/rock10	210 210 1 1 1 0
+planet/rock10-b	210 210 1 1 1 0
+planet/rock11	120 120 1 1 1 0
+planet/rock11-b	120 120 1 1 1 0
+planet/rock12	180 180 1 1 1 0
+planet/rock12-b	180 180 1 1 1 0
+planet/rock13	160 160 1 1 1 0
+planet/rock13-b	160 160 1 1 1 0
+planet/rock14	100 100 1 1 1 0
+planet/rock14-b	100 100 1 1 1 0
+planet/rock15	120 120 1 1 1 0
+planet/rock15-b	120 120 1 1 1 0
+planet/rock16	150 150 1 1 1 0
+planet/rock16-b	150 150 1 1 1 0
+planet/rock17	60 60 1 1 1 0
+planet/rock17-b	60 60 1 1 1 0
+planet/rock18	160 160 1 1 1 0
+planet/rock18-b	160 160 1 1 1 0
+planet/rock19	150 150 1 1 1 0
+planet/rock19-b	150 150 1 1 1 0
+planet/rock2	180 180 1 1 1 0
+planet/rock2-b	180 180 1 1 1 0
+planet/rock20	80 80 1 1 1 0
+planet/rock21	160 160 1 1 1 0
+planet/rock3	80 80 1 1 1 0
+planet/rock3-b	80 80 1 1 1 0
+planet/rock4	200 200 1 1 1 0
+planet/rock4-b	200 200 1 1 1 0
+planet/rock5	130 130 1 1 1 0
+planet/rock5-b	130 130 1 1 1 0
+planet/rock6	160 160 1 1 1 0
+planet/rock6-b	160 160 1 1 1 0
+planet/rock7	70 70 1 1 1 0
+planet/rock7-b	70 70 1 1 1 0
+planet/rock8	140 140 1 1 1 0
+planet/rock8-b	140 140 1 1 1 0
+planet/rock9	160 160 1 1 1 0
+planet/rock9-b	160 160 1 1 1 0
+planet/saturn	390 870 1 1 1 0
+planet/sheragi_postverta	200 150 1 1 1 0
+planet/sheragi_postverta_2	200 150 1 1 1 0
+planet/station predecessor 1	200 200 1 1 1 0
+planet/station successor 1	300 300 1 1 1 0
+planet/station successor 2	220 220 1 1 1 0
+planet/station successor 3	170 220 1 1 1 0
+planet/station successor 4	200 200 1 1 1 0
+planet/station-accelerator	300 300 1 1 1 0
+planet/station-accelerator-broken	300 300 1 1 1 0
+planet/station-asteroid-a0	400 400 1 1 1 0
+planet/station-asteroid-a1	300 300 1 1 1 0
+planet/station-asteroid-a2	400 400 1 1 1 0
+planet/station-asteroid-a3	400 400 1 1 1 0
+planet/station-bunrodea	200 200 1 1 1 0
+planet/station-chanai	300 300 1 1 1 0
+planet/station-cylinder-a0	320 320 1 1 1 0
+planet/station-cylinder-a0-broken	320 320 1 1 1 0
+planet/station-cylinder-a0-incomplete	320 320 1 1 1 0
+planet/station-depot-a0	200 200 1 1 1 0
+planet/station-depot-a1	200 200 1 1 1 0
+planet/station-depot-a2	200 200 1 1 1 0
+planet/station-disk	280 260 1 1 1 0
+planet/station-outpost-a0	200 200 1 1 1 0
+planet/station-outpost-a1	200 200 1 1 1 0
+planet/station-outpost-a2	150 150 1 1 1 0
+planet/station-outpost-a3	200 200 1 1 1 0
+planet/station-platform-a0	200 200 1 1 1 0
+planet/station-platform-a1	200 200 1 1 1 0
+planet/station-platform-a2	300 300 1 1 1 0
+planet/station-platform-a3	300 300 1 1 1 0
+planet/station-platform-a4	200 200 1 1 1 0
+planet/station-reflector-a0	100 100 1 1 1 0
+planet/station-reflector-a1	200 200 1 1 1 0
+planet/station-reflector-a2	300 300 1 1 1 0
+planet/station-shipyard-a0	160 160 1 1 1 0
+planet/station-shipyard-a1	220 220 1 1 1 0
+planet/station-shipyard-a2	200 200 1 1 1 0
+planet/station-solar-a0	200 200 1 1 1 0
+planet/station-solar-a0-broken	150 150 1 1 1 0
+planet/station-solar-a1	200 200 1 1 1 0
+planet/station-solar-a1-broken	200 200 1 1 1 0
+planet/station-solar-a2	400 400 1 1 1 0
+planet/station-solar-a3	150 150 1 1 1 0
+planet/station-solar-a4	300 300 1 1 1 0
+planet/station-telescope-a0	200 200 1 1 1 0
+planet/station-telescope-a1	150 150 1 1 1 0
+planet/station-weapon-a0	100 100 1 1 1 0
+planet/station-weapon-a1	100 100 1 1 1 0
+planet/station-weapon-a2	100 100 1 1 1 0
+planet/station-weapon-a3	140 140 1 1 1 0
+planet/station0	260 260 1 1 1 0
+planet/station0b	260 260 1 1 1 0
+planet/station1	160 160 1 1 1 0
+planet/station10	200 200 1 1 1 0
+planet/station11	240 240 1 1 1 0
+planet/station12	180 180 1 1 1 0
+planet/station13	180 180 1 1 1 0
+planet/station14	160 160 1 1 1 0
+planet/station15	240 240 1 1 1 0
+planet/station16	200 200 1 1 1 0
+planet/station17	260 260 1 1 1 0
+planet/station18	232 232 1 1 1 0
+planet/station19	200 200 1 1 1 0
+planet/station1b	400 400 1 1 1 0
+planet/station1c	200 240 1 1 1 0
+planet/station1k	160 160 1 1 1 0
+planet/station1kd	160 160 1 1 1 0
+planet/station2	200 200 1 1 1 0
+planet/station2b	400 400 1 1 1 0
+planet/station2c	200 240 1 1 1 0
+planet/station2k	200 200 1 1 1 0
+planet/station2kd	200 200 1 1 1 0
+planet/station3	180 180 1 1 1 0
+planet/station3b	200 200 1 1 1 0
+planet/station3bd	200 200 1 1 1 0
+planet/station3c	240 260 1 1 1 0
+planet/station3k	240 240 1 1 1 0
+planet/station3kd	240 240 1 1 1 0
+planet/station4	200 200 1 1 1 0
+planet/station4b	240 240 1 1 1 0
+planet/station4bd	300 300 1 1 1 0
+planet/station4c	250 200 1 1 1 0
+planet/station5	240 240 1 1 1 0
+planet/station5c	240 320 1 1 1 0
+planet/station6	280 280 1 1 1 0
+planet/station6c	250 150 1 1 1 0
+planet/station7	200 240 1 1 1 0
+planet/station7c	500 500 1 1 1 0
+planet/station7cb	200 100 1 1 1 0
+planet/station8	160 160 1 1 1 0
+planet/station9	240 240 1 1 1 0
+planet/stationh-ancient0	360 360 1 1 1 0
+planet/stationh-ancient1	360 360 1 1 1 0
+planet/stationh-ancient2	400 400 1 1 1 0
+planet/tethys	60 60 1 1 1 0
+planet/tethys-b	60 60 1 1 1 0
+planet/titan	120 120 1 1 1 0
+planet/titan-b	120 120 1 1 1 0
+planet/treser	450 450 1 1 1 0
+planet/tschyss	180 180 1 1 1 0
+planet/uranus	320 320 1 1 1 0
+planet/uranus-b	320 320 1 1 1 0
+planet/vajra/vajra	200 1200 50 1 1 0
+planet/venus	170 170 1 1 1 0
+planet/venus-b	170 170 1 1 1 0
+planet/vesvi	750 750 1 1 1 0
+planet/vulpa	450 450 1 1 1 0
+planet/water0	120 120 1 1 1 0
+planet/water0-b	120 120 1 1 1 0
+planet/water1	200 200 1 1 1 0
+planet/water1-b	200 200 1 1 1 0
+planet/wisp	180 180 1 1 1 0
+planet/wormhole	400 400 1 1 1 0
+planet/wormhole-blue	500 500 1 1 1 0
+planet/wormhole-red	400 400 1 1 1 0
+planet/yniu eiu	180 180 1 1 1 0
+planet/yniu ena	80 80 1 1 1 0
+planet/zenith cold	170 170 1 1 1 0
+planet/zenith hot	170 170 1 1 1 0
+projectile/2x electron	16 900 3 1 1 0
+projectile/2x heavy laser	17 800 2 1 1 0
+projectile/2x laser	11 600 2 1 1 0
+projectile/2x tinyflare	18 30 3 1 1 0
+projectile/aberrant spike	60 120 13 1 1 0
+projectile/acuit	20 60 5 1 1 0
+projectile/annihilator	20 180 3 1 1 0
+projectile/asteroid laser	30 400 1 1 1 0
+projectile/asteroid missile	20 60 3 1 1 0
+projectile/asteroid twin projectile	60 80 3 1 1 0
+projectile/asteroid weapon circle	200 200 5 1 1 0
+projectile/asteroid weapon live	200 200 1 1 1 0
+projectile/asteroid weapon swarm	50 50 2 1 1 0
+projectile/astuit	10 28 1 1 1 0
+projectile/attractor	20 1280 3 1 1 0
+projectile/ballistic	20 26 1 1 1 0
+projectile/banisher	40 1200 3 1 1 0
+projectile/bimodal	10 200 4 1 1 0
+projectile/bimodal switch	10 50 4 1 1 0
+projectile/blaster	10 50 1 1 1 0
+projectile/blaze-pike	32 900 5 1 1 0
+projectile/blue optical laser	32 4800 3 1 1 0
+projectile/bombardment	12 30 9 1 1 0
+projectile/bullet	4 15 2 1 1 0
+projectile/choleric	20 26 1 1 1 0
+projectile/culverin	120 120 4 1 1 0
+projectile/detainer	16 150 3 1 1 0
+projectile/digger	60 960 4 1 1 0
+projectile/digger thin	48 960 4 1 1 0
+projectile/disruptor	40 960 6 1 1 0
+projectile/drag cannon	12 96 4 1 1 0
+projectile/drak bolt	6 140 5 1 1 0
+projectile/electron	10 900 3 1 1 0
+projectile/ember tear/ember tear	104 1600 4 1 1 0
+projectile/emp torpedo	20 80 4 1 1 0
+projectile/expeller	32 1200 3 1 1 0
+projectile/finisher	30 60 4 1 1 0
+projectile/finisher activating	30 60 2 1 1 0
+projectile/fire-lance	20 780 5 1 1 0
+projectile/firelight	30 44 1 1 1 0
+projectile/firelight active	30 44 3 1 1 0
+projectile/firestorm torpedo	70 80 4 1 1 0
+projectile/flamethrower	80 80 4 1 1 0
+projectile/fleck	60 60 6 1 1 0
+projectile/fusion gun bolt	512 512 1 1 1 0
+projectile/grab-strike	40 40 11 1 1 0
+projectile/guile pulse laser	30 300 2 1 1 0
+projectile/heaver hyperspace	140 180 6 1 1 0
+projectile/heaver shard	32 180 6 1 1 0
+projectile/heavy blaster	20 90 1 1 1 0
+projectile/heavy laser	10 800 2 1 1 0
+projectile/hion	10 100 1 1 1 0
+projectile/hionfrag	10 100 3 1 1 0
+projectile/iasa	8 150 3 1 1 0
+projectile/inhibitor	10 200 5 1 1 0
+projectile/ion bolt	16 100 4 1 1 0
+projectile/ion rain	12 96 4 1 1 0
+projectile/ionball	128 128 3 1 1 0
+projectile/ionic blast	10 60 3 1 1 0
+projectile/ionic turret	26 168 7 1 1 0
+projectile/irate	20 26 1 1 1 0
+projectile/javelin	8 70 1 1 1 0
+projectile/kis	8 100 3 1 1 0
+projectile/korath inferno	48 1100 5 1 1 0
+projectile/korath mine	24 36 2 1 1 0
+projectile/korath minelayer	36 48 2 1 1 0
+projectile/laser	10 600 2 1 1 0
+projectile/lightning	40 640 7 1 1 0
+projectile/locust blaster	10 300 1 1 1 0
+projectile/mandible cannon	40 100 5 1 1 0
+projectile/meteor	12 60 2 1 1 0
+projectile/mhd	30 30 2 1 1 0
+projectile/mining laser	11 400 2 1 1 0
+projectile/missile	12 75 2 1 1 0
+projectile/mod blaster	10 50 1 1 1 0
+projectile/moonbeam	12 980 3 1 1 0
+projectile/nettle	30 60 1 1 1 0
+projectile/neutron bolt	48 48 1 1 1 0
+projectile/nucleolysis	180 850 3 1 1 0
+projectile/orchid boost	90 360 6 1 1 0
+projectile/orchid boost stage	90 360 1 1 1 0
+projectile/orchid coast	90 360 1 1 1 0
+projectile/orchid divert	90 360 6 1 1 0
+projectile/orchid divert stage	90 360 1 1 1 0
+projectile/orchid inactive	90 360 1 1 1 0
+projectile/orchid terminal	90 360 1 1 1 0
+projectile/particle beam	8 100 1 1 1 0
+projectile/piercer	12 90 3 1 1 0
+projectile/plasma	20 200 8 1 1 0
+projectile/plasma discharge	20 80 1 1 1 0
+projectile/proton	10 80 1 1 1 0
+projectile/proton fragment	10 80 2 1 1 0
+projectile/pulse	10 60 1 1 1 0
+projectile/pwavecannon	26 120 1 1 1 0
+projectile/rail slug	8 70 1 1 1 0
+projectile/rainbow	40 40 6 1 1 0
+projectile/ravager beam	20 960 2 1 1 0
+projectile/repeater	16 60 4 1 1 0
+projectile/repulsor	30 1120 3 1 1 0
+projectile/ribault	40 40 3 1 1 0
+projectile/rocket	18 60 2 1 1 0
+projectile/seeker	60 40 8 1 1 0
+projectile/shardactive	12 30 4 1 1 0
+projectile/shardinactive	12 30 1 1 1 0
+projectile/shunt-strike	40 84 6 1 1 0
+projectile/sidewinder	16 60 2 1 1 0
+projectile/sjeja kinetic lance	10 800 1 1 1 0
+projectile/skydagger	20 700 1 1 1 0
+projectile/skylance	20 1000 1 1 1 0
+projectile/slicer	10 1040 2 1 1 0
+projectile/slipstream projector/slipstream	150 1000 16 1 1 0
+projectile/speck	90 90 13 1 1 0
+projectile/stagnation beam	20 1200 6 1 1 0
+projectile/star tail	60 60 4 1 1 0
+projectile/star tail upload	60 60 9 1 1 0
+projectile/strange ray	80 80 12 1 1 0
+projectile/successor pulse laser	6 980 4 1 1 0
+projectile/sunbeam/2x sunbeam	20 1080 30 1 1 0
+projectile/sunbeam/sunbeam	10 1080 30 1 1 0
+projectile/thorax cannon	240 240 5 1 1 0
+projectile/thrasher	32 64 10 1 1 0
+projectile/thunderhead	15 90 2 1 1 0
+projectile/thunderhead fragment	10 60 2 1 1 0
+projectile/tinyflare	11 30 3 1 1 0
+projectile/torch	40 200 7 1 1 0
+projectile/torpedo	40 60 4 1 1 0
+projectile/tracker	20 120 4 1 1 0
+projectile/typhoon	50 90 4 1 1 0
+scene/Seasunset	540 330 1 1 1 0
+scene/army0	540 240 1 1 1 0
+scene/asteroid scene	540 300 1 1 1 0
+scene/builder cloud probe	540 380 1 1 1 0
+scene/buildings	540 360 1 1 1 0
+scene/busystreet	540 359 1 1 1 0
+scene/cave scene	540 359 1 1 1 0
+scene/citydark	540 331 1 1 1 0
+scene/councilofahr1	300 100 1 1 1 0
+scene/councilofahr2	300 300 1 1 1 0
+scene/dokimi range	540 400 1 1 1 0
+scene/earth	720 360 1 1 1 0
+scene/emeraldswordderelict	260 260 1 1 1 0
+scene/emerging ladybug	540 360 1 1 1 0
+scene/engine	540 200 1 1 1 0
+scene/engine2	540 200 1 1 1 0
+scene/eso0	540 360 1 1 1 0
+scene/flivver crash	540 330 1 1 1 0
+scene/geoscan	480 320 1 1 1 0
+scene/greenwater	720 360 1 1 1 0
+scene/hai shipyard	540 230 1 1 1 0
+scene/hai start	400 200 1 1 1 0
+scene/hroar	240 245 1 1 1 0
+scene/icepicture	540 360 1 1 1 0
+scene/iceplains	540 276 1 1 1 0
+scene/iceplains2	540 360 1 1 1 0
+scene/icy opening	540 200 1 1 1 0
+scene/incipias message	540 360 1 1 1 0
+scene/lab scene	540 300 1 1 1 0
+scene/lab scene2	540 300 1 1 1 0
+scene/lobby	540 200 1 1 1 0
+scene/loc0	540 360 1 1 1 0
+scene/loc1	540 360 1 1 1 0
+scene/loc2	540 360 1 1 1 0
+scene/loc3	540 360 1 1 1 0
+scene/loc4	540 360 1 1 1 0
+scene/loc5	270 270 1 1 1 0
+scene/loc6	540 540 1 1 1 0
+scene/loc7	540 360 1 1 1 0
+scene/loc8	540 360 1 1 1 0
+scene/loc9	540 360 1 1 1 0
+scene/lonelyrock	540 358 1 1 1 0
+scene/mainsail	720 360 1 1 1 0
+scene/midgard	720 360 1 1 1 0
+scene/new boston	720 360 1 1 1 0
+scene/penguinscene	540 250 1 1 1 0
+scene/plasma scene	540 320 1 1 1 0
+scene/ranger baker	540 400 1 1 1 0
+scene/reception	540 200 1 1 1 0
+scene/redrocks	540 360 1 1 1 0
+scene/remnant remote spaceport	540 360 1 1 1 0
+scene/remnant station	540 270 1 1 1 0
+scene/ringworld debris	540 280 1 1 1 0
+scene/rulei	500 500 1 1 1 0
+scene/sagittarius a	540 304 1 1 1 0
+scene/seascape	540 385 1 1 1 0
+scene/seasidecliffs	540 405 1 1 1 0
+scene/smeer	540 310 1 1 1 0
+scene/snowfield	540 259 1 1 1 0
+scene/snowplain	540 366 1 1 1 0
+scene/snowvillage	540 273 1 1 1 0
+scene/ssil vida alert hologram	540 360 1 1 1 0
+scene/station4b firing	540 300 1 1 1 0
+scene/sunset	540 268 1 1 1 0
+scene/tempest	540 320 1 1 1 0
+scene/tower	540 360 1 1 1 0
+scene/train	540 200 1 1 1 0
+scene/trefoil	540 400 1 1 1 0
+ship/-nra-ret	360 300 1 1 1 54000
+ship/aaulqra	130 250 1 1 1 16250
+ship/aberrant chomper	110 200 1 1 1 11000
+ship/aberrant dancer	120 210 1 1 1 12600
+ship/aberrant hugger	110 260 1 1 1 14300
+ship/aberrant icebreaker	100 180 1 1 1 9000
+ship/aberrant junior	80 160 1 1 1 6400
+ship/aberrant latte	120 180 1 1 1 10800
+ship/aberrant longfellow	110 210 1 1 1 11550
+ship/aberrant mole	90 200 1 1 1 9000
+ship/aberrant pike	80 180 1 1 1 7200
+ship/aberrant pileup	110 200 1 1 1 11000
+ship/aberrant trip	110 180 1 1 1 9900
+ship/aberrant triplet	130 180 1 1 1 11700
+ship/aberrant whiskers	110 200 1 1 1 11000
+ship/aerie	150 200 1 1 1 15000
+ship/albatross	350 390 1 1 1 68250
+ship/arach courier	90 120 1 1 1 5400
+ship/arach freighter	100 290 1 1 1 14500
+ship/arach hulk	190 400 1 1 1 38000
+ship/arach spindle	90 400 1 1 1 18000
+ship/arach transport	100 240 1 1 1 12000
+ship/ararebo	160 380 1 1 1 30400
+ship/arch-carrack	260 392 1 1 1 50960
+ship/archon	310 390 2 1 1 60450
+ship/archon b	310 390 2 1 1 60450
+ship/archon c	310 390 2 1 1 60450
+ship/argosy	90 190 1 1 1 8550
+ship/arrow	60 140 1 1 1 4200
+ship/asteroid adult	200 200 1 1 1 20000
+ship/asteroid adult 2	200 200 1 1 1 20000
+ship/asteroid adult 3	200 200 1 1 1 20000
+ship/asteroid adult 4	200 200 1 1 1 20000
+ship/asteroid adult 5	200 200 1 1 1 20000
+ship/asteroid medium	110 110 1 1 1 6050
+ship/asteroid young	70 70 1 1 1 2450
+ship/asteroid young 2	70 70 1 1 1 2450
+ship/asteroid young 3	60 60 1 1 1 1800
+ship/asteroid young 4	60 60 1 1 1 1800
+ship/astral cetacean/astral	400 600 60 1 1 120000
+ship/autumn leaf	110 160 1 1 1 8800
+ship/auxiliaryc	190 380 1 1 1 36100
+ship/auxiliaryh	190 380 1 1 1 36100
+ship/auxiliaryt	190 380 1 1 1 36100
+ship/avgi akoustiki	50 40 1 1 1 1000
+ship/avgi atenuatia	190 590 1 1 1 56050
+ship/avgi avlaki	210 110 1 1 1 11550
+ship/avgi diaspersi	180 316 1 1 1 28440
+ship/avgi difraktos	140 330 1 1 1 23100
+ship/avgi entasi	320 240 1 1 1 38400
+ship/avgi frequentia	80 180 1 1 1 7200
+ship/avgi harmonikos	400 300 1 1 1 60000
+ship/avgi interferos	130 250 1 1 1 16250
+ship/avgi koryfi/koryfi	290 110 30 1 1 15950
+ship/avgi melodikos/melodikos	400 300 45 1 1 60000
+ship/avgi optikon	40 60 1 1 1 1200
+ship/avgi phononos	60 140 1 1 1 4200
+ship/avgi photikon	30 70 1 1 1 1050
+ship/avgi polari	90 180 1 1 1 8100
+ship/avgi prismaios	120 240 1 1 1 14400
+ship/avgi refraktos	110 340 1 1 1 18700
+ship/avgi sonikis	100 60 1 1 1 3000
+ship/avgi tachytia/tachytia	450 1000 31 1 1 225000
+ship/avgi tremoros	40 110 1 1 1 2200
+ship/avgi undsyni	210 520 1 1 1 54600
+ship/avgi undulon	50 70 1 1 1 1750
+ship/avgi vibratia	44 60 1 1 1 1320
+ship/ayym/ayym	200 350 20 1 1 35000
+ship/bactrian	170 470 1 1 1 39950
+ship/barb	60 60 1 1 1 1800
+ship/barbp	60 60 1 1 1 1800
+ship/bastion	140 200 1 1 1 14000
+ship/battleship	250 450 1 1 1 56250
+ship/behemoth	220 320 1 1 1 35200
+ship/berserker	100 100 1 1 1 5000
+ship/blackbird	160 130 1 1 1 10400
+ship/blackdiamond	60 80 1 1 1 2400
+ship/bluejacket	320 200 1 1 1 32000
+ship/bounder	110 170 1 1 1 9350
+ship/boxwing	60 70 1 1 1 2100
+ship/builder satellite	50 60 1 1 1 1500
+ship/bulk freighter	190 420 1 1 1 39900
+ship/carrier	320 400 1 1 1 64000
+ship/charm-shallop	220 310 1 1 1 34100
+ship/chaser	60 70 1 1 1 2100
+ship/chigiriki	240 380 1 1 1 45600
+ship/cirrus	180 180 1 1 1 16200
+ship/clipper	100 110 1 1 1 5500
+ship/combat drone	40 60 1 1 1 1200
+ship/container transport	180 420 1 1 1 37800
+ship/cool breeze	80 100 1 1 1 4000
+ship/corvette	120 240 1 1 1 14400
+ship/cruiser	200 320 1 1 1 32000
+ship/dagger	56 72 1 1 1 2016
+ship/deep river	150 700 1 1 1 52500
+ship/deep river 0	150 700 1 1 1 52500
+ship/deep river 1	150 700 1 1 1 52500
+ship/deep river 2	150 700 1 1 1 52500
+ship/deep river 3	150 700 1 1 1 52500
+ship/deep river 4	150 700 1 1 1 52500
+ship/derecho	150 360 1 1 1 27000
+ship/dreadnought	190 376 1 1 1 35720
+ship/dredger	260 380 1 1 1 49400
+ship/dropship	60 60 1 1 1 1800
+ship/earth shaper	70 80 1 1 1 2800
+ship/echo-galleon	300 700 1 1 1 105000
+ship/ejniisde	120 242 1 1 1 14520
+ship/ejniisde-khora	104 242 1 1 1 12584
+ship/ember waste node/ember waste node	304 304 24 1 1 46208
+ship/embershade/embershade	152 222 5 1 1 16872
+ship/embersylph/embersylph	450 250 60 1 1 56250
+ship/emeraldsword	314 590 1 1 1 92630
+ship/enforcer	56 110 1 1 1 3080
+ship/escape shuttle	40 60 1 1 1 1200
+ship/faes'mar	40 80 1 1 1 1600
+ship/falcon	160 300 1 1 1 24000
+ship/far lek 14	40 80 1 1 1 1600
+ship/far osk 27	50 100 1 1 1 2500
+ship/fetri'sei	70 120 1 1 1 4200
+ship/finch	60 80 1 1 1 2400
+ship/firebird	130 150 1 1 1 9750
+ship/flivver	90 80 1 1 1 3600
+ship/flycatcher	40 80 1 1 1 1600
+ship/freighter	70 200 1 1 1 7000
+ship/frigate	150 210 1 1 1 15750
+ship/fury	80 80 1 1 1 3200
+ship/gascraft	40 80 1 1 1 1600
+ship/gegno augen	300 900 1 1 1 135000
+ship/gegno coesite	150 220 1 1 1 16500
+ship/gegno conglomerate	160 454 1 1 1 36320
+ship/gegno corundum	160 280 1 1 1 22400
+ship/gegno diorite	166 330 1 1 1 27390
+ship/gegno dolomite	140 330 1 1 1 23100
+ship/gegno dunite	80 200 1 1 1 8000
+ship/gegno eclogite	130 200 1 1 1 13000
+ship/gegno epidote	250 500 1 1 1 62500
+ship/gegno feldspar	250 550 1 1 1 68750
+ship/gegno felsic	152 338 1 1 1 25688
+ship/gegno gneiss	150 600 1 1 1 45000
+ship/gegno granofel	280 280 1 1 1 39200
+ship/gegno granulite	300 550 1 1 1 82500
+ship/gegno gypsum	120 270 1 1 1 16200
+ship/gegno halite	64 100 1 1 1 3200
+ship/gegno hornfel a	140 470 1 1 1 32900
+ship/gegno hornfel b	140 470 1 1 1 32900
+ship/gegno hornfel c	140 470 1 1 1 32900
+ship/gegno hornfel d	140 470 1 1 1 32900
+ship/gegno kyanite	240 800 1 1 1 96000
+ship/gegno mica	50 90 1 1 1 2250
+ship/gegno protolith	350 800 1 1 1 140000
+ship/gegno rhyolite	140 150 1 1 1 10500
+ship/gegno schist a	170 400 1 1 1 34000
+ship/gegno schist b	170 400 1 1 1 34000
+ship/gegno schist c	170 400 1 1 1 34000
+ship/gegno shale	70 90 1 1 1 3150
+ship/gegno slate	80 90 1 1 1 3600
+ship/gegno tridymite	140 160 1 1 1 11200
+ship/gero	160 160 1 1 1 12800
+ship/gull	140 200 1 1 1 14000
+ship/gunboat	100 120 1 1 1 6000
+ship/hai anomalocaris	150 200 1 1 1 15000
+ship/hai aphid	80 80 1 1 1 3200
+ship/hai centipede	156 250 1 1 1 19500
+ship/hai cicada	160 160 1 1 1 12800
+ship/hai emperor beetle	190 270 1 1 1 25650
+ship/hai flea	56 60 1 1 1 1680
+ship/hai geocoris	310 310 1 1 1 48050
+ship/hai grasshopper	90 90 1 1 1 4050
+ship/hai ladybug	160 160 1 1 1 12800
+ship/hai lightning bug	120 110 1 1 1 6600
+ship/hai pond strider	180 180 1 1 1 16200
+ship/hai scarab	106 136 1 1 1 7208
+ship/hai sea scorpion	136 160 1 1 1 10880
+ship/hai shield beetle	190 270 1 1 1 25650
+ship/hai solifuge	190 300 1 1 1 28500
+ship/hai violin spider	60 70 1 1 1 2100
+ship/hai water bug	190 150 1 1 1 14250
+ship/hailstone	60 90 1 1 1 2700
+ship/hallucination	120 120 2 1 1 7200
+ship/hasur vowsworn	100 136 1 1 1 6800
+ship/hauler i	180 250 1 1 1 22500
+ship/hauler ii	180 330 1 1 1 29700
+ship/hauler iii	180 400 1 1 1 36000
+ship/hauler vi	280 400 1 1 1 56000
+ship/hawk	100 90 1 1 1 4500
+ship/headhunter	100 120 1 1 1 6000
+ship/heavy gust	166 294 1 1 1 24402
+ship/heavy shuttle	50 80 1 1 1 2000
+ship/heliarch breacher	100 180 1 1 1 9000
+ship/heliarch hunter	140 260 1 1 1 18200
+ship/heliarch interdictor	110 330 1 1 1 18150
+ship/heliarch judicator	156 330 1 1 1 25740
+ship/heliarch neutralizer	120 170 1 1 1 10200
+ship/heliarch punisher	300 380 1 1 1 57000
+ship/heliarch pursuer	76 76 1 1 1 2888
+ship/heliarch rover	72 72 1 1 1 2592
+ship/heliarch stalker	80 80 1 1 1 3200
+ship/heron	580 730 1 1 1 211700
+ship/hogshead	100 200 1 1 1 10000
+ship/hurricane	280 380 1 1 1 53200
+ship/ibis	150 300 1 1 1 22500
+ship/ikatila-ej	400 550 1 1 1 110000
+ship/jackal	70 80 1 1 1 2800
+ship/jje/jje	50 100 10 1 1 2500
+ship/kaiken	50 70 1 1 1 1750
+ship/kama	140 280 1 1 1 19600
+ship/kar ik vot 349	240 480 1 1 1 57600
+ship/kas-ik tek 7	36 60 1 1 1 1080
+ship/kaskhorade	126 260 1 1 1 16380
+ship/kestrel	230 360 1 1 1 41400
+ship/kestrelc	230 360 1 1 1 41400
+ship/kestrele	230 360 1 1 1 41400
+ship/kestreloriginal	230 360 1 1 1 41400
+ship/kestrels	230 360 1 1 1 41400
+ship/kestrelw	230 360 1 1 1 41400
+ship/kimek briar	80 180 1 1 1 7200
+ship/kimek spire	170 450 1 1 1 38250
+ship/kimek thistle	120 250 1 1 1 15000
+ship/kimek thorn	80 90 1 1 1 3600
+ship/korsmanath a-awoj	500 1000 1 1 1 250000
+ship/kunai	120 140 1 1 1 8400
+ship/kvelqde	48 70 1 1 1 1680
+ship/kvelqde-khora	48 70 1 1 1 1680
+ship/lampyrid	160 250 1 1 1 20000
+ship/lance	54 70 1 1 1 1890
+ship/leviathan	170 260 1 1 1 22100
+ship/localworldship	276 458 1 1 1 63204
+ship/maeri'het	100 160 1 1 1 8000
+ship/manta	150 170 1 1 1 12750
+ship/marrowe	60 140 1 1 1 4200
+ship/marrows	60 140 1 1 1 4200
+ship/marroww	60 140 1 1 1 4200
+ship/mbactriane	190 470 1 1 1 44650
+ship/mboundere	110 170 1 1 1 9350
+ship/mbounders	110 170 1 1 1 9350
+ship/mbounderw	110 170 1 1 1 9350
+ship/merganser	76 100 1 1 1 3800
+ship/met par tek 53	140 270 1 1 1 18900
+ship/mfalcone	160 320 1 1 1 25600
+ship/mfalcons	160 320 1 1 1 25600
+ship/mfalconw	160 320 1 1 1 25600
+ship/mfirebirde	130 160 1 1 1 10400
+ship/mfirebirds	130 160 1 1 1 10400
+ship/mfirebirdw	130 160 1 1 1 10400
+ship/mfury	100 100 1 1 1 5000
+ship/mining drone	36 48 1 1 1 864
+ship/mleviathane	170 260 1 1 1 22100
+ship/mleviathans	170 260 1 1 1 22100
+ship/mleviathanw	170 260 1 1 1 22100
+ship/mmantae	150 170 1 1 1 12750
+ship/mmantas	150 170 1 1 1 12750
+ship/mmantaw	150 170 1 1 1 12750
+ship/model 128	160 360 1 1 1 28800
+ship/model 16	70 200 1 1 1 7000
+ship/model 256	240 380 1 1 1 45600
+ship/model 32	80 260 1 1 1 10400
+ship/model 512	340 380 1 1 1 64600
+ship/model 64	100 320 1 1 1 16000
+ship/model 8	80 100 1 1 1 4000
+ship/modified argosy	90 190 1 1 1 8550
+ship/modified boxwing	70 90 1 1 1 3150
+ship/modified carrier	320 400 1 1 1 64000
+ship/modified dromedary	194 424 1 1 1 41128
+ship/modified dromedary ghost	194 424 1 1 1 41128
+ship/modified dromedary specter	194 424 1 1 1 41128
+ship/modified dromedary wreck	194 424 1 1 1 41128
+ship/modified ladybug	160 160 1 1 1 12800
+ship/monitor	120 200 1 1 1 12000
+ship/mosprey	190 230 1 1 1 21850
+ship/mquicksilvere	80 116 1 1 1 4640
+ship/mquicksilvers	80 116 1 1 1 4640
+ship/mquicksilverw	80 116 1 1 1 4640
+ship/mravene	200 164 1 1 1 16400
+ship/mravens	200 164 1 1 1 16400
+ship/mravenw	200 164 1 1 1 16400
+ship/msplintere	120 240 1 1 1 14400
+ship/msplinters	120 240 1 1 1 14400
+ship/msplinterw	120 240 1 1 1 14400
+ship/mule	110 262 1 1 1 14410
+ship/myaede	110 150 1 1 1 8250
+ship/nest	180 250 1 1 1 22500
+ship/nimbus	256 256 1 1 1 32768
+ship/nnaatej	64 170 1 1 1 5440
+ship/nnesaarau	106 88 1 1 1 4664
+ship/ojde	120 240 1 1 1 14400
+ship/osprey	200 220 1 1 1 22000
+ship/pelican	250 300 1 1 1 37500
+ship/penguin/penguin	50 80 15 1 1 2000
+ship/peregrine/peregrine	300 300 11 1 1 45000
+ship/petrel	60 90 1 1 1 2700
+ship/pirate bulwark	140 200 1 1 1 14000
+ship/pirate cutthroat	100 110 1 1 1 5500
+ship/pirate mammoth	220 320 1 1 1 35200
+ship/pirate nighthawk	160 140 1 1 1 11200
+ship/pirate scrapper	50 70 1 1 1 1750
+ship/pirate valkyrie	150 200 1 1 1 15000
+ship/pointedstick vanguard	120 270 1 1 1 16200
+ship/pollen	20 20 1 1 1 200
+ship/protector	210 250 1 1 1 26250
+ship/puffin	40 80 1 1 1 1600
+ship/pug arfecta	290 350 1 1 1 50750
+ship/pug enfolta	120 240 1 1 1 14400
+ship/pug maboro	210 360 1 1 1 37800
+ship/pug zibruka	100 150 1 1 1 7500
+ship/quarg drake	120 150 1 1 1 9000
+ship/quarg guivre	400 320 1 1 1 64000
+ship/quarg hydra	200 380 1 1 1 38000
+ship/quarg lindwyrm	180 290 1 1 1 26100
+ship/quarg wardragon	160 200 1 1 1 16000
+ship/quarg wyvern	130 260 1 1 1 16900
+ship/queru luminous gaze	96 166 1 1 1 7968
+ship/quicksilver	80 110 1 1 1 4400
+ship/racing flivver	90 90 1 1 1 4050
+ship/rai-alorej	310 450 1 1 1 69750
+ship/raider	220 310 1 1 1 34100
+ship/rainmaker	90 102 1 1 1 4590
+ship/raven	200 164 1 1 1 16400
+ship/remnant satellite	40 70 1 1 1 1400
+ship/resja of the nine eyes	100 170 1 1 1 8500
+ship/riptide	170 350 1 1 1 29750
+ship/roost	180 326 1 1 1 29340
+ship/saber	120 240 1 1 1 14400
+ship/saryd runabout	90 110 1 1 1 4950
+ship/saryd sojourner	160 370 1 1 1 29600
+ship/saryd traveler	170 200 1 1 1 17000
+ship/saryd visitor	130 160 1 1 1 10400
+ship/sasumata	120 260 1 1 1 15600
+ship/science drone	80 80 1 1 1 3200
+ship/scout	60 90 1 1 1 2700
+ship/seiitej	112 200 1 1 1 11200
+ship/selii'mar	40 70 1 1 1 1400
+ship/shooting star/shooting star	120 120 60 1 1 7200
+ship/shuttle	50 70 3 1 1 1750
+ship/silent harvester	64 128 1 1 1 4096
+ship/skein	180 400 1 1 1 36000
+ship/skylark	160 260 1 1 1 20800
+ship/smew	72 100 1 1 1 3600
+ship/sparrow	70 80 1 1 1 2800
+ship/splinter	120 240 1 1 1 14400
+ship/squall	220 330 1 1 1 36300
+ship/star barge	70 80 1 1 1 2800
+ship/star queen	100 240 1 1 1 12000
+ship/starling	100 200 1 1 1 10000
+ship/stolsaqra	56 96 1 1 1 2688
+ship/stratus	128 128 1 1 1 8192
+ship/strong wind	160 280 1 1 1 22400
+ship/subsidurial	200 200 1 1 1 20000
+ship/summer leaf	80 140 1 1 1 5600
+ship/sunder	76 114 1 1 1 4332
+ship/surveillance drone	50 60 1 1 1 1500
+ship/swan/swan	390 400 15 1 1 78000
+ship/tanto	120 320 1 1 1 19200
+ship/tek far 109	220 430 1 1 1 47300
+ship/tek far 71 lek	120 450 1 1 1 27000
+ship/tek far 78 osk	130 500 1 1 1 32500
+ship/tekkan	80 140 1 1 1 5600
+ship/telis'het	150 200 1 1 1 15000
+ship/tempest	170 270 1 1 1 22950
+ship/tern	40 60 1 1 1 1200
+ship/tubfalet	220 310 1 1 1 34100
+ship/valkkyiara-khorasaqra	150 260 1 1 1 19500
+ship/vanguard	120 270 1 1 1 16200
+ship/vareti'het	180 290 1 1 1 26100
+ship/venta	320 320 1 1 1 51200
+ship/veusade	120 170 1 1 1 10200
+ship/void sprite/void sprite adult	270 290 30 1 1 39150
+ship/void sprite/void sprite infant	140 120 30 1 1 8400
+ship/vujlet	100 130 1 1 1 6500
+ship/vujlet modified	100 130 1 1 1 6500
+ship/vyrmeid/boomerang	60 60 24 1 1 1800
+ship/vyrmeid/plankton	48 80 17 1 1 1920
+ship/vyrmeid/squid	60 80 31 1 1 2400
+ship/vyuir/vyuir	300 500 10 1 1 75000
+ship/wardragon	140 150 1 1 1 10500
+ship/wasp	70 90 1 1 1 3150
+ship/waverider	90 130 1 1 1 5850
+ship/windjammer	320 400 1 1 1 64000
+ship/winter gale	110 200 1 1 1 11000
+ship/world-ship a	210 700 1 1 1 73500
+ship/world-ship b	200 700 1 1 1 70000
+ship/world-ship c	190 700 1 1 1 66500
+ship/world-ship d	240 700 1 1 1 84000
+ship/world-ship e	250 700 1 1 1 87500
+ship/world-ship f	250 700 1 1 1 87500
+star/a-dwarf	25 25 1 1 1 0
+star/a-eater	150 150 1 1 1 0
+star/a-giant	272 272 1 1 1 0
+star/a-supergiant	672 672 1 1 1 0
+star/a0	112 112 1 1 1 0
+star/a3	108 108 1 1 1 0
+star/a5	100 100 1 1 1 0
+star/a8	100 100 1 1 1 0
+star/b-dwarf	27 27 1 1 1 0
+star/b-giant	320 320 1 1 1 0
+star/b-supergiant	512 512 1 1 1 0
+star/b0	160 160 1 1 1 0
+star/b3	136 136 1 1 1 0
+star/b5	128 128 1 1 1 0
+star/b8	120 120 1 1 1 0
+star/big black hole	1000 1000 1 1 1 0
+star/big black hole core	1000 1000 1 1 1 0
+star/black hole 3	1300 1300 1 1 1 0
+star/black hole 3 core	1300 1300 1 1 1 0
+star/black hole 4	2048 2048 1 1 1 0
+star/black hole 4 core	2048 2048 1 1 1 0
+star/black hole 5	1400 1400 1 1 1 0
+star/black hole 5 core	1400 1400 1 1 1 0
+star/black hole 6	1220 1220 1 1 1 0
+star/black hole 6 core	1220 1220 1 1 1 0
+star/black hole corona	2048 2048 1 1 1 0
+star/black hole corona core	2048 2048 1 1 1 0
+star/black hole star	1500 1500 1 1 1 0
+star/black hole star core	1500 1500 1 1 1 0
+star/black-hole	2020 1515 1 1 1 0
+star/black-hole-core	255 255 1 1 1 0
+star/black-hole-still	1300 1300 1 1 1 0
+star/black-hole-still-core	1300 1300 1 1 1 0
+star/carbon	2040 2040 1 1 1 0
+star/carbon-core	256 256 1 1 1 0
+star/coal-black-hole	512 512 1 1 1 0
+star/f-dwarf	25 25 1 1 1 0
+star/f-giant	272 272 1 1 1 0
+star/f-supergiant	752 752 1 1 1 0
+star/f0	100 100 1 1 1 0
+star/f3	92 92 1 1 1 0
+star/f5	94 94 1 1 1 0
+star/f5-old	160 160 1 1 1 0
+star/f8	92 92 1 1 1 0
+star/g-dwarf	24 24 1 1 1 0
+star/g-giant	352 352 1 1 1 0
+star/g-supergiant	944 944 1 1 1 0
+star/g0	90 90 1 1 1 0
+star/g0-old	210 210 1 1 1 0
+star/g3	90 90 1 1 1 0
+star/g5	88 88 1 1 1 0
+star/g5-old	200 200 1 1 1 0
+star/g8	86 86 1 1 1 0
+star/giant	250 250 1 1 1 0
+star/k-dwarf	23 23 1 1 1 0
+star/k-giant	512 512 1 1 1 0
+star/k-supergiant	1024 1024 1 1 1 0
+star/k0	85 85 1 1 1 0
+star/k0-old	260 260 1 1 1 0
+star/k3	82 82 1 1 1 0
+star/k5	85 85 1 1 1 0
+star/k5-old	250 250 1 1 1 0
+star/k8	85 85 1 1 1 0
+star/l-dwarf	16 16 1 1 1 0
+star/m-dwarf	13 13 1 1 1 0
+star/m-giant	752 752 1 1 1 0
+star/m-supergiant	1536 1536 1 1 1 0
+star/m0	77 77 1 1 1 0
+star/m3	72 72 1 1 1 0
+star/m4	70 70 1 1 1 0
+star/m5	64 64 1 1 1 0
+star/m8	55 55 1 1 1 0
+star/magnetar	1500 1500 6 1 1 0
+star/neutron	384 448 1 1 1 0
+star/neutron-core	255 255 1 1 1 0
+star/neutron-small	200 200 1 1 1 0
+star/neutron-small-core	50 50 1 1 1 0
+star/nova	3000 3000 1 1 1 0
+star/nova-core	320 320 1 1 1 0
+star/nova-old	3000 3000 1 1 1 0
+star/nova-old-core	250 250 1 1 1 0
+star/nova-small	1000 1000 1 1 1 0
+star/o-dwarf	26 26 1 1 1 0
+star/o-giant	512 512 1 1 1 0
+star/o-supergiant	624 624 1 1 1 0
+star/o0	256 256 1 1 1 0
+star/o3	208 208 1 1 1 0
+star/o5	192 192 1 1 1 0
+star/o8	168 168 1 1 1 0
+star/patir	2300 2300 1 1 1 0
+star/patir core	200 200 1 1 1 0
+star/proto-planetary-disk	3000 3000 1 1 1 0
+star/protostar-orange	600 600 1 1 1 0
+star/protostar-yellow	400 400 1 1 1 0
+star/small-black-hole	150 150 1 1 1 0
+star/smoke ring	4800 4800 3 1 1 0
+star/twilight-black-hole	1024 1024 1 1 1 0
+star/void-scar	483 456 1 1 1 0
+star/wr	1024 1024 1 1 1 0
+thumbnail/-nra-ret	252 152 1 1 1 0
+thumbnail/aaulqra	210 210 1 1 1 0
+thumbnail/aberrant chomper	250 200 1 1 1 0
+thumbnail/aberrant dancer	270 220 1 1 1 0
+thumbnail/aberrant hugger	250 220 1 1 1 0
+thumbnail/aberrant icebreaker	200 200 1 1 1 0
+thumbnail/aberrant junior	190 180 1 1 1 0
+thumbnail/aberrant latte	200 200 1 1 1 0
+thumbnail/aberrant longfellow	260 220 1 1 1 0
+thumbnail/aberrant mole	200 210 1 1 1 0
+thumbnail/aberrant pike	210 200 1 1 1 0
+thumbnail/aberrant pileup	230 200 1 1 1 0
+thumbnail/aberrant trip	230 200 1 1 1 0
+thumbnail/aberrant triplet	230 200 1 1 1 0
+thumbnail/aberrant whiskers	220 230 1 1 1 0
+thumbnail/aerie	192 160 1 1 1 0
+thumbnail/albatross	270 190 1 1 1 0
+thumbnail/arach courier	160 140 1 1 1 0
+thumbnail/arach freighter	210 200 1 1 1 0
+thumbnail/arach hulk	250 240 1 1 1 0
+thumbnail/arach spindle	250 250 1 1 1 0
+thumbnail/arach transport	190 170 1 1 1 0
+thumbnail/ararebo	250 210 1 1 1 0
+thumbnail/arch-carrack	240 190 1 1 1 0
+thumbnail/archon	250 176 1 1 1 0
+thumbnail/argosy	180 170 1 1 1 0
+thumbnail/arrow	170 170 1 1 1 0
+thumbnail/autumn leaf	180 140 1 1 1 0
+thumbnail/auxiliaryc	250 230 1 1 1 0
+thumbnail/auxiliaryh	250 230 1 1 1 0
+thumbnail/auxiliaryt	250 230 1 1 1 0
+thumbnail/avgi akoustiki	120 120 1 1 1 0
+thumbnail/avgi atenuatia	250 250 1 1 1 0
+thumbnail/avgi avlaki	210 110 1 1 1 0
+thumbnail/avgi diaspersi	210 210 1 1 1 0
+thumbnail/avgi difraktos	210 210 1 1 1 0
+thumbnail/avgi entasi	240 210 1 1 1 0
+thumbnail/avgi frequentia	180 180 1 1 1 0
+thumbnail/avgi harmonikos	270 150 1 1 1 0
+thumbnail/avgi interferos	210 210 1 1 1 0
+thumbnail/avgi koryfi	290 180 1 1 1 0
+thumbnail/avgi melodikos	270 150 1 1 1 0
+thumbnail/avgi optikon	90 90 1 1 1 0
+thumbnail/avgi phononos	180 150 1 1 1 0
+thumbnail/avgi photikon	150 150 1 1 1 0
+thumbnail/avgi polari	180 180 1 1 1 0
+thumbnail/avgi prismaios	210 210 1 1 1 0
+thumbnail/avgi refraktos	240 240 1 1 1 0
+thumbnail/avgi sonikis	150 120 1 1 1 0
+thumbnail/avgi tachytia	330 330 1 1 1 0
+thumbnail/avgi tremoros	160 140 1 1 1 0
+thumbnail/avgi undsyni	250 250 1 1 1 0
+thumbnail/avgi undulon	120 120 1 1 1 0
+thumbnail/avgi vibratia	120 120 1 1 1 0
+thumbnail/bactrian	270 254 1 1 1 0
+thumbnail/barb	140 90 1 1 1 0
+thumbnail/barbp	140 90 1 1 1 0
+thumbnail/bastion	220 180 1 1 1 0
+thumbnail/battleship	250 250 1 1 1 0
+thumbnail/behemoth	240 220 1 1 1 0
+thumbnail/berserker	170 110 1 1 1 0
+thumbnail/blackbird	200 130 1 1 1 0
+thumbnail/blackdiamond	150 120 1 1 1 0
+thumbnail/bounder	200 140 1 1 1 0
+thumbnail/boxwing	120 100 1 1 1 0
+thumbnail/bulk freighter	250 200 1 1 1 0
+thumbnail/carrier	250 210 1 1 1 0
+thumbnail/charm-shallop	180 170 1 1 1 0
+thumbnail/chaser	110 80 1 1 1 0
+thumbnail/chigiriki	250 190 1 1 1 0
+thumbnail/cirrus	170 170 1 1 1 0
+thumbnail/clipper	170 120 1 1 1 0
+thumbnail/combat drone	90 90 1 1 1 0
+thumbnail/container transport	250 200 1 1 1 0
+thumbnail/cool breeze	140 110 1 1 1 0
+thumbnail/corvette	210 200 1 1 1 0
+thumbnail/cruiser	260 220 1 1 1 0
+thumbnail/dagger	120 100 1 1 1 0
+thumbnail/deep river	270 270 1 1 1 0
+thumbnail/derecho	240 210 1 1 1 0
+thumbnail/dreadnought	250 220 1 1 1 0
+thumbnail/dredger	260 230 1 1 1 0
+thumbnail/dropship	120 100 1 1 1 0
+thumbnail/earth shaper	130 90 1 1 1 0
+thumbnail/echo-galleon	270 270 1 1 1 0
+thumbnail/ejniisde	190 190 1 1 1 0
+thumbnail/ejniisde-khora	190 190 1 1 1 0
+thumbnail/ember waste node	240 180 1 1 1 0
+thumbnail/emeraldsword	250 250 1 1 1 0
+thumbnail/enforcer	160 140 1 1 1 0
+thumbnail/faes'mar	160 160 1 1 1 0
+thumbnail/falcon	260 220 1 1 1 0
+thumbnail/far lek 14	100 90 1 1 1 0
+thumbnail/far osk 27	130 120 1 1 1 0
+thumbnail/fetri'sei	160 130 1 1 1 0
+thumbnail/finch	130 110 1 1 1 0
+thumbnail/firebird	186 150 1 1 1 0
+thumbnail/flivver	140 120 1 1 1 0
+thumbnail/flycatcher	110 80 1 1 1 0
+thumbnail/freighter	200 180 1 1 1 0
+thumbnail/frigate	200 160 1 1 1 0
+thumbnail/fury	140 110 1 1 1 0
+thumbnail/gascraft	120 100 1 1 1 0
+thumbnail/gegno augen	250 250 1 1 1 0
+thumbnail/gegno coesite	200 144 1 1 1 0
+thumbnail/gegno conglomerate	260 260 1 1 1 0
+thumbnail/gegno corundum	224 208 1 1 1 0
+thumbnail/gegno diorite	250 250 1 1 1 0
+thumbnail/gegno dolomite	250 250 1 1 1 0
+thumbnail/gegno dunite	200 140 1 1 1 0
+thumbnail/gegno eclogite	226 226 1 1 1 0
+thumbnail/gegno epidote	250 250 1 1 1 0
+thumbnail/gegno feldspar	320 250 1 1 1 0
+thumbnail/gegno felsic	250 250 1 1 1 0
+thumbnail/gegno gneiss	250 250 1 1 1 0
+thumbnail/gegno granofel	260 260 1 1 1 0
+thumbnail/gegno granulite	300 300 1 1 1 0
+thumbnail/gegno gypsum	220 200 1 1 1 0
+thumbnail/gegno halite	174 134 1 1 1 0
+thumbnail/gegno hornfel a	250 250 1 1 1 0
+thumbnail/gegno hornfel b	250 250 1 1 1 0
+thumbnail/gegno hornfel c	250 250 1 1 1 0
+thumbnail/gegno hornfel d	250 250 1 1 1 0
+thumbnail/gegno kyanite	260 220 1 1 1 0
+thumbnail/gegno mica	120 120 1 1 1 0
+thumbnail/gegno protolith	300 300 1 1 1 0
+thumbnail/gegno rhyolite	180 180 1 1 1 0
+thumbnail/gegno schist a	250 250 1 1 1 0
+thumbnail/gegno schist b	250 250 1 1 1 0
+thumbnail/gegno schist c	250 250 1 1 1 0
+thumbnail/gegno shale	140 140 1 1 1 0
+thumbnail/gegno slate	140 140 1 1 1 0
+thumbnail/gegno tridymite	170 130 1 1 1 0
+thumbnail/gero	160 160 1 1 1 0
+thumbnail/gull	180 150 1 1 1 0
+thumbnail/gunboat	150 130 1 1 1 0
+thumbnail/hai anomalocaris	200 180 1 1 1 0
+thumbnail/hai aphid	150 120 1 1 1 0
+thumbnail/hai centipede	250 200 1 1 1 0
+thumbnail/hai cicada	180 130 1 1 1 0
+thumbnail/hai emperor beetle	240 190 1 1 1 0
+thumbnail/hai flea	120 80 1 1 1 0
+thumbnail/hai geocoris	250 156 1 1 1 0
+thumbnail/hai grasshopper	166 130 1 1 1 0
+thumbnail/hai ladybug	270 270 1 1 1 0
+thumbnail/hai lightning bug	190 120 1 1 1 0
+thumbnail/hai pond strider	230 140 1 1 1 0
+thumbnail/hai scarab	170 150 1 1 1 0
+thumbnail/hai sea scorpion	200 180 1 1 1 0
+thumbnail/hai shield beetle	240 190 1 1 1 0
+thumbnail/hai solifuge	240 190 1 1 1 0
+thumbnail/hai violin spider	130 110 1 1 1 0
+thumbnail/hai water bug	230 130 1 1 1 0
+thumbnail/hailstone	110 80 1 1 1 0
+thumbnail/hasur vowsworn	160 120 1 1 1 0
+thumbnail/hauler i	210 160 1 1 1 0
+thumbnail/hauler ii	230 180 1 1 1 0
+thumbnail/hauler iii	250 200 1 1 1 0
+thumbnail/hauler vi	270 210 1 1 1 0
+thumbnail/hawk	160 120 1 1 1 0
+thumbnail/headhunter	190 150 1 1 1 0
+thumbnail/heavy gust	252 206 1 1 1 0
+thumbnail/heavy shuttle	130 130 1 1 1 0
+thumbnail/heliarch breacher	170 150 1 1 1 0
+thumbnail/heliarch hunter	200 200 1 1 1 0
+thumbnail/heliarch interdictor	240 230 1 1 1 0
+thumbnail/heliarch judicator	230 230 1 1 1 0
+thumbnail/heliarch neutralizer	170 140 1 1 1 0
+thumbnail/heliarch punisher	270 220 1 1 1 0
+thumbnail/heliarch pursuer	160 160 1 1 1 0
+thumbnail/heliarch rover	160 160 1 1 1 0
+thumbnail/heliarch stalker	160 160 1 1 1 0
+thumbnail/hogshead	180 170 1 1 1 0
+thumbnail/hurricane	260 200 1 1 1 0
+thumbnail/ibis	220 190 1 1 1 0
+thumbnail/ikatila-ej	260 230 1 1 1 0
+thumbnail/jackal	180 120 1 1 1 0
+thumbnail/kaiken	130 110 1 1 1 0
+thumbnail/kama	180 160 1 1 1 0
+thumbnail/kar ik vot 349	270 220 1 1 1 0
+thumbnail/kas-ik tek 7	110 84 1 1 1 0
+thumbnail/kaskhorade	220 210 1 1 1 0
+thumbnail/kestrel	240 210 1 1 1 0
+thumbnail/kestrelc	240 210 1 1 1 0
+thumbnail/kestrele	240 210 1 1 1 0
+thumbnail/kestreloriginal	240 210 1 1 1 0
+thumbnail/kestrels	240 210 1 1 1 0
+thumbnail/kestrelw	240 210 1 1 1 0
+thumbnail/kimek briar	180 160 1 1 1 0
+thumbnail/kimek spire	250 250 1 1 1 0
+thumbnail/kimek thistle	210 190 1 1 1 0
+thumbnail/kimek thorn	140 110 1 1 1 0
+thumbnail/korsmanath a-awoj	250 210 1 1 1 0
+thumbnail/kunai	200 120 1 1 1 0
+thumbnail/kvelqde	100 98 1 1 1 0
+thumbnail/kvelqde-khora	100 100 1 1 1 0
+thumbnail/lampyrid	210 160 1 1 1 0
+thumbnail/lance	120 110 1 1 1 0
+thumbnail/leviathan	220 190 1 1 1 0
+thumbnail/maeri'het	160 150 1 1 1 0
+thumbnail/manta	180 160 1 1 1 0
+thumbnail/marrowe	170 170 1 1 1 0
+thumbnail/marrows	170 170 1 1 1 0
+thumbnail/marroww	170 170 1 1 1 0
+thumbnail/mboundere	200 140 1 1 1 0
+thumbnail/mbounders	200 140 1 1 1 0
+thumbnail/mbounderw	200 140 1 1 1 0
+thumbnail/merganser	180 150 1 1 1 0
+thumbnail/met par tek 53	200 170 1 1 1 0
+thumbnail/mfalcone	260 220 1 1 1 0
+thumbnail/mfalcons	260 220 1 1 1 0
+thumbnail/mfalconw	260 220 1 1 1 0
+thumbnail/mfirebirde	186 150 1 1 1 0
+thumbnail/mfirebirds	186 150 1 1 1 0
+thumbnail/mfirebirdw	186 150 1 1 1 0
+thumbnail/mfury	158 112 1 1 1 0
+thumbnail/mining drone	100 100 1 1 1 0
+thumbnail/mleviathane	220 190 1 1 1 0
+thumbnail/mleviathans	220 190 1 1 1 0
+thumbnail/mleviathanw	220 190 1 1 1 0
+thumbnail/mmantae	180 160 1 1 1 0
+thumbnail/mmantas	180 160 1 1 1 0
+thumbnail/mmantaw	180 160 1 1 1 0
+thumbnail/model 128	230 220 1 1 1 0
+thumbnail/model 16	180 170 1 1 1 0
+thumbnail/model 256	250 200 1 1 1 0
+thumbnail/model 32	200 190 1 1 1 0
+thumbnail/model 512	270 180 1 1 1 0
+thumbnail/model 64	220 210 1 1 1 0
+thumbnail/model 8	140 120 1 1 1 0
+thumbnail/modified argosy	180 170 1 1 1 0
+thumbnail/modified boxwing	180 150 1 1 1 0
+thumbnail/modified carrier	250 210 1 1 1 0
+thumbnail/modified dromedary	240 224 1 1 1 0
+thumbnail/modified dromedary wreck	240 224 1 1 1 0
+thumbnail/monitor	190 170 1 1 1 0
+thumbnail/mquicksilvere	160 120 1 1 1 0
+thumbnail/mquicksilvers	160 120 1 1 1 0
+thumbnail/mquicksilverw	160 120 1 1 1 0
+thumbnail/mravene	230 144 1 1 1 0
+thumbnail/mravens	230 144 1 1 1 0
+thumbnail/mravenw	230 144 1 1 1 0
+thumbnail/msplintere	200 172 1 1 1 0
+thumbnail/msplinters	200 172 1 1 1 0
+thumbnail/msplinterw	200 172 1 1 1 0
+thumbnail/mule	210 190 1 1 1 0
+thumbnail/myaede	210 210 1 1 1 0
+thumbnail/nest	210 160 1 1 1 0
+thumbnail/nimbus	256 256 1 1 1 0
+thumbnail/nnaatej	160 160 1 1 1 0
+thumbnail/nnesaarau	180 180 1 1 1 0
+thumbnail/ojde	230 230 1 1 1 0
+thumbnail/osprey	220 160 1 1 1 0
+thumbnail/pelican	250 210 1 1 1 0
+thumbnail/penguin	150 118 1 1 1 0
+thumbnail/peregrine	250 250 1 1 1 0
+thumbnail/petrel	118 110 1 1 1 0
+thumbnail/pirate bulwark	220 180 1 1 1 0
+thumbnail/pirate cutthroat	170 120 1 1 1 0
+thumbnail/pirate mammoth	230 220 1 1 1 0
+thumbnail/pirate nighthawk	200 130 1 1 1 0
+thumbnail/pirate scrapper	130 130 1 1 1 0
+thumbnail/pirate valkyrie	190 150 1 1 1 0
+thumbnail/protector	250 170 1 1 1 0
+thumbnail/puffin	120 100 1 1 1 0
+thumbnail/pug arfecta	240 200 1 1 1 0
+thumbnail/pug enfolta	210 200 1 1 1 0
+thumbnail/pug maboro	216 220 1 1 1 0
+thumbnail/pug zibruka	160 150 1 1 1 0
+thumbnail/quarg drake	170 120 1 1 1 0
+thumbnail/quarg guivre	250 170 1 1 1 0
+thumbnail/quarg hydra	250 220 1 1 1 0
+thumbnail/quarg lindwyrm	220 200 1 1 1 0
+thumbnail/quarg wardragon	180 130 1 1 1 0
+thumbnail/quarg wyvern	240 220 1 1 1 0
+thumbnail/queru luminous gaze	160 130 1 1 1 0
+thumbnail/quicksilver	160 130 1 1 1 0
+thumbnail/racing flivver	140 140 1 1 1 0
+thumbnail/rai-alorej	250 170 1 1 1 0
+thumbnail/raider	270 180 1 1 1 0
+thumbnail/rainmaker	160 130 1 1 1 0
+thumbnail/raven	230 144 1 1 1 0
+thumbnail/resja of the nine eyes	180 180 1 1 1 0
+thumbnail/riptide	220 180 1 1 1 0
+thumbnail/roost	230 180 1 1 1 0
+thumbnail/saber	200 180 1 1 1 0
+thumbnail/saryd runabout	170 150 1 1 1 0
+thumbnail/saryd sojourner	250 210 1 1 1 0
+thumbnail/saryd traveler	230 190 1 1 1 0
+thumbnail/saryd visitor	200 160 1 1 1 0
+thumbnail/sasumata	180 180 1 1 1 0
+thumbnail/scout	160 140 1 1 1 0
+thumbnail/seiitej	200 200 1 1 1 0
+thumbnail/selii'mar	100 100 1 1 1 0
+thumbnail/shuttle	130 130 1 1 1 0
+thumbnail/skein	250 200 1 1 1 0
+thumbnail/skylark	220 190 1 1 1 0
+thumbnail/smew	130 130 1 1 1 0
+thumbnail/sparrow	150 120 1 1 1 0
+thumbnail/splinter	200 172 1 1 1 0
+thumbnail/squall	250 200 1 1 1 0
+thumbnail/star barge	130 130 1 1 1 0
+thumbnail/star queen	200 180 1 1 1 0
+thumbnail/starling	190 150 1 1 1 0
+thumbnail/stolsaqra	140 130 1 1 1 0
+thumbnail/stratus	128 128 1 1 1 0
+thumbnail/strong wind	220 180 1 1 1 0
+thumbnail/subsidurial	240 210 1 1 1 0
+thumbnail/summer leaf	160 130 1 1 1 0
+thumbnail/sunder	180 180 1 1 1 0
+thumbnail/surveillance drone	100 100 1 1 1 0
+thumbnail/swan	290 190 1 1 1 0
+thumbnail/tanto	190 190 1 1 1 0
+thumbnail/tek far 109	230 220 1 1 1 0
+thumbnail/tek far 71 lek	230 230 1 1 1 0
+thumbnail/tek far 78 osk	250 240 1 1 1 0
+thumbnail/tekkan	140 140 1 1 1 0
+thumbnail/telis'het	200 180 1 1 1 0
+thumbnail/tempest	220 180 1 1 1 0
+thumbnail/tern	110 84 1 1 1 0
+thumbnail/tubfalet	270 180 1 1 1 0
+thumbnail/valkkyiara-khorasaqra	210 210 1 1 1 0
+thumbnail/vanguard	200 180 1 1 1 0
+thumbnail/vareti'het	240 220 1 1 1 0
+thumbnail/venta	256 256 1 1 1 0
+thumbnail/veusade	180 180 1 1 1 0
+thumbnail/void sprite adult	240 210 1 1 1 0
+thumbnail/void sprite infant	180 120 1 1 1 0
+thumbnail/vujlet	180 180 1 1 1 0
+thumbnail/vujlet modified	180 180 1 1 1 0
+thumbnail/vyuir	200 200 1 1 1 0
+thumbnail/wardragon	176 150 1 1 1 0
+thumbnail/wasp	150 120 1 1 1 0
+thumbnail/winter gale	180 150 1 1 1 0
+thumbnail/world-ship a	270 270 1 1 1 0
+thumbnail/world-ship b	270 270 1 1 1 0
+thumbnail/world-ship c	270 270 1 1 1 0
+thumbnail/world-ship d	270 270 1 1 1 0
+thumbnail/world-ship e	270 270 1 1 1 0
+thumbnail/world-ship f	270 270 1 1 1 0
+ui/ammo selected	60 30 1 1 1 0
+ui/ammo unselected	60 30 1 1 1 0
+ui/audio low	20 20 1 1 1 0
+ui/audio max	20 20 1 1 1 0
+ui/audio medium	20 20 1 1 1 0
+ui/audio none	20 20 1 1 1 0
+ui/boarding dialog	700 420 1 1 1 0
+ui/bottom edge	320 30 1 1 1 0
+ui/bottom edges	640 30 1 1 1 0
+ui/checked	20 20 1 1 1 0
+ui/collapsed	20 20 1 1 1 0
+ui/description panel	570 280 1 1 1 0
+ui/dialog bottom	290 90 1 1 1 0
+ui/dialog bottom wide	490 90 1 1 1 0
+ui/dialog cancel	90 50 1 1 1 0
+ui/dialog middle	290 40 1 1 1 0
+ui/dialog middle wide	490 40 1 1 1 0
+ui/dialog top	290 50 1 1 1 0
+ui/dialog top wide	490 50 1 1 1 0
+ui/error	24 24 1 1 1 0
+ui/expanded	20 20 1 1 1 0
+ui/faction left	12 12 1 1 1 0
+ui/faction right	12 12 1 1 1 0
+ui/fast forward	12 12 1 1 1 0
+ui/find selected	26 26 1 1 1 0
+ui/find unselected	26 26 1 1 1 0
+ui/five info buttons	1020 50 1 1 1 0
+ui/hail panel	600 280 1 1 1 0
+ui/icon selected	60 60 1 1 1 0
+ui/icon unselected	60 60 1 1 1 0
+ui/in cargo	20 20 1 1 1 0
+ui/info panel	1020 570 1 1 1 0
+ui/installed	20 20 1 1 1 0
+ui/left edge	30 1000 1 1 1 0
+ui/map system	200 90 1 1 1 0
+ui/map trade	200 230 1 1 1 0
+ui/message log key	200 60 1 1 1 0
+ui/milky way	4096 4096 1 1 1 0
+ui/mission	420 230 1 1 1 0
+ui/mission empty	420 110 1 1 1 0
+ui/mission key	260 140 1 1 1 0
+ui/navigation	180 60 1 1 1 0
+ui/news	520 170 1 1 1 0
+ui/orbits and key	250 490 1 1 1 0
+ui/outfitter key	205 110 1 1 1 0
+ui/outfitter selected	180 180 1 1 1 0
+ui/outfitter unselected	180 180 1 1 1 0
+ui/patir cluster	780 780 1 1 1 0
+ui/paused	12 12 1 1 1 0
+ui/planet dialog	760 680 1 1 1 0
+ui/planet dialog button	160 60 1 1 1 0
+ui/player tab	1020 40 1 1 1 0
+ui/pleiades	450 400 1 1 1 0
+ui/radar	256 256 1 1 1 0
+ui/radio selected	20 20 1 1 1 0
+ui/radio unselected	20 20 1 1 1 0
+ui/red alert	30 30 1 1 1 0
+ui/red alert grayed	30 30 1 1 1 0
+ui/right edge	30 1000 1 1 1 0
+ui/sales key	200 120 1 1 1 0
+ui/selected system	420 40 1 1 1 0
+ui/settings audio bar	60 386 1 1 1 0
+ui/settings base panel	546 510 1 1 1 0
+ui/settings five buttons	216 226 1 1 1 0
+ui/settings four buttons	216 190 1 1 1 0
+ui/settings keys box	190 176 1 1 1 0
+ui/settings three buttons	216 190 1 1 1 0
+ui/settings two buttons	216 190 1 1 1 0
+ui/ship tab	1020 40 1 1 1 0
+ui/shipyard selected	250 250 1 1 1 0
+ui/shipyard unselected	250 250 1 1 1 0
+ui/sort abc	22 16 1 1 1 0
+ui/sort ascending	20 20 1 1 1 0
+ui/sort convenient	22 16 1 1 1 0
+ui/sort descending	20 20 1 1 1 0
+ui/sort pay	22 16 1 1 1 0
+ui/sort rush include	22 16 1 1 1 0
+ui/sort rush separate	22 16 1 1 1 0
+ui/sort speed	22 16 1 1 1 0
+ui/sort unacceptable include	22 16 1 1 1 0
+ui/sort unacceptable separate	22 16 1 1 1 0
+ui/status	220 450 1 1 1 0
+ui/tactical/acceleration	15 14 1 1 1 0
+ui/tactical/crew	10 18 1 1 1 0
+ui/tactical/energy	10 24 1 1 1 0
+ui/tactical/fuel	16 14 1 1 1 0
+ui/tactical/gun range	15 15 1 1 1 0
+ui/tactical/range	30 10 1 1 1 0
+ui/tactical/thermal	9 27 1 1 1 0
+ui/tactical/turn	15 15 1 1 1 0
+ui/tactical/turret range	15 15 1 1 1 0
+ui/tactical/velocity	15 14 1 1 1 0
+ui/target	150 150 1 1 1 0
+ui/three info buttons	1020 50 1 1 1 0
+ui/thumb box	120 120 1 1 1 0
+ui/thumb boxes	100 200 1 1 1 0
+ui/unchecked	20 20 1 1 1 0
+ui/very wide button	160 50 1 1 1 0
+ui/warning	24 24 1 1 1 0
+ui/wide button	110 50 1 1 1 0
+ui/zoom	90 50 1 1 1 0

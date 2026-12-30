@@ -1,0 +1,8 @@
+#!/bin/bash
+# Stands in front of GCC's own lto-wrapper (found with -B) and keeps the objects it makes,
+# which the linker would delete: $LTO_KEEP/<number>.o
+REAL=$(ls -d /opt/riscv/libexec/gcc/riscv-none-elf/*/lto-wrapper | head -1)
+OUT=$("$REAL" "$@") || exit $?
+rm -rf "$LTO_KEEP"; mkdir -p "$LTO_KEEP"; i=1000
+for f in $OUT; do cp "$f" "$LTO_KEEP/$((i++)).o"; done
+echo "$OUT"

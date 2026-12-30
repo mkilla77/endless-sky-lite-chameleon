@@ -1,0 +1,110 @@
+# The whole round: buy a ship, outfits, trade, take off, map, jump, land, sell.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key Right
+wait 6
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+print
+key t
+wait 10
+key Down
+repeat 10
+key Return
+wait 2
+end
+shot 03-trade
+key p
+wait 20
+talk
+shot 04-port
+key o
+wait 10
+shot 05-outfits
+key l
+wait 10
+talk
+key j
+wait 10
+shot 06-jobs
+key Escape
+wait 6
+key i
+wait 10
+shot 07-info
+key Escape
+wait 6
+key l
+wait 6
+key d
+wait 60
+talk
+until flying 600
+print
+wait 200
+shot 08-space
+key m
+wait 20
+shot 09-map
+key Escape
+wait 6
+goto Arcturus
+key j
+wait 300
+shot 10-turning
+until system Arcturus 3000
+print
+wait 30
+shot 11-arrived
+wait 200
+shot 12-arcturus
+key l
+until landed 9000
+wait 30
+talk
+shot 13-landed
+key t
+wait 6
+key e
+wait 6
+shot 14-sold
+key s
+wait 10
+shot 15-shipyard
+key l
+wait 10
+print
+key l
+wait 6
+key d
+wait 60
+talk
+until flying 600
+fleet Small Southern Pirates 4 ahead
+key r
+down Tab
+wait 300
+shot 16-fight
+wait 300
+shot 17-fight
+up Tab
+print
+quit

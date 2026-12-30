@@ -1,0 +1,108 @@
+# The player info: arrow keys, dragging, parking and groups without any ship (read from address 0 until 2026-12-29), with two ships, and in flight.
+nohelp
+key n
+wait 10
+key s
+wait 20
+text Mia
+key Tab
+text Test
+key Return
+wait 20
+key Return
+wait 20
+credits 2000000
+key l
+wait 20
+talk
+expect planet
+# No ship yet: nothing can be selected.
+key i
+wait 20
+key Down
+wait 6
+drag 0 100 60 140
+wait 10
+shot info-01
+key Up
+wait 6
+drag 0 100 60 140
+wait 10
+key Down
+wait 6
+key k
+wait 10
+key Down
+wait 6
+down Left Ctrl
+key 1
+up Left Ctrl
+wait 10
+key Return
+wait 10
+print
+key i
+wait 20
+expect planet
+# Two ships: select, drag the first one below the second one, look at one, back.
+key s
+wait 20
+key Right
+wait 6
+key b
+wait 10
+key Return
+wait 20
+key b
+wait 10
+key Return
+wait 20
+key l
+wait 20
+talk
+print
+key i
+wait 20
+key Down
+wait 6
+shot info-02
+move -186 -247
+wait 6
+drag -186 -247 -180 -225
+wait 10
+shot info-03
+key Down
+wait 6
+key k
+wait 10
+key k
+wait 10
+key Return
+wait 20
+shot info-04
+key i
+wait 20
+key i
+wait 20
+expect planet
+key d
+wait 60
+talk
+until flying 600
+# In flight a click on a ship opens its page at once: press, move and let go in the same picture.
+repeat 4
+key i
+wait 20
+move -186 -247
+wait 6
+drag -186 -247 -120 -200
+wait 10
+drag -186 -247 60 100
+wait 10
+key Escape
+wait 20
+end
+shot info-05
+expect flying
+print
+quit

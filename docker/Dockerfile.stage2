@@ -1,0 +1,39 @@
+# Stage 2 tools for ES-lite (chameleon-gamecore), on top of gamecore-stage1:
+# - OpenJDK 17 (headless), Verilator 5.006, sbt launcher
+# - VexRiscv (published SpinalHDL 1.13.0 jars) and VexiiRiscv (SpinalHDL from source), pinned by commit
+# CoreMark (test only) comes with step 2b.
+# Quartus is not in the image; it runs on Windows.
+# Build:  docker build -t gamecore-stage2 -f docker/Dockerfile.stage2 docker
+FROM gamecore-stage1
+
+ARG SBT_VER=1.13.2
+ARG VEXRISCV=baf7dc82f855eddaf5b0a20a6802c526f127e38a
+ARG VEXIIRISCV=00a1e557e9d103e730bb9346f909b517ec6772a0
+# The two submodules VexiiRiscv needs to compile, at the commits it names
+ARG SPINALHDL=d6adb711fdbb1bdb6c8a3db3ee3c836ac42cc40a
+ARG RVLS=2b978b8393fc363a3efabbf686f28b14a8abcbc3
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        openjdk-17-jdk-headless verilator zlib1g-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN cd /tmp \
+    && curl -fsSLO https://github.com/sbt/sbt/releases/download/v${SBT_VER}/sbt-${SBT_VER}.tgz \
+    && curl -fsSLO https://github.com/sbt/sbt/releases/download/v${SBT_VER}/sbt-${SBT_VER}.tgz.sha256 \
+    && sha256sum -c sbt-${SBT_VER}.tgz.sha256 \
+    && tar -xzf sbt-${SBT_VER}.tgz -C /opt && rm -f sbt-${SBT_VER}.tgz*
+ENV PATH=/opt/sbt/bin:$PATH
+
+SHELL ["/bin/bash", "-o", "pipefail", "-c"]
+RUN get() { mkdir -p "$2" && curl -fsSL "https://github.com/$1/archive/$3.tar.gz" | tar -xz --strip-components=1 -C "$2"; } \
+    && get SpinalHDL/VexRiscv /opt/VexRiscv ${VEXRISCV} \
+    && get SpinalHDL/VexiiRiscv /opt/VexiiRiscv ${VEXIIRISCV} \
+    && get SpinalHDL/SpinalHDL /opt/VexiiRiscv/ext/SpinalHDL ${SPINALHDL} \
+    && get SpinalHDL/rvls /opt/VexiiRiscv/ext/rvls ${RVLS} \
+    && ls /opt/VexRiscv/build.sbt /opt/VexiiRiscv/build.sbt /opt/VexiiRiscv/ext/SpinalHDL/build.sbt /opt/VexiiRiscv/ext/rvls/bindings
+
+# Compile both once, so that the jars and classes are in the image
+RUN cd /opt/VexRiscv && sbt -batch compile
+RUN cd /opt/VexiiRiscv && sbt -batch compile
+
+WORKDIR /work
