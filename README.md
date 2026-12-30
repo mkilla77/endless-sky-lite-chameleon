@@ -51,8 +51,8 @@ Never copy it again later: it would replace your pilots.
 **4. Start.** Put the card in while the power is off. In the Chameleon's menu: Launch Core, then the letter of the slot (9 = J).
 The title menu appears after about 10 seconds. "Quit" there starts the core in slot 0 again; switching the power off and on does the same.
 
-**Nothing happens after Launch Core?** With a USB cable to a PC the start can wait until the PC asks something. Run
-`board\awake.pyw` from this repository on the PC (Windows, Python 3), or try it with the cable pulled out.
+**Nothing happens after Launch Core?** With a USB cable to a PC the start can wait until the PC asks something. Pull the cable
+out, or run `board\awake.pyw` from this repository on the PC (Windows, Python 3).
 
 ## The updater
 
@@ -75,7 +75,6 @@ The game saves by itself when you land, take off or press Esc on a planet. A fli
 - **An SD card can crash while the game saves.** It happened once in the tests; whether the card or its power supply was the cause is not
   known. The game then says "THE CARD HAS CRASHED": leave the Chameleon on, take the card out, wait five seconds and put it in again.
   In the emulator the game saves by itself after that; it has not been needed on real hardware yet. Keep a backup of `SAVES.DAT`.
-- Tested in the emulator only, not confirmed on real hardware yet: "Quit" in the title menu, and a start without a USB cable to a PC.
 - Mega Drive pads have only two usable buttons (B and C) on the docking station.
 
 ## Building it yourself
