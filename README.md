@@ -30,7 +30,7 @@ battle, 5 at the worst moment); two settings help: "Most ships in a system" and 
 - An SD card, FAT32, with 250 MB free. A spare one is best.
 - A mouse and a keyboard. Joysticks and pads go into the docking station.
 
-Tested on **one** Chameleon V2 in a docking station. It has never been tried in a Chameleon that is plugged into a C64, so please don't use it that way.
+Version 1.0 was tested on **one** Chameleon V2 in a docking station, version 1.1 not yet on any. The game has never been tried in a Chameleon that is plugged into a C64, so please don't use it that way.
 
 ## Set-up
 
@@ -38,15 +38,15 @@ Two versions, both under [Releases](../../releases) (107 MB each):
 
 | | |
 |---|---|
-| **1.0** | runs on real hardware: `endless_sky_lite_1.0.zip`, core `eslite_a4`. Take this one if you just want to play |
-| **1.1, test version** | `endless_sky_lite_1.1.zip`, core `eslite_a5`. `SAVES.DAT` gets the date and time of each save from the Chameleon's clock; the memory runs with CAS 2 (about 1 % faster). **Tested in simulation and emulator only, not yet on a real Chameleon** |
+| **1.1, the newest** | `endless_sky_lite_1.1.zip`, core `eslite_a5`. `SAVES.DAT` gets the date and time of each save from the Chameleon's clock; the memory runs with CAS 2 (about 1 % faster). **So far tested in simulation and emulator only, not yet on a real Chameleon** |
+| **1.0** | `endless_sky_lite_1.0.zip`, core `eslite_a4`. Proven on real hardware: take this one to be on the safe side, or if 1.1 makes trouble |
 
 The steps are the same for both. Changing from 1.0 to 1.1: see the `README.txt` in the download; never copy the empty `SAVES.DAT` again.
 
 **1. The core, once.** This writes to the Chameleon's flash chip, at your own risk.
 - Take the SD card **out** of the Chameleon and connect it to the PC by USB.
 - Choose an **empty core slot**, for example 9. **Never slot 0: it holds the C64 core.**
-- Write the core from the folder `1_core` into it with iComp's Chaco tools: `chacocmd --flashrbf 9 eslite_a4.rbf` (1.1: `eslite_a5.rbf`)
+- Write the core from the folder `1_core` into it with iComp's Chaco tools: `chacocmd --flashrbf 9 eslite_a5.rbf` (1.0: `eslite_a4.rbf`)
 
   `chacocmd` does not check the slot number: a letter, an empty text or `09` counts as **slot 0**. Type the plain number and look twice.
 
@@ -66,7 +66,7 @@ out, or run `board\awake.pyw` from this repository on the PC (Windows, Python 3)
 For later releases of Endless Sky there is a Windows program with a window: it downloads the newest release, converts it for the Chameleon,
 plays 12 test scripts in an emulator and copies the changed files to the card, after asking you. It never touches your pilots.
 Download it from [Releases](../../releases); it needs Python 3 and Docker Desktop. **You don't need it to play.** Each updater contains the game program
-of the same number: take `endless_sky_lite_updater_1.0.zip` for version 1.0 and `endless_sky_lite_updater_1.1.zip` for the test version 1.1.
+of the same number: take `endless_sky_lite_updater_1.1.zip` for version 1.1 and `endless_sky_lite_updater_1.0.zip` for version 1.0.
 
 It cannot bring everything: when Endless Sky's own program changes too much, it says so and copies nothing. Then a new game program is needed from here.
 So far it has copied into folders on a PC, not yet onto a real card. After updater 1.0 has run, a card with 1.1 plays as 1.0 again
